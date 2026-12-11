@@ -1,0 +1,7 @@
+# compiled output
+paper/pdf/
+out/
+*.pdf
+
+# generation scratch: upstream sources, digests, check files, logs
+.work/
