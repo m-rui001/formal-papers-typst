@@ -5,3 +5,4 @@ out/
 
 # generation scratch: upstream sources, digests, check files, logs
 .work/
+__pycache__/
