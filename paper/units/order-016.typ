@@ -25,7 +25,7 @@ $ g_(s,t)=g_(s inter.sq t,t)=f_(s inter.sq t,t) $。
 在剩余格中，循环元使左右残差相同，对偶化元使两种残差复合均恢复原元；带指定常量的点剩余格可由循环对偶化元构造对合剩余格。对合剩余格的左残差为 $(b'a)'$，右残差为 $(a b')'$，且 $1'$ 为循环对偶化元。全分配对合剩余格还要求乘法在两侧均对二元交、并分配，其项由乘法、单位、对合及交、并组成。
 
 三元 Łukasiewicz 代数是带可能性算子 $nabla$ 的 De Morgan 代数，必要性算子定义为 $Delta x=(nabla x')'$。$nabla$-不动元组成布尔代数；公式
-$ x=>y=(nabla x)' union.sq y s q c u p (nabla(x') inter.sq nabla y) $
+$ x=>y=(nabla x)' union.sq y union.sq (nabla(x') inter.sq nabla y) $
 给出 Heyting 蕴涵，$x^+=(Delta x)'$ 给出对偶伪补，并满足 Stone 与对偶 Stone 恒等式。中心满足 $c'=c$，此时有 Post 表示 $x=(Delta x union.sq c) inter.sq nabla x$。Nelson 代数则是在 Kleene 格上增加弱蕴涵 $=>_N$，满足
 $ x=>_N x=top $、
 $ x=>_N(y=>_N z)=(x inter.sq y)=>_N z $

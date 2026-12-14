@@ -26,7 +26,7 @@ $ nabla^{(alpha)}=frac(1+alpha,2)nabla+frac(1-alpha,2)nabla^{*,g}, $
 对平面曲线 $gamma$ 与交错二形式 $omega$，仿射 Wronskian 为 $W_omega(gamma)=omega(gamma',gamma'')$，$sigma_omega=abs(W_omega)^(1/3)$，等仿射弧长为 $integral_a^b sigma_omega(gamma)(t) dif t$，等仿射曲率为 $kappa_omega=omega(gamma'',gamma''')$。
 
 对余维数一的浸入 $i:V->E$ 及横截向量场 $xi$，分解 $E=op("im")(D i(x)) plus.o bb(R)xi(x)$ 给出切向投影 $tau$ 与余法形式 $nu$，并定义
-$ Gamma(v,w)=tau(D^2i(v,w)), quad h(v,w)=nu(D^2i(v,w)), quad S(v)=-tau(D x i(v)), quad theta(v)=nu(D x i(v)). $
+$ Gamma(v,w)=tau(D^2i(v,w)), quad h(v,w)=nu(D^2i(v,w)), quad S(v)=-tau(D xi(v)), quad theta(v)=nu(D xi(v)). $
 横截且 $theta=0$ 时称浸入为等仿射的；等仿射且 $S=0$ 时为非正常仿射球，而 $xi=-lambda(i-c_0)$、$lambda!=0$ 时为正常仿射球。
 
 设 $Omega subset bb(R)^n$ 有界开，$u$ 在闭包上连续、在 $Omega$ 内光滑、严格为负且在边界为零，并满足
@@ -45,7 +45,7 @@ $ g(R^nabla(X,Y)Z,W)+g(Z,R^{nabla^{*,g}}(X,Y)W)=0, $
 对开凸域上的凸势 $psi$，令 $eta=nabla psi$、$Phi(x)=chevron.l x,eta(x) chevron.r-psi(x)$、$rho_psi(x,y)=psi(y)+Phi(x)-chevron.l y,eta(x) chevron.r$，则
 $ rho_psi(x,z)=rho_psi(x,y)+rho_psi(y,z)+chevron.l z-y,eta(y)-eta(x) chevron.r, $
 从而得到广义勾股定理；原投影与对偶投影由相应仿射切片方向的正交性刻画，严格凸时唯一。单调 $C^2$ 重参数化保持等仿射弧长，幺模变换保持等仿射弧长参数；Frenet 方程为 $gamma'''+kappa_omega gamma'=0$，在非退化曲线上，曲率为零、正常数、负常数分别刻画抛物线、椭圆和双曲线。Gauss–Weingarten 公式为
-$ D^2i(v,w)=D i(Gamma(v,w))+h(v,w)xi, quad D x i(v)=-D i(S v)+theta(v)xi. $
+$ D^2i(v,w)=D i(Gamma(v,w))+h(v,w)xi, quad D xi(v)=-D i(S v)+theta(v)xi. $
 曲率与 Ricci 方程为
 $ R(u,v)w=h(v,w)S u-h(u,w)S v, quad h(u,S v)-h(v,S u)=dif theta(u,v), $
 而 $(nabla_u h)(v,w)+theta(u)h(v,w)$ 与 $(nabla_u S)(v)-theta(u)S v$ 关于 $(u,v)$ 对称；所有这些量在一般仿射变换下不变。正常仿射球满足 $S=lambda I_V$、平均曲率 $H=lambda$；非正常仿射球在非空开凸集上恰以法向量场常值来刻画。

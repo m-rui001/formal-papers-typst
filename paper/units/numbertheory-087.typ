@@ -29,7 +29,7 @@ $ product_(j=0)^p M_(k - 2 j)(Gamma) tilde.eq tilde(M)_k^(<= p)(Gamma) $
 #proof[分解由分量映射的线性无关性得到，后者依赖二元多项式在有限指数子群上的 Zariski 稠密性；$E_2$ 的非模性由其 slash 变换的联络项不为零推出。]
 
 对正定实矩阵 $S$ 与 $u in bb(C)^d$，多变量矩阵 theta 级数
-$ Theta_S(u; tau) = sum_(n in bb(Z)^d) exp(pi i n^t S n tau + 2 pi i u^t n) $
+$ Theta_S(u; tau) = sum_(n in bb(Z)^d) exp(pi i n^T S n tau + 2 pi i u^T n) $
 绝对收敛，关于 $u$ 整纯，并对整向量平移不变。格上的多变量 Jacobi theta 函数是 $S$ 取偶正定整 Gram 矩阵的特例，并带有 Böcherer–Kohnen slash 作用与 Bringmann–Raum–Richter 升权算子。
 
 #theorem[矩阵 theta 反演][对任意维数 $d$ 与正定实矩阵 $S$，$Theta_S(u / tau; -1 / tau)$ 等于因子 $(-i tau)^(d/2) exp(pi i u^t S^(-1) u / tau)$ 与对偶矩阵 $S^(-1)$ 在 $S^(-1) u$ 处的 theta 级数之积。]

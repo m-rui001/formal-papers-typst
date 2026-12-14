@@ -10,7 +10,7 @@
 
 凸性结构是含空集与全集、对任意交封闭、并对包含链的并封闭的集合族；由此得到的闭包算子满足域有限性，即任意集合的凸包等于其有限子集凸包的并。定义 Carathéodory 数为 Carathéodory 无关有限集基数的上确界。
 
-#theorem[van de Vel 抽象 Carathéodory 定理][对凸性结构中的任意 $S subset X$ 与 $x in h u l l S$，存在有限集 $F subset S$，其基数不超过 Carathéodory 数，且 $x in "hull" F$。在实向量空间的标准凸性结构下，抽象凸包与通常的凸包一致；有限维时 Carathéodory 数至多为维数加一，而在 $bb(R)^d$ 上恰为 $d + 1$。]
+#theorem[van de Vel 抽象 Carathéodory 定理][对凸性结构中的任意 $S subset X$ 与 $x in "hull" S$，存在有限集 $F subset S$，其基数不超过 Carathéodory 数，且 $x in "hull" F$。在实向量空间的标准凸性结构下，抽象凸包与通常的凸包一致；有限维时 Carathéodory 数至多为维数加一，而在 $bb(R)^d$ 上恰为 $d + 1$。]
 
 #proof[由域有限性先取有限集，再用 Carathéodory 无关性逐点删除冗余点；$bb(R)^d$ 上的等号由标准基与重心给出。]
 

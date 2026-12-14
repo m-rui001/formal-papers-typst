@@ -26,7 +26,7 @@ $ c_("tot")=3abs(I)-6sum_(i in I)frac(1,k_i+2), $
 光滑圆周上，万有覆盖的保向微分同胚群作用于周期向量场。Gelfand–Fuchs 上闭链为
 $ omega(xi,eta)=frac(1,2pi)integral_0^(2pi) xi(theta)eta^((3))(theta) dif theta, $
 由此得到光滑 Virasoro 中心扩张。其正则对偶上的有限余伴随作用含 Schwarzian 项，无穷小作用由三阶 Bol 算子
-$ xi u'+2xi'u+q x i^((3)) $
+$ xi u'+2xi'u+q xi^((3)) $
 给出，并满足配对不变性及 Kirillov 型公式。矩阵圈群相应的 Kac–Moody 上闭链为
 $ frac(1,2pi)integral_0^(2pi)op("tr")(Lambda_1(theta)Lambda_2'(theta))dif theta; $
 其规范余伴随作用与圆周向量场组成半直积，经典 Sugawara 势为 $D-frac(1,2kappa)op("tr")(A^2)$。

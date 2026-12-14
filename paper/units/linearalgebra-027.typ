@@ -31,7 +31,7 @@ $ op("per")(A) >= product_(i=1)^n A_(i i) $；
 
 永久式结论可由 Gram 分解及对称张量坐标的内积表示得到。设 $V$ 为实对称正定矩阵且 $b_i$ 均为正，则每个开象限中恰有一个 $y$ 满足
 $ y_i (V y)_i = b_i $，
-故全部解恰有 $2^n$ 个；这等价于用 $op("diag")(y)V o p("diag")(y)$ 将行和缩放为 $b$。若 $Delta_p(A)$ 表示前 $p$ 阶顺序主子式，定义
+故全部解恰有 $2^n$ 个；这等价于用 $op("diag")(y)V op("diag")(y)$ 将行和缩放为 $b$。若 $Delta_p(A)$ 表示前 $p$ 阶顺序主子式，定义
 $ q_kappa(A) = product_(i=1)^m Delta_i(A)^(kappa_i-kappa_(i+1)), quad kappa_(m+1)=0 $。
 正定矩阵的 $q_kappa(A)$ 为正，权具有可加性，常权 $(p,dots,p)$ 给出 $op("det")(A)^p$，并有相应的三角合同乘法公式。
 
