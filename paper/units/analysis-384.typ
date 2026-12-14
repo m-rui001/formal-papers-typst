@@ -30,7 +30,7 @@ $ integral_(-pi)^pi integral_(-pi)^pi f(x)K(x-y)f(y) dif y dif x <= integral_(-p
 $ integral_a^b (u')^2 dif x <= ((b-a)^2/2) integral_a^b (u'')^2 dif x , quad (u'(b))^2 <= (b-a) integral_a^b (u'')^2 dif x $，
 两个常数均由二次函数取等。]
 
-二阶导算子给出左端固定空间 $H^2_"cl"(a,b)$ 与 $L^2(a,b)$ 之间的拓扑同构，其逆为二重 Volterra 积分。四阶悬臂空间 $H^4_"cant"(a,b)=lr(\{u in H^4(a,b) | u(a)=u'(a)=u''(b)=u'''(b)=0\})$ 满足 $integral (D^4 u)v = integral (D^2 u)(D^2 v)$，其中 $v in H^2_"cl"(a,b)$，且在 $H^2_"cl"(a,b)$ 中稠密。设 $\si g m a$ 为 $(0,1)$ 上的退化权，加权空间 $H^2_"sigma"(0,1)$ 由 $u in H^1(0,1)$ 且 $sqrt(sigma)u'' in L^2(0,1)$ 的函数组成；在 $u(0)=0$ 的子空间上有 $norm(u)_(L^2)^2<=(1/2)norm(u')_(L^2)^2$。若弯矩 $M=sigma u''$ 属于 $H^1(0,1)$，则在强退化端点处 $M(0)=0$，并有相应的 Rellich 乘子恒等式。
+二阶导算子给出左端固定空间 $H^2_"cl"(a,b)$ 与 $L^2(a,b)$ 之间的拓扑同构，其逆为二重 Volterra 积分。四阶悬臂空间 $H^4_"cant"(a,b)=lr(\{u in H^4(a,b) | u(a)=u'(a)=u''(b)=u'''(b)=0\})$ 满足 $integral (D^4 u)v = integral (D^2 u)(D^2 v)$，其中 $v in H^2_"cl"(a,b)$，且在 $H^2_"cl"(a,b)$ 中稠密。设 $sigma$ 为 $(0,1)$ 上的退化权，加权空间 $H^2_"sigma"(0,1)$ 由 $u in H^1(0,1)$ 且 $sqrt(sigma)u'' in L^2(0,1)$ 的函数组成；在 $u(0)=0$ 的子空间上有 $norm(u)_(L^2)^2<=(1/2)norm(u')_(L^2)^2$。若弯矩 $M=sigma u''$ 属于 $H^1(0,1)$，则在强退化端点处 $M(0)=0$，并有相应的 Rellich 乘子恒等式。
 
 #definition[Bessel 对][设 $R in [0,infinity]$。系数对 $(V,W)$ 称为 $(0,R)$ 上的 Bessel 对，如果 Sturm–Liouville 方程 $(V y')'+W y=0$ 在 $(0,R)$ 上有严格正的 $C^1$ 解 $f$。]
 

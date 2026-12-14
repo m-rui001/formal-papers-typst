@@ -15,8 +15,8 @@ $ Sigma_(i j) (eta) = integral (T_i - m_i (eta)) (T_j - m_j (eta)) dif P_eta . $
 
 #proof[ 开集上 $h_eta$ 的各阶多项式矩可积，故可在积分号下求导；极小性排除了退化方向，从而给出协方差矩阵的正定性与均值参数的单射性。极大似然的刻画是驻点条件，其余由 $A$ 的凸性得到。 ]
 
-#example[Weibull 族与正态位置族][ 在正象限上取 $a(x) = product_(j=1)^d k_j x_j^(k_j - 1)$，$T_j (x) = x_j^(k_j)$，其中形状参数满足 $k_j > 0$。则独立 Weibull 分布落入上述指数族，其自然参数为 $eta_j = - l a m_j^(-k_j)$，落在开负象限中；在该象限上均值参数为 $-1 / eta_j = l a m_j^(k_j)$，协方差矩阵为对角阵，对角元为 $1 / eta_j^2$，且该族极小。在非负权重、总权为正且观测为正的条件下，加权极大似然的尺度参数为
-$ l a m_j = lr(( (sum_(i in s) w_i x_(i j)^(k_j)) / (sum_(i in s) w_i) ))^(1 / k_j) , $
+#example[Weibull 族与正态位置族][ 在正象限上取 $a(x) = product_(j=1)^d k_j x_j^(k_j - 1)$，$T_j (x) = x_j^(k_j)$，其中形状参数满足 $k_j > 0$。则独立 Weibull 分布落入上述指数族，其自然参数为 $eta_j = - lambda_j^(-k_j)$，落在开负象限中；在该象限上均值参数为 $-1 / eta_j = lambda_j^(k_j)$，协方差矩阵为对角阵，对角元为 $1 / eta_j^2$，且该族极小。在非负权重、总权为正且观测为正的条件下，加权极大似然的尺度参数为
+$ lambda_j = lr(( (sum_(i in s) w_i x_(i j)^(k_j)) / (sum_(i in s) w_i) ))^(1 / k_j) , $
 并且唯一。对一维正态位置族，取 $a(x) = (2 pi)^(-1/2) exp(- x^2 / 2)$，$T(x) = x$，则自然参数域为整个 $bb(R)$，$A(eta) = eta^2 / 2$，$P_eta$ 为方差为 $1$、均值为 $eta$ 的正态分布，均值参数为 $eta$，协方差为 $1$，且该族极小。 ]
 
 设 $X$ 为指标集，$k : X times X -> bb(R)$ 为核，$Z = (z_i)_(i in I)$ 为有限节点族，$Y = (y_i)_(i in I)$ 为观测值。

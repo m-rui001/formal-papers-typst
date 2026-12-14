@@ -5,7 +5,7 @@ $ op("str")(A)=A_(0 0)+A_(1 1)-A_(2 2)-A_(3 3) $。
 超迹为零的矩阵构成 $frak("sl")(2|2)$，其标量中心为 $bb(C)I$，故
 $ frak("psl")(2|2)=frak("sl")(2|2)/bb(C)I $。
 令 $hat(A)(1,1)$ 为 $frak("psl")(2|2)$ 的 Laurent 环部分与中心元 $K$、伸缩导子 $d$ 的线性直和。它具有由负幂零部分、Cartan 部分和正幂零部分组成的标准三角分解。其 Cartan 子代数是四维的，以 $(Lambda_0,theta,alpha_2,delta)$ 为基；有限 Cartan 子代数是对角超迹零矩阵模去标量直线所得的二维空间。在坐标 $u=(u_0,u_theta,u_2,u_delta)$ 下，不变对称非退化形式为
-$ B(u,v)=u_0v_delta+u_d e l t a v_0+2u_t h e t a v_theta-2u_2v_2 $。
+$ B(u,v)=u_0v_delta+u_delta v_0+2u_theta v_theta-2u_2v_2 $。
 简单根与 Weyl 向量取为
 $ alpha_0=delta-theta, quad alpha_1=alpha_3=frac(theta-alpha_2,2), quad rho=-frac(alpha_1+alpha_3,2) $，
 其 Gram 矩阵正是对称化 Cartan 矩阵。
@@ -13,7 +13,7 @@ $ alpha_0=delta-theta, quad alpha_1=alpha_3=frac(theta-alpha_2,2), quad rho=-fra
 对非迷向根 $alpha$，权 $u$ 称为在 $alpha$ 处可积，若
 $ B(alpha,alpha)!=0, quad frac(2B(u,alpha),B(alpha,alpha))in bb(N) $。
 在 $alpha_0$ 处，这等价于 $B(u+rho,alpha_0)$ 为正整数。基准权为
-$ Lambda^{[K(m),m_2]}=-m L a m b d a_0-frac(m_2,2)(alpha_1+alpha_3) $；
+$ Lambda^{[K(m),m_2]}=-m Lambda_0-frac(m_2,2)(alpha_1+alpha_3) $；
 主可容许权由四类简单子集 I–IV 及点作用给出，其级为 $-m/M$。谱流扭曲为
 $ w_0=r_(alpha_2)t_(alpha_2/2) $。
 取 $x_(upright("QHR"))=theta/2$，量子约化的中心荷、荷与共形权分别为

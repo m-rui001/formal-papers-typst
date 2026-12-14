@@ -39,7 +39,7 @@ $ alpha(a dot x)=a alpha(x), quad lr([x,a dot y])=a dot lr([x,y])+alpha(x)(a) do
 对 $(R,A)$-模 $M$，一个 $(A,L)$-联络是 $R$-线性的算子族 $nabla_x$，满足
 $ nabla_(a dot x)m=a nabla_x m, quad nabla_x(a m)=lr([x,a])m+a nabla_x m $。
 联络构成 $op("Hom")_A(L,op("End")_A(M))$ 上的仿射 torsor，其曲率为
-$ R_nabla(x,y)=nabla_x n a b l a_y-nabla_y n a b l a_x-nabla_lr([x,y]) $。
+$ R_nabla(x,y)=nabla_x nabla_y-nabla_y nabla_x-nabla_lr([x,y]) $。
 
 #theorem[平坦联络与 Rinehart 上同调][联络平坦当且仅当 $R_nabla=0$，也当且仅当 $d_1^nabla d_0^nabla=0$。平坦联络与 $M$ 上的 Lie–Rinehart 模结构一一对应；内 Hom、对偶及张量积联络保持平坦性，曲率满足代数与微分 Bianchi 恒等式。平坦联络的外微分平方为零，因而定义 Rinehart 上同调。]
 

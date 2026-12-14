@@ -19,20 +19,20 @@ $ Delta(t_(i j)^(m))=sum_(k=1)^2 sum_(r=0)^m t_(i k)^(r) times.o t_(k j)^(m-r) $
 泛性质与归纳原理直接来自商代数的定义。三角分解由换位包含关系及对生成元词长的归纳得到，顶点嵌入的像由其定义生成元生成。低次公式由秩一关系逐次换位得到；Gauss 分解及生成元上的计算验证其余同态，余结合性只需在低次生成元上检验。
 ]
 
-在无穷远形式 Laurent 级数环 $bb(C)((u^(-1)))$ 中，多项式自然嵌入，平移 $u arrow.r u+c$ 与非零伸缩 $u arrow.r u/d$ 均诱导代数自同构。给定 $\mu:bb(N) -> bb(C)$，定义权级数
+在无穷远形式 Laurent 级数环 $bb(C)((u^(-1)))$ 中，多项式自然嵌入，平移 $u arrow.r u+c$ 与非零伸缩 $u arrow.r u/d$ 均诱导代数自同构。给定 $mu:bb(N) -> bb(C)$，定义权级数
 $ W_mu(u)=1+sum_(r>=0)mu_r u^(-r-1) $
-若 $P in bb(C)[u]$ 首一且 $W_mu(u)=frac(P(u+d),P(u))$，则称 $P$ 为权序列 $\mu$、平移参数 $d$ 的 Drinfeld 多项式。两个权级数相乘时，第 $r$ 个系数为
+若 $P in bb(C)[u]$ 首一且 $W_mu(u)=frac(P(u+d),P(u))$，则称 $P$ 为权序列 $mu$、平移参数 $d$ 的 Drinfeld 多项式。两个权级数相乘时，第 $r$ 个系数为
 $ mu_r+nu_r+sum_(s=0)^(r-1)mu_s nu_(r-1-s) $
 其中空和取零。
 
 #theorem[Laurent 分解与伸缩][
-若 $\mu_0=n in bb(N)$，则存在唯一首一 $n$ 次形式 Laurent 级数 $Q$ 满足
+若 $mu_0=n in bb(N)$，则存在唯一首一 $n$ 次形式 Laurent 级数 $Q$ 满足
 $ W_mu(u)=frac(Q(u+1),Q(u)) $
 其非负次系数可递归确定；$Q$ 是多项式当且仅当其关于 $u$ 的负次项全部消失。若 $d !=0$ 且 $tilde(P)$ 首一，则
 $ frac(tilde(P)(u+1),tilde(P)(u))=1+sum_(r>=0)d^(-r-1)mu_r u^(-r-1) $
 当且仅当 $P(u)=d^(op("deg") tilde(P))tilde(P)(u/d)$ 满足
 $ frac(P(u+d),P(u))=1+sum_(r>=0)mu_r u^(-r-1) $
-特别地，首一 Drinfeld 多项式唯一，且 $\mu_0=d op("deg") P$。
+特别地，首一 Drinfeld 多项式唯一，且 $mu_0=d op("deg") P$。
 ]
 #proof[
 逐次比较 $u^(-r-1)$ 的系数得到递推式，从而给出存在唯一性。伸缩结论由代入 $u/d$ 得到。负次项全部消失等价于级数仅含有限个非负次项，因而恰为多项式。

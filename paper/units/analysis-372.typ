@@ -1,6 +1,6 @@
 == 加权序列空间及其对偶
 
-设 $\io t a$ 为指标集，$w : \io t a -> bb(R)$ 满足 $w_i > 0$，$X$ 为赋范加法交换群。对 $p in [0, infinity]$，加权序列空间 $ell^p_w(iota, X)$ 由所有使 $(w_i norm(f_i))_(i in iota) in ell^p$ 的族 $f : iota -> X$ 组成，范数即该加权范数列的 $ell^p$ 范数。构造时不要求 $X$ 上有实数数乘：先在每个坐标上把范数换成 $r norm(x)$（$r > 0$），再取依坐标的 $ell^p$ 空间。于是 $norm(f) = sup_i w_i norm(f_i)$（$p = infinity$），$norm(f) = sum_i w_i norm(f_i)$（$p = 1$），而对 $0 < p < infinity$ 有 $sum_i (w_i norm(f_i))^p = norm(f)^p$。逐坐标的加法、数乘与有限和按定义成立，坐标求值算子连续且范数不超过 $w_i^(-1)$。
+设 $iota$ 为指标集，$w : iota -> bb(R)$ 满足 $w_i > 0$，$X$ 为赋范加法交换群。对 $p in [0, infinity]$，加权序列空间 $ell^p_w(iota, X)$ 由所有使 $(w_i norm(f_i))_(i in iota) in ell^p$ 的族 $f : iota -> X$ 组成，范数即该加权范数列的 $ell^p$ 范数。构造时不要求 $X$ 上有实数数乘：先在每个坐标上把范数换成 $r norm(x)$（$r > 0$），再取依坐标的 $ell^p$ 空间。于是 $norm(f) = sup_i w_i norm(f_i)$（$p = infinity$），$norm(f) = sum_i w_i norm(f_i)$（$p = 1$），而对 $0 < p < infinity$ 有 $sum_i (w_i norm(f_i))^p = norm(f)^p$。逐坐标的加法、数乘与有限和按定义成立，坐标求值算子连续且范数不超过 $w_i^(-1)$。
 
 #definition[加权零序列空间][对严格正权 $w$，$c_0(w, X)$ 是所有满足 $w_i norm(f_i) -> 0$（沿余有限滤子）的族 $f : iota -> X$ 构成的空间，范数为 $sup_i w_i norm(f_i)$。]
 

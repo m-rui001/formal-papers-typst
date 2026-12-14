@@ -45,7 +45,7 @@ $ Phi:S^3 times S^3 arrow.r.twohead op("SO")(4), quad Phi(a,b)(x)=a x overline(b
 若 $2$ 在 $R$ 中可逆，则
 $ (p,t) arrow.r.bar p+frac(1,2)epsilon t p $
 给出单位四元数 $p$ 与纯元 $t$ 的乘积到位偶四元数群的 bijection，并将该群分解为纯平移群与单位四元数群的半直积。其螺旋作用为
-$ q tack.r v=p v o v e r l i n e(p)+d o v e r l i n e(p)-p o v e r l i n e(d). $
+$ q tack.r v=p v overline(p)+d overline(p)-p overline(d). $
 ]
 #proof[比较乘积的对偶部分，并利用 Study 条件验证参数化及其逆；半直积乘法律由平移部分被旋转共轭得到。]
 

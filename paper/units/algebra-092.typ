@@ -10,7 +10,7 @@ $ a dot lr([b,c,d]) = lr([a dot b, a dot c, a dot d]), quad lr([a,b,c]) dot d = 
 
 在乘积堆 $T times T$ 上，
 $ (a,x) op("tw")_e (b,y) = (a dot b, lr([a dot y, e dot x dot y, x dot b])), quad (a,x) op("sd")_e (b,y) = (a dot b, lr([a dot y, e, x dot b])) $
-分别是扭曲积与半直积乘法：$e$ 为中心元时前者是桁乘法，$e$ 为吸收元时后者是桁乘法，且此时二者同构。图 $lr(\{ (f(x), x) | x in T \})$ 为子桁，当且仅当 $f$ 是堆同态并满足带权 Rota–Baxter 型恒等式，例如 $f(x) dot f(y) = f(lr([f(x) dot y, e, x dot f(y)]))$。乘法 $(a,x) t r i a n g l e r i g h t (b,y) = (a dot b, a dot y)$ 与 $(a,x) t r i a n g l e l e f t (b,y) = (a dot b, x dot b)$ 也给出桁，其图子桁分别由左、右平均恒等式 $f(x) dot f(y) = f(f(x) dot y)$ 与 $f(x) dot f(y) = f(x dot f(y))$ 刻画。
+分别是扭曲积与半直积乘法：$e$ 为中心元时前者是桁乘法，$e$ 为吸收元时后者是桁乘法，且此时二者同构。图 $lr(\{ (f(x), x) | x in T \})$ 为子桁，当且仅当 $f$ 是堆同态并满足带权 Rota–Baxter 型恒等式，例如 $f(x) dot f(y) = f(lr([f(x) dot y, e, x dot f(y)]))$。乘法 $(a,x) triangle.r (b,y) = (a dot b, a dot y)$ 与 $(a,x) triangle.l (b,y) = (a dot b, x dot b)$ 也给出桁，其图子桁分别由左、右平均恒等式 $f(x) dot f(y) = f(f(x) dot y)$ 与 $f(x) dot f(y) = f(x dot f(y))$ 刻画。
 
 #theorem[Prüfer–Baer–Brzeziński 对应][$T$ 上的三元运算可写成某个阿贝尔群结构下的 $x-y+z$，当且仅当 $T$ 非空且该运算满足阿贝尔堆公理。桁可括号化当且仅当其乘法半群可扩张为群；此时 $1$-收缩连同原乘法是双侧左括号。反之，双侧左括号 $A$ 以 $lr([x,y,z]) = x-y+z$ 及原乘法成为可括号化桁。]
 #proof[固定基点后，堆公理给出收缩群的结合律、交换律与逆元，故非空堆与阿贝尔群互相确定。可括号化时，单位元与逆元使乘法成为群，两侧分配律把 $x +_1 y$ 翻译为左、右括号恒等式；反向由括号恒等式与群公理直接验证。]

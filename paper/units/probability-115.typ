@@ -18,7 +18,7 @@ $ hat(mu)_N = 1/N sum_(k=1)^N f(Z_k) p(Z_k) / q(Z_k) $。
 样本平均近似考虑有限决策集上的经验最优化。
 
 #theorem[样本平均近似][
-设 $F : X times Xi -> RR$ 为场景成本，$D subset X$ 为非空有限决策集，$\xi_1, dots, \xi_N$ 独立同分布，经验目标为 $hat(v)_N(x) = 1/N sum_(i=1)^N F(x, xi_i)$，$hat(v)_N^star = min_(x in D) hat(v)_N(x)$。若各 $F(x, xi_i)$ 可积，则 $hat(v)_N(x)$ 逐点无偏且方差为 $sigma^2(x) / N$，最优值有向下的偏差 $bb(E) hat(v)_N^star <= min_(x in D) bb(E) F(x, xi)$；若方差一致有界，则 $hat(v)_N^star$ 依概率收敛到真最优值，在独立同分布乘积测度下该收敛几乎必然成立，且经验最优解集最终落入真最优解集。
+设 $F : X times Xi -> RR$ 为场景成本，$D subset X$ 为非空有限决策集，$xi_1, dots, xi_N$ 独立同分布，经验目标为 $hat(v)_N(x) = 1/N sum_(i=1)^N F(x, xi_i)$，$hat(v)_N^star = min_(x in D) hat(v)_N(x)$。若各 $F(x, xi_i)$ 可积，则 $hat(v)_N(x)$ 逐点无偏且方差为 $sigma^2(x) / N$，最优值有向下的偏差 $bb(E) hat(v)_N^star <= min_(x in D) bb(E) F(x, xi)$；若方差一致有界，则 $hat(v)_N^star$ 依概率收敛到真最优值，在独立同分布乘积测度下该收敛几乎必然成立，且经验最优解集最终落入真最优解集。
 ]
 
 #proof[逐点无偏性与方差来自独立性与二阶矩计算；向下偏差来自有限个随机变量最小值的期望不超过期望的最小值；收敛由逐点 Chebyshev 估计、最小值算子的 Lipschitz 稳定性与有限决策集上的 Borel–Cantelli 论证给出。]

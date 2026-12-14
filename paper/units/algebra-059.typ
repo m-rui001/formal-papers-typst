@@ -1,15 +1,15 @@
 == 序半群、实二次模、伪 BL 代数与相对一致收敛
 
 #definition[有序半群、理想与格林关系][设 $S$ 为偏序半群，且乘法对两个变量单调。集合 $A$ 的下闭包定义为
-$ A^d o w n a r r o w = lr(\{ x in S | exists a in A, x <= a \}) $。
+$ A^arrow.b = lr(\{ x in S | exists a in A, x <= a \}) $。
 若存在 $x$ 使 $a <= a x a$，则称 $a$ 为有序正则元；满足 $a <= a b a$ 与 $b <= b a b$ 的 $b$ 称为其有序逆元。非空下集在左、右或双侧乘法下封闭时，分别称为相应理想。主理想为
-$ L(a)=({a} union S a)^d o w n a r r o w, quad R(a)=({a} union a S)^d o w n a r r o w, quad J(a)=({a} union S a union a S union S a S)^d o w n a r r o w $。
+$ L(a)=({a} union S a)^arrow.b, quad R(a)=({a} union a S)^arrow.b, quad J(a)=({a} union S a union a S union S a S)^arrow.b $。
 格林关系 $cal(L),cal(R),cal(J)$ 分别由相应主理想相等定义，$cal(H)=cal(L) inter cal(R)$，而 $cal(D)$ 是由 $cal(L)$ 与 $cal(R)$ 生成的等价关系。乘法封闭子集若本身为逆有序半群，包含每个元素的一个有序逆元，且其中同一元素的逆元彼此 $cal(H)$-相关，则称为逆横截。]
 
 下闭包幂等，且等于自身的集合恰为下集；下闭包乘法满足
-$ (A^d o w n a r r o w B^d o w n a r r o w)^d o w n a r r o w=(A B)^d o w n a r r o w $，
+$ (A^arrow.b B^arrow.b)^arrow.b=(A B)^arrow.b $，
 正幂在子半群集合上随指数增大而缩小。左、右理想都是拟理想，拟理想都是双理想，且恰为某个右理想与左理想的交。正则性等价于对所有右理想 $R$ 和左理想 $L$ 都有
-$ (R L)^d o w n a r r o w=R inter L $。
+$ (R L)^arrow.b=R inter L $。
 在正则有序半群中，$a cal(L) b$ 当且仅当存在 $x,y$ 使 $a <= x b$、$b <= y a$。若交换半群具有吸收顶元 $z$，即对所有 $a$ 有 $a <= z$ 且 $z a=z$，则所有主左理想均为 $S$，格林关系 $cal(L)$ 为全关系，并且不存在真双边理想。
 
 #definition[二次模、实根与阿基米德性][设 $R$ 为交换环。加法子幺半群 $M$ 称为二次模，若 $1 in M$，且对任意 $a in R$、$x in M$ 有 $a^2 x in M$。由 $G$ 生成的二次模 $M_G$ 是由平方元及 $a^2g$ 加法生成的子幺半群，预序闭包 $T_G$ 是由平方元与 $G$ 生成的子半环。理想 $I$ 称为实理想，若 $s$ 为平方和且 $a^2+s in I$ 时必有 $a in I$；其实根由条件 $a^(2m)+s in I$ 刻画。若 $x,y in M$ 且 $x+y in I$ 时总有 $x in I$，则称 $I$ 为 $M$-凸的。对实代数 $A$，实特征轨迹为

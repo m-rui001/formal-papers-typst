@@ -3,10 +3,10 @@
 设 $X$ 为实赋范向量空间，$M$ 为扩张伪度量空间。对自然数 $m$，记 $cal(K)_m(X)$ 为 $X$ 中所有非空紧凸子集 $K$ 所成的族，其中 $K$ 的仿射包的方向空间的实维数不超过 $m$。零维成员恰为单点集，一维成员恰为闭线段；若 $X$ 有限维且维数不超过 $m$，则一切非空紧凸集都属于 $cal(K)_m(X)$。有限性指数 $ell(m, X) = min(m+1, "dim"_(bb(R)) X)$ 与有限性数 $N(m, X) = 2^(ell(m, X))$ 分别控制平衡加细的深度与有限性原理所需的点数。
 
 #definition[平衡加细与核][设 $F$ 为从 $M$ 到 $X$ 的子集族的映射，$lambda > 0$。对每个 $x in M$ 令
-$ cal(B)_l a m b d a b d a(F)(x) = inter.big_(z in M) (F(z) + overline(B)(0, lambda d(x, z))) $，
+$ cal(B)_lambda b d a(F)(x) = inter.big_(z in M) (F(z) + overline(B)(0, lambda d(x, z))) $，
 其中 $overline(B)(0, r)$ 为闭球。若对一切 $x in M$ 有 $G(x) subset.eq F(x)$ 与 $G(x) in cal(K)_m(X)$，且对一切 $x, y in M$ 有 $d_H(G(x), G(y)) <= gamma d(x, y)$，则称 $G$ 为 $F$ 的 $gamma$-核。]
 
-每个 $lambda$-Lipschitz 选择都取值于 $cal(B)_l a m b d a b d a(F)$，所以 $cal(B)_l a m b d a b d a$ 的不动点恰好是 $lambda$-Hausdorff-Lipschitz 映射，而 $G$ 是 $gamma$-核当且仅当 $cal(B)_gamma(G) = G$。沿参数序列反复加细所得的映射在逐点非空且再加一步不再变化时即为核。两个猜想彼此等价；$m = 0$ 时二者无条件成立，此时两点上的 $1$-Lipschitz 选择已给出全局的 $1$-Lipschitz 选择。
+每个 $lambda$-Lipschitz 选择都取值于 $cal(B)_lambda b d a(F)$，所以 $cal(B)_lambda b d a$ 的不动点恰好是 $lambda$-Hausdorff-Lipschitz 映射，而 $G$ 是 $gamma$-核当且仅当 $cal(B)_gamma(G) = G$。沿参数序列反复加细所得的映射在逐点非空且再加一步不再变化时即为核。两个猜想彼此等价；$m = 0$ 时二者无条件成立，此时两点上的 $1$-Lipschitz 选择已给出全局的 $1$-Lipschitz 选择。
 
 #theorem[有限性原理][设 $F$ 的值均在 $cal(K)_m(X)$ 中。若 $F$ 在每个基数不超过 $N(m, X)$ 的有限集上都容许 $1$-Lipschitz 选择，则存在依赖于 $M$、$X$ 与 $m$ 的常数 $gamma > 0$，使 $F$ 有全局的 $gamma$-Lipschitz 选择。]
 

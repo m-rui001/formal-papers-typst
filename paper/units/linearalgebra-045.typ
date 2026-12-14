@@ -12,7 +12,7 @@ $ abs(cal(P)_n)=4^(n+1), quad abs(overline(cal(P))_n)=4^n, quad overline(cal(P))
 
 #proof[由单比特乘法表与张量积得到迹正交性；正交性和维数计数给出基及展开，四次相位参数与辛配对给出群阶、投影群同构及换位律。]
 
-Pauli、Hadamard、$S$、$T$ 及其嵌入、张量积和控制门均为酉门，且 $T^2=S$；在目标位以 Hadamard 共轭三比特多控制 $Z$ 门得到 Toffoli 门。矩阵作用与算子复合相容，酉作用保范数；秩一投影按 $M(psi psi^dagger)M^dagger=(M p s i)(M p s i)^dagger$ 变换，张量态与张量门相容，最大纠缠态 $2^(-n/2)sum_x e_x times.o e_x$ 归一化。
+Pauli、Hadamard、$S$、$T$ 及其嵌入、张量积和控制门均为酉门，且 $T^2=S$；在目标位以 Hadamard 共轭三比特多控制 $Z$ 门得到 Toffoli 门。矩阵作用与算子复合相容，酉作用保范数；秩一投影按 $M(psi psi^dagger)M^dagger=(M psi)(M psi)^dagger$ 变换，张量态与张量门相容，最大纠缠态 $2^(-n/2)sum_x e_x times.o e_x$ 归一化。
 
 若 $A$ 为 Hermitian 矩阵，则 $U_A(t)=op("exp")(-i t A)$ 满足
 $ U_A(t+s)=U_A(t)U_A(s), quad U_A(t)^dagger=U_A(-t), quad norm(U_A(t)psi)=norm(psi). $
@@ -26,7 +26,7 @@ Pauli 向量满足乘法恒等式及闭式指数公式；零平方和的例外�
 完全正性要求所有有限块扩张均保持正性；Kraus 形式 $rho arrow.r sum_s L_s rho L_s^dagger$ 总是完全正的。量子信道是完全正且保迹的超算子，其 Hilbert–Schmidt 对偶保单位元当且仅当原映射保迹，并可拉回 POVM。退极化信道为 $Gamma_t(rho)=t rho+(1-t)op("tr")(rho)I/d$，在量子比特情形可取 $t in [-1/3,1]$。量子仪器是总和为信道的完全正超算子族，Lüders 仪器 $rho arrow.r A_i^(1/2)rho A_i^(1/2)$ 与原 POVM 相容。
 
 对归一化态 $psi$ 和对称算子 $A,B$，记
-$ "Cov"_psi(A,B)=frac(1,2)lr(chevron.l psi,(A B+B A)psi chevron.r)-lr(chevron.l psi,A p s i chevron.r)lr(chevron.l psi,B p s i chevron.r). $
+$ "Cov"_psi(A,B)=frac(1,2)lr(chevron.l psi,(A B+B A)psi chevron.r)-lr(chevron.l psi,A psi chevron.r)lr(chevron.l psi,B psi chevron.r). $
 
 #theorem[Robertson–Schrödinger 不等式][令 $"Var"_psi(A)="Cov"_psi(A,A)$，则
 $ "Var"_psi(A)"Var"_psi(B)>="Cov"_psi(A,B)^2+frac(1,4)abs(lr(chevron.l psi,[A,B]psi chevron.r))^2, $

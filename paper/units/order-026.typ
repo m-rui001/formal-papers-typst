@@ -4,9 +4,9 @@
 设 $P$ 为偏序集，定义
 $ cal(C)(p)=lr(\{A subset.eq P | p=op("sup") A\}) $。
 非极大元 $q$ 称为交素元，若
-$ x s q c a p y<=q => x<=q or y<=q $。
+$ x inter.sq y<=q => x<=q or y<=q $。
 若每个 $not(a<=b)$ 都有交素元 $q$ 满足 $b<=q$ 且 $not(a<=q)$，则称 $P$ 有足够交素元。格 $L$ 称为上确界—交分配的，若对每个存在的上确界 $s=op("sup") A$ 及每个 $b$，
-$ s s q c a p b=op("sup") lr(\{a s q c a p b | a in A\}) $。
+$ s inter.sq b=op("sup") lr(\{a inter.sq b | a in A\}) $。
 ]
 这些概念在序同构下保持不变。
 
@@ -16,32 +16,32 @@ $ s s q c a p b=op("sup") lr(\{a s q c a p b | a in A\}) $。
 开集格、幂集、线性序、框架及逐点乘积有足够交素元；$bb(Q)$ 的正则开集代数则没有。五元菱形 $M_3$ 同时破坏上确界—交分配与素分离。有限或余有限子集组成的布尔代数中，交素元恰为单点补集，故它有足够交素元且上确界—交分配；底集无限时该代数不完备。
 
 在格 $L$ 中，$x$ 在 $lr([a,b])$ 内的相对补集为
-$ "Rel"(a,b,x)=lr(\{y | x s q c u p y=b and x s q c a p y=a\}) $。
+$ "Rel"(a,b,x)=lr(\{y | x union.sq y=b and x inter.sq y=a\}) $。
 若每个非空闭区间都是补格，则称 $L$ 相对补；有界相对补格是补格，补模格相对补。三元组 $(a,b,c)$ 分别称为分配的和模的，若
-$ (a s q c u p b) s q c a p c=(a s q c a p c) s q c u p (b s q c a p c) $，
+$ (a union.sq b) inter.sq c=(a inter.sq c) union.sq (b inter.sq c) $，
 以及 $a<=c$ 且
-$ (a s q c u p b) s q c a p c=a s q c u p (b s q c a p c) $。
+$ (a union.sq b) inter.sq c=a union.sq (b inter.sq c) $。
 偏序集中的相应概念以共同上、下界锥定义；有界时，无界偏序补与通常补一致。
 #theorem[相对补的唯一性与强迫存在][
 若 $y,z in "Rel"(a,b,x)$，且 $(x,y,z)$、$(x,z,y)$ 均为分配三元组，则 $y=z$。若 $L$ 为模格，$a<=x<=b$，$lr([a,b]) subset.eq lr([u,v])$，且 $y$ 是 $x$ 在 $lr([u,v])$ 中的补，则
-$ (a s q c u p y) s q c a p b in "Rel"(a,b,x) $。
+$ (a union.sq y) inter.sq b in "Rel"(a,b,x) $。
 ]
 #proof[两组分配等式分别给出 $y<=z$ 与 $z<=y$。模律将大区间中的补关系截取到 $lr([a,b])$，从而所得元素与 $x$ 的并、交分别为 $b,a$。]
-若 $x,y$ 是有界格中的补元，则 $(a s q c u p y) s q c a p b$ 与 $a s q c u p (y s q c a p b)$ 同时成为相对补，当且仅当 $(a,y,x)$ 与 $(x,y,b)$ 均为模三元组。偏序版本要求相应上下界锥具有极值；八元分级偏序说明这一要求不可省略。
+若 $x,y$ 是有界格中的补元，则 $(a union.sq y) inter.sq b$ 与 $a union.sq (y inter.sq b)$ 同时成为相对补，当且仅当 $(a,y,x)$ 与 $(x,y,b)$ 均为模三元组。偏序版本要求相应上下界锥具有极值；八元分级偏序说明这一要求不可省略。
 
-上半模条件为：若 $a$ 被 $a s q c u p b$ 覆盖，则 $a s q c a p b$ 被 $b$ 覆盖；下半模为其对偶，闭区间继承相应性质。Dedekind–Birkhoff 定理指出，有界上或下半模格中，一条从 $bot$ 到 $top$ 的饱和覆盖链界住所有严格链及其 Krull 维数，因而该格有限维。有限维有界下半模格满足
-$ op("rank")(a)+op("rank")(b)<=op("rank")(a s q c u p b)+op("rank")(a s q c a p b) $，
+上半模条件为：若 $a$ 被 $a union.sq b$ 覆盖，则 $a inter.sq b$ 被 $b$ 覆盖；下半模为其对偶，闭区间继承相应性质。Dedekind–Birkhoff 定理指出，有界上或下半模格中，一条从 $bot$ 到 $top$ 的饱和覆盖链界住所有严格链及其 Krull 维数，因而该格有限维。有限维有界下半模格满足
+$ op("rank")(a)+op("rank")(b)<=op("rank")(a union.sq b)+op("rank")(a inter.sq b) $，
 上下半模同时成立时取等号。Birkhoff 判别表明，有限维格是模格，当且仅当它同时为上、下半模格。
 
 设 $A$ 为有界交换整剩余格，即交换剩余格且所有 $x<=1$；于是 $1=top$，并有
 $ x dot y<=z <=> x<=(y=>z) $。
 其基本演算包括
-$ x<=y <=> (x=>y)=1 $、$x dot y<=x s q c a p y$ 以及
+$ x<=y <=> (x=>y)=1 $、$x dot y<=x inter.sq y$ 以及
 $ (x dot y)=>z=x=>(y=>z) $。
 布尔格、Gödel 链及乘积给出典型模型。乘法 $1$-滤子对交与乘法封闭且向上封闭；在交换情形，滤子与同余按包含关系同构，核的商同构于同态的像。
 
 滤子 $F$ 称为真滤子，若 $F!=top$；真滤子 $P$ 称为素滤子，若
-$ x s q c u p y in P => x in P or y in P $。
+$ x union.sq y in P => x in P or y in P $。
 素滤子谱 $op("Spec")(A)$ 按包含关系排序。滤子格与同余格均分配，素滤子等价于其中的交素元与交不可约元。Krull 分离定理断言，若 $F$ 与非空并封闭集不相交，则存在包含 $F$ 且仍与该集合不相交的素滤子；特别地，每个真滤子等于包含它的全部素滤子之交，而所有素滤子之交为 $lr(\{1\})$。
 
 布尔补对诱导因子同余及相应商格的直积分解；直接不可约性等价于只有 $bot,top$ 两个补幂等元，次直不可约性蕴含直接不可约性。$A$ 是 $(Q_i)_i$ 的次直积，当且仅当存在滤子族 $(F_i)_i$ 满足
@@ -57,10 +57,10 @@ $ a +_d b=op("inv")(op("inv")(b) dot op("inv")(a)) $。
 若交换剩余格的最小同余交不可约，则负锥中的 $1$ 并不可约。
 #theorem[扭结构与双重除法局部化][
 设 $S$ 为剩余格有序半群，记 $l,r$ 为左、右剩余。全扭结构的载体为 $S times S^"op"$，乘法为
-$ (a,b) dot (a',b')=(a dot a',r(b',a) s q c a p l(a',b)) $，
+$ (a,b) dot (a',b')=(a dot a',r(b',a) inter.sq l(a',b)) $，
 交换坐标给出对合。对任意剩余格 $S$ 及 $i in S$，
-$ "Tw"(S,i)=lr(\{(a,b) | a dot b s q c u p b dot a<=i\}) $
+$ "Tw"(S,i)=lr(\{(a,b) | a dot b union.sq b dot a<=i\}) $
 是以 $(1,i)$ 为单位、$(i,1)$ 为对偶化元的对合剩余格，并同构于 $(1,i)$ 的双重除法像；交换性与分配性由 $S$ 继承，且该结构为奇结构当且仅当 $i=1$。
 ]
-#proof[双重除法算子在 $(1,i)$ 上将 $(a,b)$ 变为 $lr((a s q c a p r(i,b) s q c a p l(b,i),b))$，其不动点条件恰为 $a dot b s q c u p b dot a<=i$。因此其像就是局部扭结构的载体，而运算与坐标交换对合均在像上封闭。]
+#proof[双重除法算子在 $(1,i)$ 上将 $(a,b)$ 变为 $lr((a inter.sq r(i,b) inter.sq l(b,i),b))$，其不动点条件恰为 $a dot b union.sq b dot a<=i$。因此其像就是局部扭结构的载体，而运算与坐标交换对合均在像上封闭。]
 二值格上的两种局部化分别给出四元 Belnap–Dunn 格与三元链；三值 Gödel 链和 Łukasiewicz 链上的相应结构分别有五个与六个元素。

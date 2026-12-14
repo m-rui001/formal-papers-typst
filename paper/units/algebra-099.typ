@@ -1,6 +1,6 @@
 == 斜左括号的结构、级数与群论对应
 
-#definition[斜左括号][设 $(A,+)$ 与 $(A,\cdot)$ 是同一载体上的两个群，$0=1$，并且
+#definition[斜左括号][设 $(A,+)$ 与 $(A,dot.op)$ 是同一载体上的两个群，$0=1$，并且
 $ a dot (b+c)=a dot b+a dot c-a $。
 令 $lambda_a(b)=-a+a dot b$，则 $lambda_a$ 是加法群自同构，各 $lambda_a$ 构成乘法群到 $op("Aut")(A,+)$ 的同态，且 $a dot b=a+lambda_a(b)$。]
 

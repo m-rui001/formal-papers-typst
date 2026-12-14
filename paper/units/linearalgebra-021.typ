@@ -31,7 +31,7 @@ Woodbury 公式给出
 $ (K^{-1}+lambda^{-1}F^T F)^{-1}=K-K F^T(F K F^T+lambda I)^{-1}F K, $
 而精确配方给出唯一全局极小点
 $ x_"opt"=m_0-K F^T(F K F^T+lambda I)^{-1}(F m_0+b). $
-在实数域或复数域上，若 $d>0$、$mu>=0$ 且 $Psi$ 半正定，则 $d I+mu U P s i U^*$ 正定。
+在实数域或复数域上，若 $d>0$、$mu>=0$ 且 $Psi$ 半正定，则 $d I+mu U Psi U^*$ 正定。
 
 给定实矩阵 $A,B$ 及权重 $w$，令
 $ cal(L)_w(G)=sum_i sum_j w_i(A_(j i)-(G B)_(j i))^2, quad S_w=B op("diag")(w)B^T, quad T_w=A op("diag")(w)B^T, $
@@ -61,7 +61,7 @@ $ op("rank")((A+U V^*)^+-A^+)<=2r. $
 列 Vandermonde 矩阵 $V_M(z)$ 定义为平移参数为 $1$ 的矩形 Vandermonde 矩阵的转置。在域上，若其列数不超过行数且生成元两两不同，则它满列秩；若两组生成元对 $(a_p,b_p)$ 两两不同，则相应列 Vandermonde 矩阵的逐列 Khatri–Rao 积也满列秩。
 
 对含幺结合环上的 $Phi in M_n(R)$，其 Zelisko 群为
-$ cal(G)_Phi=lr(\{H in op("GL")_n(R) | exists S in op("GL")_n(R), H P h i=Phi S\}). $
+$ cal(G)_Phi=lr(\{H in op("GL")_n(R) | exists S in op("GL")_n(R), H Phi=Phi S\}). $
 右乘可逆矩阵不改变该群。对整环上的正则对角矩阵 $Phi=op("diag")(phi)$，
 $ H in cal(G)_Phi arrow.l.r.double forall i,j, phi_i divides H_(i j)phi_j. $
 若交换整环具有稳定范围 $1.5$，且 $Phi$ 为正则 Smith 有序对角矩阵，则一般线性群可分解为 Zelisko 群、下单位三角群与上单位三角群的三重乘积。该稳定范围条件也等价于所有 $n>=3$ 的幺模行均可作加边单位三角补全。

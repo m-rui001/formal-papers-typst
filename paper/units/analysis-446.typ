@@ -28,7 +28,7 @@ $ x^T T_(k) x = (1 / (2 pi)) integral_(-pi)^pi g(theta) abs(sum_r x_r e^(i r the
 
 对系数绝对可和的实序列 $f$ 生成的实对称 Toeplitz 矩阵 $T_n(f)$，相应的极限为 $(1 / (2 pi)) integral_(-pi)^pi Phi(g(theta)) dif theta$；若符号满足 $g >= m > 0$，则还有对数行列式极限 $lim_(n -> infinity) (1 / n) log op("det") T_n(f) = (1 / (2 pi)) integral_(-pi)^pi log g(theta) dif theta$。多级情形下，对任意 $f in L^1(lr([-pi, pi]^k))$，多级 Toeplitz 矩阵的奇异值按 $abs(f)$ 渐近分布，而对实值 $f$ 其特征值按 $f$ 渐近分布；这一结论同样可由逼近类序列的收敛定理得到。
 
-圆周上处处非零的连续函数的环绕数定义为其规范化所得单位圆路径的拓扑度。它在同伦下不变，对逐点乘积可加，取逆、取共轭或反向时变号，而 $t |-> e^(2 pi i n t)$ 的环绕数为 $n$。任何处处非零的连续闭路都同伦于相应的 Fourier 单项式，可逆矩阵值闭路则可化归为对角 Fourier 特征。
+圆周上处处非零的连续函数的环绕数定义为其规范化所得单位圆路径的拓扑度。它在同伦下不变，对逐点乘积可加，取逆、取共轭或反向时变号，而 $t |-> e^(2 pi integral)$ 的环绕数为 $n$。任何处处非零的连续闭路都同伦于相应的 Fourier 单项式，可逆矩阵值闭路则可化归为对角 Fourier 特征。
 
 #theorem[块 Toeplitz 算子][设 $f$ 是单位圆上连续的 $k times k$ 矩阵值符号。块 Toeplitz 算子 $T_f$ 是 Fredholm 算子，当且仅当对所有 $t$ 都有 $op("det") f(t) != 0$；其本质谱为 $lr(\{ mu in bb(C) | exists t, op("det")(f(t) - mu I) = 0 \})$，指标由行列式函数的环绕数决定，环绕数为零时 $T_f$ 是 Weyl 算子。]
 

@@ -20,7 +20,7 @@ $ op("Ext")_"gr"^n(M,N)=0. $
 在 Betti 表中，剪切 $(i,j) mapsto (i,j-i)$ 把 $d_0$-线移到第 $d_0$ 行，因此正则性就是表中非零行的最大指标。
 
 #theorem[Koszul 分解与纯分解公式][
-设 $A$ 为交换分次 $k$-代数，$x_1,dots,x_r$ 是次数分别为 $d_1,dots,d_r$ 的齐次弱正则序列。赋予外幂 $b i g w e d g e^p A^r$ 子集权分次后，Koszul 复形成为 $A/(x_1,dots,x_r)$ 的分次投射分解。若 $A=S$ 且 $I=(x_1,dots,x_r)$，则 $beta_(i,j)(S/I)$ 等于满足
+设 $A$ 为交换分次 $k$-代数，$x_1,dots,x_r$ 是次数分别为 $d_1,dots,d_r$ 的齐次弱正则序列。赋予外幂 $b i g and^p A^r$ 子集权分次后，Koszul 复形成为 $A/(x_1,dots,x_r)$ 的分次投射分解。若 $A=S$ 且 $I=(x_1,dots,x_r)$，则 $beta_(i,j)(S/I)$ 等于满足
 $ op("card") T=i, quad sum_(ell in T)d_ell=j $
 的 $r$ 元指标集 $T$ 的个数，并且
 $ op("pd")(S/I)=r, quad op("reg")(S/I)=sum_(ell=1)^r d_ell-r. $

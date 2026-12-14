@@ -4,7 +4,7 @@
 
 #theorem[次直嵌入与直积分解][
 设 $phi_1:L -> L_1$、$phi_2:L -> L_2$ 为满射格同态，并令 $Phi(x)=(phi_1(x),phi_2(x))$。则 $Phi$ 为次直嵌入当且仅当
-$ op("ker") phi_1 s q c a p op("ker") phi_2 = Delta_L. $
+$ op("ker") phi_1 inter.sq op("ker") phi_2 = Delta_L. $
 若此外
 $ forall x in L, forall y in L, exists z in L, phi_1(x)=phi_1(z) and phi_2(z)=phi_2(y), $
 则 $Phi$ 给出序同构 $L tilde.eq_o L_1 times L_2$。对满射格同态族 $(phi_i:L -> L_i)_(i in I)$，乘积同态为次直嵌入当且仅当
@@ -31,9 +31,9 @@ $ h(product_(i in I) P_i)=1+sum_(i in I)(h(P_i)-1). $
 
 #theorem[容差凸性与有序容差][
 设 $xi$ 为格容差。若 $x <= y <= z$ 且 $xi(x,z)$，则 $xi(x,y)$、$xi(y,z)$；并且
-$ xi(x,y) <=> xi(x s q c u p y,x s q c a p y). $
+$ xi(x,y) <=> xi(x union.sq y,x inter.sq y). $
 限制 $rho_xi(x,y) <=> x <= y and xi(x,y)$ 是有序容差，而有序容差 $rho$ 唯一延拓为
-$ rho^*(x,y) <=> rho(x s q c a p y,x s q c u p y). $
+$ rho^*(x,y) <=> rho(x inter.sq y,x union.sq y). $
 两种构造互为逆映射，且有序容差同样具有区间凸性。
 ]
 
@@ -41,15 +41,15 @@ $ rho^*(x,y) <=> rho(x s q c a p y,x s q c u p y). $
 
 在三元链 $lr(\{0,1,2\})$ 上，关系 $abs(x-y)<=1$ 是容差，却不传递：$0$ 与 $1$、$1$ 与 $2$ 相关，而 $0$ 与 $2$ 不相关，故它不是同余。
 
-在有底格 $L$ 中写 $x perp y$ 表示 $x s q c a p y=bot$。若对所有 $x,y,z$，
-$ x s q c a p z=bot and y s q c a p z=bot => (x s q c u p y) s q c a p z=bot, $
+在有底格 $L$ 中写 $x perp y$ 表示 $x inter.sq y=bot$。若对所有 $x,y,z$，
+$ x inter.sq z=bot and y inter.sq z=bot => (x union.sq y) inter.sq z=bot, $
 则称 $L$ 为 $0$-分配格。对 $A subset.eq L$，定义不交极集
 $ A^perp=lr(\{ x in L | forall a in A, a perp x \}). $
 在 $0$-分配格中它是序理想；不交关系对称，故上、下极集相同。
 
 #theorem[不交极集与概念格][
 极集映射 $A arrow.r A^perp$ 反序，且 $A subset.eq (A^perp)^perp$、$((A^perp)^perp)^perp=A^perp$。在理想格中
-$ I s q c a p J=bot <=> J <= I^perp. $
+$ I inter.sq J=bot <=> J <= I^perp. $
 不交关系的外延理想与由该关系生成的概念格序同构；它们也恰为满足 $I=(I^perp)^perp$ 的闭不交理想。极集映射在闭理想上给出反序对合。
 ]
 
@@ -60,7 +60,7 @@ $ I s q c a p J=bot <=> J <= I^perp. $
 格同余按关系包含排序，记其格为 $op("Con")(L)$，其最小、最大元分别为 $Delta_L$ 与 $nabla_L$。有界格上的 $0$-同余、$1$-同余分别要求底元、顶元的同余类为单点，$"01"$-同余同时满足两者。$0$-正则性要求同余由底元类唯一决定；简单格则只有 $Delta_L$、$nabla_L$ 两个同余。令 $B(L)$ 为给 $L$ 添加严格新底元和新顶元所得的格。
 
 #theorem[同余格与两侧有界扩张][
-$op("Con")(L)$ 是完备格。若 $S$ 为同余族，则 $(x,y) in op("sup") S$ 当且仅当存在从 $x s q c a p y$ 到 $x s q c u p y$ 的有限升链，使每对相邻项被 $S$ 中某个同余联系。对偶给出 $op("Con")(L^"op") tilde.eq_o op("Con")(L)$，同余限制到子格仍为同余，而 $0$、$1$、$"01"$-同余各自也构成完备格。提升与限制给出
+$op("Con")(L)$ 是完备格。若 $S$ 为同余族，则 $(x,y) in op("sup") S$ 当且仅当存在从 $x inter.sq y$ 到 $x union.sq y$ 的有限升链，使每对相邻项被 $S$ 中某个同余联系。对偶给出 $op("Con")(L^"op") tilde.eq_o op("Con")(L)$，同余限制到子格仍为同余，而 $0$、$1$、$"01"$-同余各自也构成完备格。提升与限制给出
 $ op("Con")(L) tilde.eq_o op("Con")_"01"(B(L)). $
 此外，$L$ 简单当且仅当 $op("card")(op("Con")(L))<=2$；若 $L$ 非平凡，则后一基数等于 $2$。
 ]

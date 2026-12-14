@@ -6,10 +6,10 @@
 
 #proof[基本开集的原像仍为基本开集；可构造拓扑中紧空间到 Hausdorff 空间的连续映射为真。有限呈现代数实现有限布尔运算，反向则由可构造拓扑中的闭性得到。]
 
-在 $"Spec" bb(Z)$ 中，$\{f r a k t u r(0)\}=inter.big_(n>=1)D(n)$ 是 pro-可构造而非可构造的；$D(2)$ 与闭点 $\{f r a k t u r(2)\}$ 则给出正面例子。
+在 $"Spec" bb(Z)$ 中，$\{frak(0)\}=inter.big_(n>=1)D(n)$ 是 pro-可构造而非可构造的；$D(2)$ 与闭点 $\{frak(2)\}$ 则给出正面例子。
 
 极大谱是素谱的拓扑子空间，基本开集成基且空间拟紧。Jacobson 环的两种谱具有相同的开、闭集格；零维时二者同胚，并等价于素谱具有 $T_1$、Hausdorff、全分离性以及可构造拓扑与 Zariski 拓扑相同。Boolean 环同构于其素谱开闭集所成的 Boolean 环。记 $J(R)$ 为 Jacobson 根，则 $R$ 半局部当且仅当 $R/J(R)$ 为 Artin 环；中国剩余定理给出
-$ R/J(R) tilde.equiv product_(f r a k t u r(m) in "Max" R) R/f r a k t u r(m) $，
+$ R/J(R) tilde.equiv product_(frak(m) in "Max" R) R/frak(m) $，
 且该商为半单环。对子模类 $D$，以 $V_D(N)=lr(\{L in D | N subset.eq L\})$ 为闭子基的结构空间是 $T_0$ 空间，特化序为包含；有限生成模的真子模结构空间是谱空间，Noetherian 情形下谱性等价于不可约闭集有泛点。
 
 #definition[Zariski 格与 Joyal 支撑][将 $R$ 放宽为交换半环。有限生成元列表按所生成理想的根相等取商，得到 Zariski 格 $cal(L)(R)$；映到根理想是序嵌入，单元素列表代表 $D(f)$。到有界分配格 $L$ 的 Joyal 支撑是满足
@@ -43,6 +43,6 @@ $ "HP"_M(X)=sum_(j in bb(Z)) op("dim")_K M_j X^j $。
 
 #proof[Hilbert–Serre 定理给出有理展开及分子在 $1$ 处的正性。对正分子作 Uliczka 的非负有理分解即可得到充分性；系数最终严格为正及维数上界给出反向结论和有限性。]
 
-取齐次极大理想 $f r a k t u r(m)=(x_i | i in sigma)$。当 $sigma$ 有限非空时，Boolean 区间分割的上下界与上述正性定理给出
-$ "sdepth"(f r a k t u r(m))="sdepth"_1(f r a k t u r(m))="hdepth"_n(f r a k t u r(m))="hdepth"_1(f r a k t u r(m))=ceil(abs(sigma)/2) $。
+取齐次极大理想 $frak(m)=(x_i | i in sigma)$。当 $sigma$ 有限非空时，Boolean 区间分割的上下界与上述正性定理给出
+$ "sdepth"(frak(m))="sdepth"_1(frak(m))="hdepth"_n(frak(m))="hdepth"_1(frak(m))=ceil(abs(sigma)/2) $。
 例如在 $bb(Q)[X_0,X_1,X_2]$ 中，该值等于 $2$。

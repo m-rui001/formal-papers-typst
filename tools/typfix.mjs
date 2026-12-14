@@ -126,6 +126,29 @@ function mapMath(body, fn) {
   return splitMath(body).map(s => (s.math ? fn(s.text) : s.text)).join('$');
 }
 
+// LaTeX commands that leaked into authored math. Typst reads `\mu` as the literal letters
+// "mu" and `\varphi` as an escape of "v" plus the unknown identifier "arphi", so a leaked
+// command both renders wrong and defeats the unknown-variable repairs. Convert them before
+// compiling, using the guide's conventions (Greek names as in author_guide.md).
+function latexCommand(name) {
+  if (LATEX_FIX[name] !== undefined) return LATEX_FIX[name];
+  if (SYMBOL_FIX[name] !== undefined) return SYMBOL_FIX[name];
+  return undefined;
+}
+
+export function normalizeMath(body) {
+  return mapMath(body, t => t
+    // `\La m b d a` / `\va r p h i`: Typst ate the first one or two letters as an escape and
+    // the repair then split the rest into single letters. Rejoin and convert the real command.
+    .replace(/\\([A-Za-z]+)((?:[ \t]+[A-Za-z]){1,})/g, (m, head, rest) => {
+      const word = head + rest.replace(/[ \t]+/g, '');
+      const r = latexCommand(word);
+      return r === undefined ? m : r;
+    })
+    // plain leak: `\mu`, `\mathbb`, `\ldots`
+    .replace(/\\([A-Za-z]+)/g, (m, name) => latexCommand(name) ?? name));
+}
+
 function escapeRe(s) {
   return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 }
@@ -265,6 +288,8 @@ export function firstError(err, bodyLineOffset = 1) {
 
 export async function fixAndCompile(id, body, maxIter = 25) {
   const fixes = [];
+  const normalized = normalizeMath(body);
+  if (normalized !== body) { body = normalized; fixes.push('normalize latex'); }
   for (let i = 0; i < maxIter; i++) {
     const r = await compileCheck(id, body);
     if (r.code === 0) return { ok: true, body, fixes };

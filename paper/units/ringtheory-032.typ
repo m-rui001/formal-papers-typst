@@ -1,13 +1,13 @@
 == Koszul 复形、深度与 Krull 维数
 
-设 $R$ 为交换环，$x=(x_1,\ldots,x_r)$ 为有限序列，$N$ 为 $R$-模。
+设 $R$ 为交换环，$x=(x_1,dots.h,x_r)$ 为有限序列，$N$ 为 $R$-模。
 
 #definition[Koszul 复形][
-令 $I=(x_1,\ldots,x_r)$。复形的第 $p$ 项为
+令 $I=(x_1,dots.h,x_r)$。复形的第 $p$ 项为
 $ K_p(x;N)=Lambda_R^p(R^r) ⊗_R N $，
 微分由对 $x$ 的缩并给出，增广为 $K_0(x;N) -> N/I N$。基本一阶合冲为
 $ s_(i j)=x_j e_i-x_i e_j $。
-若每个 $x_i$ 在 $R/(x_1,\ldots,x_(i-1))$ 上为非零因子，则称 $x$ 为弱正则序列。
+若每个 $x_i$ 在 $R/(x_1,dots.h,x_(i-1))$ 上为非零因子，则称 $x$ 为弱正则序列。
 ]
 
 #theorem[Koszul 正合性与一阶合冲][
@@ -42,7 +42,7 @@ $ op("dim") R/(I inter J)=op("max")(op("dim") R/I,op("dim") R/J) $，
 且
 $ op("dim") R/I=op("sup")_(p in op("Min") I) op("dim") R/p $。
 环的维数等于其在各素理想或极大理想处局部化维数的上确界。若 $R$ 为 Noetherian 环且变量数 $s$ 有限，则常数项映射诱导极大谱的双射，并且
-$ op("dim") R⟦X_1,\ldots,X_s⟧=op("dim") R+s, quad op("ht")(epsilon^(-1)(I))=op("ht") I+s $。
+$ op("dim") R⟦X_1,dots.h,X_s⟧=op("dim") R+s, quad op("ht")(epsilon^(-1)(I))=op("ht") I+s $。
 指标集任意时，维数按扩展自然数中的基数相加。若 $V$ 为赋值整环，则
 $ op("dim") V[T]=op("dim") V+1 $。
 ]
@@ -56,7 +56,7 @@ $ op("sdim")_R M=op("sup")_(p in op("Min") op("Ann")_R M) op("dim") R/p $；
 Noetherian 环上任意模的相应上确界可改取伴随素理想。张量积的支撑维数不超过两个因子的最小值，有限生成时则等于模去其零化子之和所得商环的维数。
 
 设 $(R,frak(m))$ 为 Noetherian 局部环，$d=op("dim") R$。理想 $I$ 称为 $frak(m)$-进主理想，若 $sqrt(I)=frak(m)$。参数子系是位于 $frak(m)$ 中且满足
-$ op("dim") R/(x_1,\ldots,x_k)+k=d $
+$ op("dim") R/(x_1,dots.h,x_k)+k=d $
 的序列；长度为 $d$ 且商环维数为零的序列是参数系。完全交局部环是指其极大理想进完备化同构于正则局部环模去一个正则序列所得的商。
 
 #theorem[参数系、维数下降与完全交][

@@ -1,8 +1,8 @@
 == 四元数矩阵的表示、谱理论与标准形
 
-记 $bb(H)$ 为实四元数除环，$overline(q)$ 与 $abs(q)^2=q o v e r l i n e(q)$ 分别表示共轭与约化范数平方；$Q^*$ 表示共轭转置。
+记 $bb(H)$ 为实四元数除环，$overline(q)$ 与 $abs(q)^2=q overline(q)$ 分别表示共轭与约化范数平方；$Q^*$ 表示共轭转置。
 
-#definition[坐标表示][每个四元数唯一写成 $q=z+w u p r i g h t("j")$，其中 $z,w in bb(C)$。若 $Q^(1),Q^(2)$ 是四元数矩阵 $Q$ 的两个右复坐标矩阵，$Q_1,Q_2,Q_3,Q_4$ 是其四个实坐标矩阵，则
+#definition[坐标表示][每个四元数唯一写成 $q=z+w upright("j")$，其中 $z,w in bb(C)$。若 $Q^(1),Q^(2)$ 是四元数矩阵 $Q$ 的两个右复坐标矩阵，$Q_1,Q_2,Q_3,Q_4$ 是其四个实坐标矩阵，则
 $ chi_(m,n)(Q)=mat(delim: "(", Q^(1), Q^(2); -overline(Q^(2)), overline(Q^(1))) $
 称为复伴随表示，而
 $ Phi_R(Q)=mat(delim: "(", Q_1, -Q_2, -Q_3, -Q_4; Q_2, Q_1, -Q_4, Q_3; Q_3, Q_4, Q_1, -Q_2; Q_4, -Q_3, Q_2, Q_1) $
