@@ -1115,7 +1115,7 @@ Woodbury 公式给出
 $ (K^{-1}+lambda^{-1}F^T F)^{-1}=K-K F^T(F K F^T+lambda I)^{-1}F K, $
 而精确配方给出唯一全局极小点
 $ x_"opt"=m_0-K F^T(F K F^T+lambda I)^{-1}(F m_0+b). $
-在实数域或复数域上，若 $d>0$、$mu>=0$ 且 $Psi$ 半正定，则 $d I+mu U P s i U^*$ 正定。
+在实数域或复数域上，若 $d>0$、$mu>=0$ 且 $Psi$ 半正定，则 $d I+mu U Psi U^*$ 正定。
 
 给定实矩阵 $A,B$ 及权重 $w$，令
 $ cal(L)_w(G)=sum_i sum_j w_i(A_(j i)-(G B)_(j i))^2, quad S_w=B op("diag")(w)B^T, quad T_w=A op("diag")(w)B^T, $
@@ -1145,7 +1145,7 @@ $ op("rank")((A+U V^*)^+-A^+)<=2r. $
 列 Vandermonde 矩阵 $V_M(z)$ 定义为平移参数为 $1$ 的矩形 Vandermonde 矩阵的转置。在域上，若其列数不超过行数且生成元两两不同，则它满列秩；若两组生成元对 $(a_p,b_p)$ 两两不同，则相应列 Vandermonde 矩阵的逐列 Khatri–Rao 积也满列秩。
 
 对含幺结合环上的 $Phi in M_n(R)$，其 Zelisko 群为
-$ cal(G)_Phi=lr(\{H in op("GL")_n(R) | exists S in op("GL")_n(R), H P h i=Phi S\}). $
+$ cal(G)_Phi=lr(\{H in op("GL")_n(R) | exists S in op("GL")_n(R), H Phi=Phi S\}). $
 右乘可逆矩阵不改变该群。对整环上的正则对角矩阵 $Phi=op("diag")(phi)$，
 $ H in cal(G)_Phi arrow.l.r.double forall i,j, phi_i divides H_(i j)phi_j. $
 若交换整环具有稳定范围 $1.5$，且 $Phi$ 为正则 Smith 有序对角矩阵，则一般线性群可分解为 Zelisko 群、下单位三角群与上单位三角群的三重乘积。该稳定范围条件也等价于所有 $n>=3$ 的幺模行均可作加边单位三角补全。
@@ -1298,7 +1298,7 @@ Kac–Murdock–Szegő 矩阵 $T_n(r)_(i j)=r^{abs(i-j)}$ 可由单位下双对�
 $ rho(S)=op("inf")_(k>=1)lr((op("sup")_(A_0,dots,A_(k-1) in S)norm(A_0 A_1 dots A_(k-1)))^(1/k)) $。
 ]
 
-#theorem[联合谱半径的渐近判据][对紧矩阵族 $S$，$rho(S)<1$ 当且仅当所有反向乘积 $A_(t-1)dots A_0$ 均收敛于零；若 $rho(S)<delta$，则存在 $C>0$ 使这些乘积一致受 $C d e l t a^t$ 控制。联合谱半径与等价范数、相似变换及取凸包无关，并等于有限词乘积归一化 Perron 根的上确界。分块上三角族的联合谱半径等于各对角块联合谱半径的上确界。若 $beta>rho(S)$，则存在与欧氏范数等价、且对凸包中每个矩阵均以 $beta$ 压缩的 Lyapunov 范数。有限矩阵族的联合谱半径还连续依赖于矩阵元。]
+#theorem[联合谱半径的渐近判据][对紧矩阵族 $S$，$rho(S)<1$ 当且仅当所有反向乘积 $A_(t-1)dots A_0$ 均收敛于零；若 $rho(S)<delta$，则存在 $C>0$ 使这些乘积一致受 $C delta^t$ 控制。联合谱半径与等价范数、相似变换及取凸包无关，并等于有限词乘积归一化 Perron 根的上确界。分块上三角族的联合谱半径等于各对角块联合谱半径的上确界。若 $beta>rho(S)$，则存在与欧氏范数等价、且对凸包中每个矩阵均以 $beta$ 压缩的 Lyapunov 范数。有限矩阵族的联合谱半径还连续依赖于矩阵元。]
 
 #proof[次乘性给出 Fekete 下极限及范数无关性。Berger–Wang 有限词公式把下界与谱半径联系起来，紧性用于推出乘积不收敛的逆命题。凸包不变性来自矩阵乘法的多线性；Lyapunov 范数由各长度词作用上确界的加权平方级数构造。]
 
@@ -1435,7 +1435,7 @@ $ op("per")(A) >= product_(i=1)^n A_(i i) $；
 
 永久式结论可由 Gram 分解及对称张量坐标的内积表示得到。设 $V$ 为实对称正定矩阵且 $b_i$ 均为正，则每个开象限中恰有一个 $y$ 满足
 $ y_i (V y)_i = b_i $，
-故全部解恰有 $2^n$ 个；这等价于用 $op("diag")(y)V o p("diag")(y)$ 将行和缩放为 $b$。若 $Delta_p(A)$ 表示前 $p$ 阶顺序主子式，定义
+故全部解恰有 $2^n$ 个；这等价于用 $op("diag")(y)V op("diag")(y)$ 将行和缩放为 $b$。若 $Delta_p(A)$ 表示前 $p$ 阶顺序主子式，定义
 $ q_kappa(A) = product_(i=1)^m Delta_i(A)^(kappa_i-kappa_(i+1)), quad kappa_(m+1)=0 $。
 正定矩阵的 $q_kappa(A)$ 为正，权具有可加性，常权 $(p,dots,p)$ 给出 $op("det")(A)^p$，并有相应的三角合同乘法公式。
 
@@ -1784,7 +1784,7 @@ $ abs(op("Im")(mu))sin(pi/n) <= op("Re")(mu)cos(pi/n) $，
 等价地，$abs(op("arg")(mu))<=pi/2-pi/n$。
 ]
 #proof[
-分解 $L=alpha(I-P)$ 将问题化为行随机矩阵；正对角排除非平凡的单位圆特征值，而秩恒等式给出指标一，从而得到半单性。图上的离散极大值原理给出汇分量同构，森林展开给出入森林维数。扇形估计选取围绕原点的极小凸包多边形；在余弦非负且角度和为 $k d e l t a$ 时，切线不等式
+分解 $L=alpha(I-P)$ 将问题化为行随机矩阵；正对角排除非平凡的单位圆特征值，而秩恒等式给出指标一，从而得到半单性。图上的离散极大值原理给出汇分量同构，森林展开给出入森林维数。扇形估计选取围绕原点的极小凸包多边形；在余弦非负且角度和为 $k delta$ 时，切线不等式
 $ cos x <= cos delta-sin delta(x-delta) $
 及乘积界
 $ product_r cos x_r <= (cos delta)^k $
@@ -2044,7 +2044,7 @@ $ "det"(C_(-2)) = "det"(C_(-1)) "per"(C_(-1)) $。
 #proof[秩至多二的矩阵可分解为两个外积之和。代入后，结论化为关于参数的有理恒等式；先在通用参数上验证，再利用无限域上非零多项式不能有无限多个零点。]
 
 #theorem[分块与 Kronecker 积不等式][
-设 $A$ 为逐项非负方阵，$I_0,\ldots,I_(r-1)$ 为指标集的两两不交分块，则
+设 $A$ 为逐项非负方阵，$I_0,dots.h,I_(r-1)$ 为指标集的两两不交分块，则
 $ product_(k=0)^(r-1) "per"(A[I_k,I_k]) <= "per"(A) $.
 若 $A$、$B$ 分别为 $n_1$、$n_2$ 阶逐项非负矩阵，且系数位于线性严格有序交换半环中，则
 $ "per"(A)^(n_2) "per"(B)^(n_1) <= "per"(A times.o B) <= (n_1 n_2)! "per"(A)^(n_2) "per"(B)^(n_1) $。
@@ -2418,7 +2418,7 @@ $ abs(cal(P)_n)=4^(n+1), quad abs(overline(cal(P))_n)=4^n, quad overline(cal(P))
 
 #proof[由单比特乘法表与张量积得到迹正交性；正交性和维数计数给出基及展开，四次相位参数与辛配对给出群阶、投影群同构及换位律。]
 
-Pauli、Hadamard、$S$、$T$ 及其嵌入、张量积和控制门均为酉门，且 $T^2=S$；在目标位以 Hadamard 共轭三比特多控制 $Z$ 门得到 Toffoli 门。矩阵作用与算子复合相容，酉作用保范数；秩一投影按 $M(psi psi^dagger)M^dagger=(M p s i)(M p s i)^dagger$ 变换，张量态与张量门相容，最大纠缠态 $2^(-n/2)sum_x e_x times.o e_x$ 归一化。
+Pauli、Hadamard、$S$、$T$ 及其嵌入、张量积和控制门均为酉门，且 $T^2=S$；在目标位以 Hadamard 共轭三比特多控制 $Z$ 门得到 Toffoli 门。矩阵作用与算子复合相容，酉作用保范数；秩一投影按 $M(psi psi^dagger)M^dagger=(M psi)(M psi)^dagger$ 变换，张量态与张量门相容，最大纠缠态 $2^(-n/2)sum_x e_x times.o e_x$ 归一化。
 
 若 $A$ 为 Hermitian 矩阵，则 $U_A(t)=op("exp")(-i t A)$ 满足
 $ U_A(t+s)=U_A(t)U_A(s), quad U_A(t)^dagger=U_A(-t), quad norm(U_A(t)psi)=norm(psi). $
@@ -2432,7 +2432,7 @@ Pauli 向量满足乘法恒等式及闭式指数公式；零平方和的例外�
 完全正性要求所有有限块扩张均保持正性；Kraus 形式 $rho arrow.r sum_s L_s rho L_s^dagger$ 总是完全正的。量子信道是完全正且保迹的超算子，其 Hilbert–Schmidt 对偶保单位元当且仅当原映射保迹，并可拉回 POVM。退极化信道为 $Gamma_t(rho)=t rho+(1-t)op("tr")(rho)I/d$，在量子比特情形可取 $t in [-1/3,1]$。量子仪器是总和为信道的完全正超算子族，Lüders 仪器 $rho arrow.r A_i^(1/2)rho A_i^(1/2)$ 与原 POVM 相容。
 
 对归一化态 $psi$ 和对称算子 $A,B$，记
-$ "Cov"_psi(A,B)=frac(1,2)lr(chevron.l psi,(A B+B A)psi chevron.r)-lr(chevron.l psi,A p s i chevron.r)lr(chevron.l psi,B p s i chevron.r). $
+$ "Cov"_psi(A,B)=frac(1,2)lr(chevron.l psi,(A B+B A)psi chevron.r)-lr(chevron.l psi,A psi chevron.r)lr(chevron.l psi,B psi chevron.r). $
 
 #theorem[Robertson–Schrödinger 不等式][令 $"Var"_psi(A)="Cov"_psi(A,A)$，则
 $ "Var"_psi(A)"Var"_psi(B)>="Cov"_psi(A,B)^2+frac(1,4)abs(lr(chevron.l psi,[A,B]psi chevron.r))^2, $
@@ -2518,9 +2518,9 @@ $ norm(cal(P)_y(alpha_H(t)(A_x))) <= 2norm(A_x) frac((4J t)^(y-x),(y-x)!) <= 2no
 
 == 四元数矩阵的表示、谱理论与标准形
 
-记 $bb(H)$ 为实四元数除环，$overline(q)$ 与 $abs(q)^2=q o v e r l i n e(q)$ 分别表示共轭与约化范数平方；$Q^*$ 表示共轭转置。
+记 $bb(H)$ 为实四元数除环，$overline(q)$ 与 $abs(q)^2=q overline(q)$ 分别表示共轭与约化范数平方；$Q^*$ 表示共轭转置。
 
-#definition[坐标表示][每个四元数唯一写成 $q=z+w u p r i g h t("j")$，其中 $z,w in bb(C)$。若 $Q^(1),Q^(2)$ 是四元数矩阵 $Q$ 的两个右复坐标矩阵，$Q_1,Q_2,Q_3,Q_4$ 是其四个实坐标矩阵，则
+#definition[坐标表示][每个四元数唯一写成 $q=z+w upright("j")$，其中 $z,w in bb(C)$。若 $Q^(1),Q^(2)$ 是四元数矩阵 $Q$ 的两个右复坐标矩阵，$Q_1,Q_2,Q_3,Q_4$ 是其四个实坐标矩阵，则
 $ chi_(m,n)(Q)=mat(delim: "(", Q^(1), Q^(2); -overline(Q^(2)), overline(Q^(1))) $
 称为复伴随表示，而
 $ Phi_R(Q)=mat(delim: "(", Q_1, -Q_2, -Q_3, -Q_4; Q_2, Q_1, -Q_4, Q_3; Q_3, Q_4, Q_1, -Q_2; Q_4, -Q_3, Q_2, Q_1) $

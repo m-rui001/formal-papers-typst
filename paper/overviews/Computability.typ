@@ -1,6 +1,6 @@
 == 本章范围
 
-本章按依赖顺序叙述 17 个模块的内容，分为 1 节，涵盖 Effective Algebra、Decision Tree，共 2 个方向。各节先给出定义，再给出主要结果。
+本章按依赖顺序叙述 629 个模块的内容，分为 38 节，涵盖 复杂度、自动机、图灵度、电路、可计算分析、查询复杂度、算法随机性、自动序列、通信复杂度、计数复杂性、参数化复杂性、Effective Algebra、Kolmogorov Complexity、Infinite Time、量子、量子查询，等 34 个方向。各节先给出定义，再给出主要结果。
 
-#remark[规模][Effective Algebra 12 个模块；Decision Tree 5 个模块。]
+#remark[规模][复杂度 222 个模块；自动机 47 个模块；图灵度 37 个模块；电路 36 个模块；可计算分析 26 个模块；查询复杂度 26 个模块；算法随机性 22 个模块；自动序列 20 个模块；通信复杂度 18 个模块；计数复杂性 14 个模块；参数化复杂性 14 个模块；Effective Algebra 12 个模块；Kolmogorov Complexity 12 个模块；Infinite Time 11 个模块；量子 11 个模块；量子查询 11 个模块。]
 

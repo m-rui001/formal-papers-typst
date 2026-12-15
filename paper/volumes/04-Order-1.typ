@@ -538,7 +538,7 @@ $r$ 是双序，当且仅当 $Lambda_r$ 在 $A$ 上全序可比，当且仅当 $
 
 == 格的表示、构造与分类
 
-#definition[不可约元与覆盖][设 $L$ 为有界格。若 $x<y$ 且不存在 $z$ 满足 $x<z<y$，则称 $y$ 覆盖 $x$。若 $M != top$，且 $M=a s q c a p b$ 总推出 $M=a$ 或 $M=b$，则称 $M$ 为交不可约元；若 $J != bot$，且 $J=a s q c u p b$ 总推出 $J=a$ 或 $J=b$，则称 $J$ 为并不可约元。]
+#definition[不可约元与覆盖][设 $L$ 为有界格。若 $x<y$ 且不存在 $z$ 满足 $x<z<y$，则称 $y$ 覆盖 $x$。若 $M != top$，且 $M=a inter.sq b$ 总推出 $M=a$ 或 $M=b$，则称 $M$ 为交不可约元；若 $J != bot$，且 $J=a union.sq b$ 总推出 $J=a$ 或 $J=b$，则称 $J$ 为并不可约元。]
 
 在有限交半格中，交不可约元恰有唯一上覆盖；在有限并半格中，并不可约元恰有唯一下覆盖。原子是并不可约元，余原子是交不可约元。滤子是非空、上闭且任意两元有公共下界的子集，理想则非空、下闭且任意两元有公共上界；主滤子和主理想分别与原偏序一一对应。
 
@@ -550,7 +550,7 @@ $r$ 是双序，当且仅当 $Lambda_r$ 在 $A$ 上全序可比，当且仅当 $
 
 因此，两个有最小元的有限分配格保序同构，当且仅当其并不可约子偏序保序同构；最大链与线性扩张一一对应，而交不可约元反链与其下确界的上覆盖一一对应。函子化地，有限偏序范畴的对偶与有限有界分配格范畴等价，两个方向分别取单调布尔谓词和到二元格的有界格同态。
 
-格同余是与 $s q c u p$、$s q c a p$ 相容的等价关系，其全体记为 $op("Con")(L)$。
+格同余是与 $union.sq$、$inter.sq$ 相容的等价关系，其全体记为 $op("Con")(L)$。
 
 #theorem[同余格定理][商格 $L/c$ 继承相应的有界、分配与模结构，投影具有泛性质，核同余的商与同态像保序同构。每个 $op("Con")(L)$ 都是框架，因而是完备 Heyting 代数。非空格的有限直积及粘合序数和的同余格按坐标分解；有界分配格的素同余与素理想一一对应。]
 
@@ -562,13 +562,13 @@ $r$ 是双序，当且仅当 $Lambda_r$ 在 $A$ 上全序可比，当且仅当 $
 
 #proof[模不等式失效时，Dedekind 构造给出五边形子格；在模而非分配的情形，对称中位式构造出菱形子格，反向则由模律和分配律在子格中保持得到。]
 
-对合格是配备反序对合的格，有界分配时称为 De Morgan 代数。Kleene 正则条件为 $a s q c a p a' <= b s q c u p b'$；旁正交模律是指由 $a<=b$ 和 $a' s q c a p b=bot$ 推出 $a=b$。正交模格还要求 $a s q c a p a'=bot$ 并满足正交模律。
+对合格是配备反序对合的格，有界分配时称为 De Morgan 代数。Kleene 正则条件为 $a inter.sq a' <= b union.sq b'$；旁正交模律是指由 $a<=b$ 和 $a' inter.sq b=bot$ 推出 $a=b$。正交模格还要求 $a inter.sq a'=bot$ 并满足正交模律。
 
 #theorem[对合格的结构定理][对合给出 $L$ 与其对偶序的保序同构，并诱导滤子与理想之间的保序同构。每个 De Morgan 代数都满足旁正交模律，Kleene 正则格至多有一个对合不动点。正交模格的每个格同余都保持对合，故其对合同余格与通常同余格保序同构。]
 
 #proof[反序对合把交变为并并给出滤子与理想的对偶；De Morgan 恒等式直接验证旁正交模律，而 Bruns–Harding 定理给出正交模格上的同余保持性。]
 
-双 Stone 代数是在有界分配格上添加伪补 $a^*$ 与对偶伪补 $a^+$，并满足两条 Stone 恒等式。Varlet 不等式 $a s q c a p a^+ <= b s q c u p b^*$ 刻画正则性；等价地，其素滤子偏序的连通分支都是长度至多二的链。
+双 Stone 代数是在有界分配格上添加伪补 $a^*$ 与对偶伪补 $a^+$，并满足两条 Stone 恒等式。Varlet 不等式 $a inter.sq a^+ <= b union.sq b^*$ 刻画正则性；等价地，其素滤子偏序的连通分支都是长度至多二的链。
 
 格上的 t-子范数是结合、交换、单调且不超过交的运算，t-子余范数则不低于并；t-范数与 t-余范数分别以 $top$、$bot$ 为中性元。带中性元 $e$ 的 uninorm 限制到下区间与上区间后，分别成为 t-范数与 t-余范数。单位区间上的连续三角范数是联合连续的 t-范数；若其幂等元只有 $0,1$，则称其为 Archimedean。
 
@@ -596,12 +596,12 @@ $r$ 是双序，当且仅当 $Lambda_r$ 在 $A$ 上全序可比，当且仅当 $
 
 #proof[上、下界运算均反转包含关系，由此得到闭包的单调性、扩张性与幂等性。正规割的两半互为极集，稠密性由极集计算得到；确界的保持性则直接来自上、下界的泛性质。]
 
-以下设 $L$ 为格。并半分配性由 $x s q c u p y=x s q c u p z => x s q c u p (y s q i n t e r z)=x s q c u p y$ 定义，交半分配性为其对偶。Huhn 的 $n$-分配性在 $n=0$ 时表示 $L$ 为单点集，在 $n>=1$ 时要求 $L$ 为模格，且 $x$ 与 $n+1$ 个元素之并的交等于逐项删去一个元素后所得各交之并。左模元满足 $y<=z => (y s q c u p x) s q i n t e r z=y s q c u p (x s q i n t e r z)$；极值格与左模格合称 trim 格。闭区间的 Jordan–Hölder 长度 $ell([a,b])$ 由其 Krull 维数给出。
+以下设 $L$ 为格。并半分配性由 $x union.sq y=x union.sq z => x union.sq (y inter.sq z)=x union.sq y$ 定义，交半分配性为其对偶。Huhn 的 $n$-分配性在 $n=0$ 时表示 $L$ 为单点集，在 $n>=1$ 时要求 $L$ 为模格，且 $x$ 与 $n+1$ 个元素之并的交等于逐项删去一个元素后所得各交之并。左模元满足 $y<=z => (y union.sq x) inter.sq z=y union.sq (x inter.sq z)$；极值格与左模格合称 trim 格。闭区间的 Jordan–Hölder 长度 $ell([a,b])$ 由其 Krull 维数给出。
 
 #theorem[格的结构层级与表示][模格的闭区间仍为模格，且
-$ ell([a s q i n t e r b,a])=ell([b,a s q c u p b]) , quad ell([a,c])=ell([a,b])+ell([b,c]) $
+$ ell([a inter.sq b,a])=ell([b,a union.sq b]) , quad ell([a,c])=ell([a,b])+ell([b,c]) $
 对 $a<=b<=c$ 成立；高度满足
-$ h(a s q c u p b)+h(a s q i n t e r b)=h(a)+h(b) $，子模长度满足相应等式。$1$-分配性格恰为分配格，Huhn 层级关于 $n$ 单调且自对偶；模格 $n$-分配当且仅当不存在布尔立方体 $bb(2)^(n+1)$ 的单射格同态及一个同时补足所有原子像的元素。有限半分配格具有典范并、交分解，其并不可约元与交不可约元由 Day–Jónsson–Nation 对偶互相对应。真滤子可扩张为极大真滤子。若两个格分别有顶元和底元，其粘合序数和的同余格保序同构于两个同余格之积。相对补且满足升链条件的有界格，以及同时满足升、降链条件的模格，其同余格均为完备布尔代数。任意格分配当且仅当它保序同构于某个幂集格的子格。带顶元的交半格由交不可约滤子的谱表示为 $S$-空间；求值给出与对偶半格的保序同构，同态由交关系表示，单调扩张则由多重关系表示。]
+$ h(a union.sq b)+h(a inter.sq b)=h(a)+h(b) $，子模长度满足相应等式。$1$-分配性格恰为分配格，Huhn 层级关于 $n$ 单调且自对偶；模格 $n$-分配当且仅当不存在布尔立方体 $bb(2)^(n+1)$ 的单射格同态及一个同时补足所有原子像的元素。有限半分配格具有典范并、交分解，其并不可约元与交不可约元由 Day–Jónsson–Nation 对偶互相对应。真滤子可扩张为极大真滤子。若两个格分别有顶元和底元，其粘合序数和的同余格保序同构于两个同余格之积。相对补且满足升链条件的有界格，以及同时满足升、降链条件的模格，其同余格均为完备布尔代数。任意格分配当且仅当它保序同构于某个幂集格的子格。带顶元的交半格由交不可约滤子的谱表示为 $S$-空间；求值给出与对偶半格的保序同构，同态由交关系表示，单调扩张则由多重关系表示。]
 
 #proof[模律给出区间的菱形同构，故长度可沿链相加；布尔立方体的独立性给出 Huhn 的禁止构型，唯一依赖极值给出半分配分解。同余结论来自限制与粘合，素滤子分离给出集合表示；谱拓扑由求值集的补集生成，交关系则由相应的模态算子恢复。]
 
@@ -623,7 +623,7 @@ $ T(x,y)=tau^(-1)(tau(x)+tau(y)) $，
 
 #theorem[次直嵌入与直积分解][
 设 $phi_1:L -> L_1$、$phi_2:L -> L_2$ 为满射格同态，并令 $Phi(x)=(phi_1(x),phi_2(x))$。则 $Phi$ 为次直嵌入当且仅当
-$ op("ker") phi_1 s q c a p op("ker") phi_2 = Delta_L. $
+$ op("ker") phi_1 inter.sq op("ker") phi_2 = Delta_L. $
 若此外
 $ forall x in L, forall y in L, exists z in L, phi_1(x)=phi_1(z) and phi_2(z)=phi_2(y), $
 则 $Phi$ 给出序同构 $L tilde.eq_o L_1 times L_2$。对满射格同态族 $(phi_i:L -> L_i)_(i in I)$，乘积同态为次直嵌入当且仅当
@@ -650,9 +650,9 @@ $ h(product_(i in I) P_i)=1+sum_(i in I)(h(P_i)-1). $
 
 #theorem[容差凸性与有序容差][
 设 $xi$ 为格容差。若 $x <= y <= z$ 且 $xi(x,z)$，则 $xi(x,y)$、$xi(y,z)$；并且
-$ xi(x,y) <=> xi(x s q c u p y,x s q c a p y). $
+$ xi(x,y) <=> xi(x union.sq y,x inter.sq y). $
 限制 $rho_xi(x,y) <=> x <= y and xi(x,y)$ 是有序容差，而有序容差 $rho$ 唯一延拓为
-$ rho^*(x,y) <=> rho(x s q c a p y,x s q c u p y). $
+$ rho^*(x,y) <=> rho(x inter.sq y,x union.sq y). $
 两种构造互为逆映射，且有序容差同样具有区间凸性。
 ]
 
@@ -660,15 +660,15 @@ $ rho^*(x,y) <=> rho(x s q c a p y,x s q c u p y). $
 
 在三元链 $lr(\{0,1,2\})$ 上，关系 $abs(x-y)<=1$ 是容差，却不传递：$0$ 与 $1$、$1$ 与 $2$ 相关，而 $0$ 与 $2$ 不相关，故它不是同余。
 
-在有底格 $L$ 中写 $x perp y$ 表示 $x s q c a p y=bot$。若对所有 $x,y,z$，
-$ x s q c a p z=bot and y s q c a p z=bot => (x s q c u p y) s q c a p z=bot, $
+在有底格 $L$ 中写 $x perp y$ 表示 $x inter.sq y=bot$。若对所有 $x,y,z$，
+$ x inter.sq z=bot and y inter.sq z=bot => (x union.sq y) inter.sq z=bot, $
 则称 $L$ 为 $0$-分配格。对 $A subset.eq L$，定义不交极集
 $ A^perp=lr(\{ x in L | forall a in A, a perp x \}). $
 在 $0$-分配格中它是序理想；不交关系对称，故上、下极集相同。
 
 #theorem[不交极集与概念格][
 极集映射 $A arrow.r A^perp$ 反序，且 $A subset.eq (A^perp)^perp$、$((A^perp)^perp)^perp=A^perp$。在理想格中
-$ I s q c a p J=bot <=> J <= I^perp. $
+$ I inter.sq J=bot <=> J <= I^perp. $
 不交关系的外延理想与由该关系生成的概念格序同构；它们也恰为满足 $I=(I^perp)^perp$ 的闭不交理想。极集映射在闭理想上给出反序对合。
 ]
 
@@ -679,7 +679,7 @@ $ I s q c a p J=bot <=> J <= I^perp. $
 格同余按关系包含排序，记其格为 $op("Con")(L)$，其最小、最大元分别为 $Delta_L$ 与 $nabla_L$。有界格上的 $0$-同余、$1$-同余分别要求底元、顶元的同余类为单点，$"01"$-同余同时满足两者。$0$-正则性要求同余由底元类唯一决定；简单格则只有 $Delta_L$、$nabla_L$ 两个同余。令 $B(L)$ 为给 $L$ 添加严格新底元和新顶元所得的格。
 
 #theorem[同余格与两侧有界扩张][
-$op("Con")(L)$ 是完备格。若 $S$ 为同余族，则 $(x,y) in op("sup") S$ 当且仅当存在从 $x s q c a p y$ 到 $x s q c u p y$ 的有限升链，使每对相邻项被 $S$ 中某个同余联系。对偶给出 $op("Con")(L^"op") tilde.eq_o op("Con")(L)$，同余限制到子格仍为同余，而 $0$、$1$、$"01"$-同余各自也构成完备格。提升与限制给出
+$op("Con")(L)$ 是完备格。若 $S$ 为同余族，则 $(x,y) in op("sup") S$ 当且仅当存在从 $x inter.sq y$ 到 $x union.sq y$ 的有限升链，使每对相邻项被 $S$ 中某个同余联系。对偶给出 $op("Con")(L^"op") tilde.eq_o op("Con")(L)$，同余限制到子格仍为同余，而 $0$、$1$、$"01"$-同余各自也构成完备格。提升与限制给出
 $ op("Con")(L) tilde.eq_o op("Con")_"01"(B(L)). $
 此外，$L$ 简单当且仅当 $op("card")(op("Con")(L))<=2$；若 $L$ 非平凡，则后一基数等于 $2$。
 ]
@@ -731,27 +731,27 @@ $ T_"H"^((n))(a)=lr((sum_(i=1)^n a_i^(-1)-(n-1))^(-1)), $
 
 交半格语言仅有二元交，保交单射与模型论嵌入相同，子交半格与子结构相同。有限子交半格间的同构可延拓为自同构，这等价于超齐次性；$bb(Q)$ 是非平凡例子。有限交半格还满足联合嵌入与相容交滤子合并性质。
 
-在格 $L$ 上，区间截断为 $f_(s,t)(x)=(x s q c a p t) s q c u p s$ 与 $g_(s,t)(x)=(x s q c u p s) s q c a p t$。所有 $f_(s,t)$ 或所有 $g_(s,t)$ 为格同态，当且仅当 $L$ 分配；分配时
-$ f_(s,t)=f_(s,s s q c u p t)=g_(s,s s q c u p t) $，且
-$ g_(s,t)=g_(s s q c a p t,t)=f_(s s q c a p t,t) $。
+在格 $L$ 上，区间截断为 $f_(s,t)(x)=(x inter.sq t) union.sq s$ 与 $g_(s,t)(x)=(x union.sq s) inter.sq t$。所有 $f_(s,t)$ 或所有 $g_(s,t)$ 为格同态，当且仅当 $L$ 分配；分配时
+$ f_(s,t)=f_(s,s union.sq t)=g_(s,s union.sq t) $，且
+$ g_(s,t)=g_(s inter.sq t,t)=f_(s inter.sq t,t) $。
 网序收敛到 $a$，是指存在上、下确界均为 $a$ 的非空上有向集与下有向集，使网最终位于每个相应区间内。若对所有 $s<=t$，截断后的网 $f_(s,t)(x_gamma)$ 序收敛到 $f_(s,t)(a)$，则称无界序收敛。无限分配性要求二元并对一切存在的任意交分配，二元交对一切存在的任意并分配；序收敛推出无界序收敛的性质称为序连续性。
 
-#theorem[序收敛与无限分配性][序极限唯一，单调网与反单调网分别由其上、下确界刻画，完全格中序收敛等价于上、下极限均为 $a$。分配格中，条件 $s<=t$ 可删去，且 $g$ 可替代 $f$。在可换格序阿贝尔群中，无界序收敛等价于对每个 $0<=u$，$abs(x_gamma-a) s q c a p u$ 序收敛到 $0$。无限分配格中，序收敛推出无界序收敛，两种收敛下的乘积网均对并、交封闭；分配格为无限分配格，当且仅当无界序收敛序连续。对有界网，两种收敛在无限分配格中一致。]
+#theorem[序收敛与无限分配性][序极限唯一，单调网与反单调网分别由其上、下确界刻画，完全格中序收敛等价于上、下极限均为 $a$。分配格中，条件 $s<=t$ 可删去，且 $g$ 可替代 $f$。在可换格序阿贝尔群中，无界序收敛等价于对每个 $0<=u$，$abs(x_gamma-a) inter.sq u$ 序收敛到 $0$。无限分配格中，序收敛推出无界序收敛，两种收敛下的乘积网均对并、交封闭；分配格为无限分配格，当且仅当无界序收敛序连续。对有界网，两种收敛在无限分配格中一致。]
 #proof[截断映射的同态性展开即为分配律；无限分配性允许交换有向上确界与下确界，从而给出乘积网及序连续性。格序群中的等价由残差与截断恒等式化归到非负元。]
 
 框架、余框架、完全分配格、线性序及可换格序群给出无限分配实例。布尔值与扩自然数的直积中去掉“假值与无穷大”所得子格是分配格，却不满足交对任意并的分配。
 
-实值赋值满足 $v(f)+v(g)=v(f s q c a p g)+v(f s q c u p g)$，其 Birkhoff 距离为 $d_v(f,g)=v(f s q c u p g)-v(f s q c a p g)$。单调赋值给出伪度量，严格单调赋值给出度量并迫使格为模格。差赋值满足 $w(f,g)=w(f,g s q c u p h)+w(f s q c a p h,g)$；其非负性与正性分别给出伪度量与度量，并在分配格上与赋值精确对应。弱并不可约性不排除最小元；$d$-不可约元满足 $min(d(p,f),d(p,g))<=d(p,f s q c u p g)$，完全版本将二元并换成非空上确界。非负且分离的 $d$ 下，度量不可约蕴含弱并不可约，缩放离散度量时二者一致。严格单调赋值下，$p$ 对 $d_v$ 不可约当且仅当严格下集 $(-infinity,p)$ 为链，完全分配格中有相应的无限判据；单位区间分离完全度量不可约性与完全并不可约性。
+实值赋值满足 $v(f)+v(g)=v(f inter.sq g)+v(f union.sq g)$，其 Birkhoff 距离为 $d_v(f,g)=v(f union.sq g)-v(f inter.sq g)$。单调赋值给出伪度量，严格单调赋值给出度量并迫使格为模格。差赋值满足 $w(f,g)=w(f,g union.sq h)+w(f inter.sq h,g)$；其非负性与正性分别给出伪度量与度量，并在分配格上与赋值精确对应。弱并不可约性不排除最小元；$d$-不可约元满足 $min(d(p,f),d(p,g))<=d(p,f union.sq g)$，完全版本将二元并换成非空上确界。非负且分离的 $d$ 下，度量不可约蕴含弱并不可约，缩放离散度量时二者一致。严格单调赋值下，$p$ 对 $d_v$ 不可约当且仅当严格下集 $(-infinity,p)$ 为链，完全分配格中有相应的无限判据；单位区间分离完全度量不可约性与完全并不可约性。
 
 在剩余格中，循环元使左右残差相同，对偶化元使两种残差复合均恢复原元；带指定常量的点剩余格可由循环对偶化元构造对合剩余格。对合剩余格的左残差为 $(b'a)'$，右残差为 $(a b')'$，且 $1'$ 为循环对偶化元。全分配对合剩余格还要求乘法在两侧均对二元交、并分配，其项由乘法、单位、对合及交、并组成。
 
 三元 Łukasiewicz 代数是带可能性算子 $nabla$ 的 De Morgan 代数，必要性算子定义为 $Delta x=(nabla x')'$。$nabla$-不动元组成布尔代数；公式
-$ x=>y=(nabla x)' s q c u p y s q c u p (nabla(x') s q c a p nabla y) $
-给出 Heyting 蕴涵，$x^+=(Delta x)'$ 给出对偶伪补，并满足 Stone 与对偶 Stone 恒等式。中心满足 $c'=c$，此时有 Post 表示 $x=(Delta x s q c u p c) s q c a p nabla x$。Nelson 代数则是在 Kleene 格上增加弱蕴涵 $=>_N$，满足
+$ x=>y=(nabla x)' union.sq y union.sq (nabla(x') inter.sq nabla y) $
+给出 Heyting 蕴涵，$x^+=(Delta x)'$ 给出对偶伪补，并满足 Stone 与对偶 Stone 恒等式。中心满足 $c'=c$，此时有 Post 表示 $x=(Delta x union.sq c) inter.sq nabla x$。Nelson 代数则是在 Kleene 格上增加弱蕴涵 $=>_N$，满足
 $ x=>_N x=top $、
-$ x=>_N(y=>_N z)=(x s q c a p y)=>_N z $
+$ x=>_N(y=>_N z)=(x inter.sq y)=>_N z $
 及
-$ x s q c a p(x=>_N y)=x s q c a p(x' s q c u p y) $。
+$ x inter.sq(x=>_N y)=x inter.sq(x' union.sq y) $。
 Sholander 的二公理与 Monteiro–Monteiro 的八公理分别给出分配格和 Nelson 代数的构造；相应同态与同构保持有界格运算、对合及新增运算。
 
 #theorem[正规形与决定原理][在全分配对合剩余格中，每个项等于由非空基本项子句组成的合取范式，故方程有效性及 $1<=t$ 的判定可归约到各子句。三元 Łukasiewicz 代数中，
@@ -1157,9 +1157,9 @@ $ exists X in cal(I), r(f(X),f(sigma(X))) $
 设 $P$ 为偏序集，定义
 $ cal(C)(p)=lr(\{A subset.eq P | p=op("sup") A\}) $。
 非极大元 $q$ 称为交素元，若
-$ x s q c a p y<=q => x<=q or y<=q $。
+$ x inter.sq y<=q => x<=q or y<=q $。
 若每个 $not(a<=b)$ 都有交素元 $q$ 满足 $b<=q$ 且 $not(a<=q)$，则称 $P$ 有足够交素元。格 $L$ 称为上确界—交分配的，若对每个存在的上确界 $s=op("sup") A$ 及每个 $b$，
-$ s s q c a p b=op("sup") lr(\{a s q c a p b | a in A\}) $。
+$ s inter.sq b=op("sup") lr(\{a inter.sq b | a in A\}) $。
 ]
 这些概念在序同构下保持不变。
 
@@ -1169,32 +1169,32 @@ $ s s q c a p b=op("sup") lr(\{a s q c a p b | a in A\}) $。
 开集格、幂集、线性序、框架及逐点乘积有足够交素元；$bb(Q)$ 的正则开集代数则没有。五元菱形 $M_3$ 同时破坏上确界—交分配与素分离。有限或余有限子集组成的布尔代数中，交素元恰为单点补集，故它有足够交素元且上确界—交分配；底集无限时该代数不完备。
 
 在格 $L$ 中，$x$ 在 $lr([a,b])$ 内的相对补集为
-$ "Rel"(a,b,x)=lr(\{y | x s q c u p y=b and x s q c a p y=a\}) $。
+$ "Rel"(a,b,x)=lr(\{y | x union.sq y=b and x inter.sq y=a\}) $。
 若每个非空闭区间都是补格，则称 $L$ 相对补；有界相对补格是补格，补模格相对补。三元组 $(a,b,c)$ 分别称为分配的和模的，若
-$ (a s q c u p b) s q c a p c=(a s q c a p c) s q c u p (b s q c a p c) $，
+$ (a union.sq b) inter.sq c=(a inter.sq c) union.sq (b inter.sq c) $，
 以及 $a<=c$ 且
-$ (a s q c u p b) s q c a p c=a s q c u p (b s q c a p c) $。
+$ (a union.sq b) inter.sq c=a union.sq (b inter.sq c) $。
 偏序集中的相应概念以共同上、下界锥定义；有界时，无界偏序补与通常补一致。
 #theorem[相对补的唯一性与强迫存在][
 若 $y,z in "Rel"(a,b,x)$，且 $(x,y,z)$、$(x,z,y)$ 均为分配三元组，则 $y=z$。若 $L$ 为模格，$a<=x<=b$，$lr([a,b]) subset.eq lr([u,v])$，且 $y$ 是 $x$ 在 $lr([u,v])$ 中的补，则
-$ (a s q c u p y) s q c a p b in "Rel"(a,b,x) $。
+$ (a union.sq y) inter.sq b in "Rel"(a,b,x) $。
 ]
 #proof[两组分配等式分别给出 $y<=z$ 与 $z<=y$。模律将大区间中的补关系截取到 $lr([a,b])$，从而所得元素与 $x$ 的并、交分别为 $b,a$。]
-若 $x,y$ 是有界格中的补元，则 $(a s q c u p y) s q c a p b$ 与 $a s q c u p (y s q c a p b)$ 同时成为相对补，当且仅当 $(a,y,x)$ 与 $(x,y,b)$ 均为模三元组。偏序版本要求相应上下界锥具有极值；八元分级偏序说明这一要求不可省略。
+若 $x,y$ 是有界格中的补元，则 $(a union.sq y) inter.sq b$ 与 $a union.sq (y inter.sq b)$ 同时成为相对补，当且仅当 $(a,y,x)$ 与 $(x,y,b)$ 均为模三元组。偏序版本要求相应上下界锥具有极值；八元分级偏序说明这一要求不可省略。
 
-上半模条件为：若 $a$ 被 $a s q c u p b$ 覆盖，则 $a s q c a p b$ 被 $b$ 覆盖；下半模为其对偶，闭区间继承相应性质。Dedekind–Birkhoff 定理指出，有界上或下半模格中，一条从 $bot$ 到 $top$ 的饱和覆盖链界住所有严格链及其 Krull 维数，因而该格有限维。有限维有界下半模格满足
-$ op("rank")(a)+op("rank")(b)<=op("rank")(a s q c u p b)+op("rank")(a s q c a p b) $，
+上半模条件为：若 $a$ 被 $a union.sq b$ 覆盖，则 $a inter.sq b$ 被 $b$ 覆盖；下半模为其对偶，闭区间继承相应性质。Dedekind–Birkhoff 定理指出，有界上或下半模格中，一条从 $bot$ 到 $top$ 的饱和覆盖链界住所有严格链及其 Krull 维数，因而该格有限维。有限维有界下半模格满足
+$ op("rank")(a)+op("rank")(b)<=op("rank")(a union.sq b)+op("rank")(a inter.sq b) $，
 上下半模同时成立时取等号。Birkhoff 判别表明，有限维格是模格，当且仅当它同时为上、下半模格。
 
 设 $A$ 为有界交换整剩余格，即交换剩余格且所有 $x<=1$；于是 $1=top$，并有
 $ x dot y<=z <=> x<=(y=>z) $。
 其基本演算包括
-$ x<=y <=> (x=>y)=1 $、$x dot y<=x s q c a p y$ 以及
+$ x<=y <=> (x=>y)=1 $、$x dot y<=x inter.sq y$ 以及
 $ (x dot y)=>z=x=>(y=>z) $。
 布尔格、Gödel 链及乘积给出典型模型。乘法 $1$-滤子对交与乘法封闭且向上封闭；在交换情形，滤子与同余按包含关系同构，核的商同构于同态的像。
 
 滤子 $F$ 称为真滤子，若 $F!=top$；真滤子 $P$ 称为素滤子，若
-$ x s q c u p y in P => x in P or y in P $。
+$ x union.sq y in P => x in P or y in P $。
 素滤子谱 $op("Spec")(A)$ 按包含关系排序。滤子格与同余格均分配，素滤子等价于其中的交素元与交不可约元。Krull 分离定理断言，若 $F$ 与非空并封闭集不相交，则存在包含 $F$ 且仍与该集合不相交的素滤子；特别地，每个真滤子等于包含它的全部素滤子之交，而所有素滤子之交为 $lr(\{1\})$。
 
 布尔补对诱导因子同余及相应商格的直积分解；直接不可约性等价于只有 $bot,top$ 两个补幂等元，次直不可约性蕴含直接不可约性。$A$ 是 $(Q_i)_i$ 的次直积，当且仅当存在滤子族 $(F_i)_i$ 满足
@@ -1210,11 +1210,11 @@ $ a +_d b=op("inv")(op("inv")(b) dot op("inv")(a)) $。
 若交换剩余格的最小同余交不可约，则负锥中的 $1$ 并不可约。
 #theorem[扭结构与双重除法局部化][
 设 $S$ 为剩余格有序半群，记 $l,r$ 为左、右剩余。全扭结构的载体为 $S times S^"op"$，乘法为
-$ (a,b) dot (a',b')=(a dot a',r(b',a) s q c a p l(a',b)) $，
+$ (a,b) dot (a',b')=(a dot a',r(b',a) inter.sq l(a',b)) $，
 交换坐标给出对合。对任意剩余格 $S$ 及 $i in S$，
-$ "Tw"(S,i)=lr(\{(a,b) | a dot b s q c u p b dot a<=i\}) $
+$ "Tw"(S,i)=lr(\{(a,b) | a dot b union.sq b dot a<=i\}) $
 是以 $(1,i)$ 为单位、$(i,1)$ 为对偶化元的对合剩余格，并同构于 $(1,i)$ 的双重除法像；交换性与分配性由 $S$ 继承，且该结构为奇结构当且仅当 $i=1$。
 ]
-#proof[双重除法算子在 $(1,i)$ 上将 $(a,b)$ 变为 $lr((a s q c a p r(i,b) s q c a p l(b,i),b))$，其不动点条件恰为 $a dot b s q c u p b dot a<=i$。因此其像就是局部扭结构的载体，而运算与坐标交换对合均在像上封闭。]
+#proof[双重除法算子在 $(1,i)$ 上将 $(a,b)$ 变为 $lr((a inter.sq r(i,b) inter.sq l(b,i),b))$，其不动点条件恰为 $a dot b union.sq b dot a<=i$。因此其像就是局部扭结构的载体，而运算与坐标交换对合均在像上封闭。]
 二值格上的两种局部化分别给出四元 Belnap–Dunn 格与三元链；三值 Gödel 链和 Łukasiewicz 链上的相应结构分别有五个与六个元素。
 #context metadata(counter(page).get().first()) <pages>

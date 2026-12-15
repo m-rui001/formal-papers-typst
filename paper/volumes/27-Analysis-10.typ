@@ -634,7 +634,7 @@ $ I_(cal(S)^2)(G; K) = lr(\{ f in cal(S)^2 | exists h in cal(S)^2, f = G h "且"
 
 == 最小 Toeplitz 核与模型空间上的乘子
 
-设 $bb(T)$ 为单位圆周，$m$ 为其上的归一化 Haar 测度，$H^2(bb(T))$ 是 $L^2(bb(T))$ 中负 Fourier 系数全为零的函数构成的闭子空间。记 $e_n(t) = e^(2 pi i n t)$，则 $H^2(bb(T))^perp$ 恰由形如 $e_(-1) overline(g)$（$g in H^2(bb(T))$）的函数组成。对 $h in L^infinity(bb(T))$，Toeplitz 算子 $T_h$ 是先乘以 $h$ 再正交投影回 $H^2(bb(T))$ 所得到的算子。
+设 $bb(T)$ 为单位圆周，$m$ 为其上的归一化 Haar 测度，$H^2(bb(T))$ 是 $L^2(bb(T))$ 中负 Fourier 系数全为零的函数构成的闭子空间。记 $e_n(t) = e^(2 pi integral)$，则 $H^2(bb(T))^perp$ 恰由形如 $e_(-1) overline(g)$（$g in H^2(bb(T))$）的函数组成。对 $h in L^infinity(bb(T))$，Toeplitz 算子 $T_h$ 是先乘以 $h$ 再正交投影回 $H^2(bb(T))$ 所得到的算子。
 
 #definition[内乘子、外函数与 Toeplitz 核][
 称 $I in L^infinity(bb(T))$ 为内乘子，若它几乎处处模为 $1$ 且把某个外函数映入 $H^2(bb(T))$。称 $O in H^2(bb(T))$ 为外函数，若它不含非平凡的内因子。每个非零的 $f in H^2(bb(T))$ 均可写成 $f = T_I O$，其中 $I$ 为内乘子而 $O$ 为外函数。

@@ -2437,7 +2437,7 @@ $ (b - a) overline(I)(U_infinity(a, b; dot)) <= op("min")(V, a) . $
 
 #proof[在价值过程首次越过 $M$ 时停止组合即得极大不等式；上穿不等式来自低买高卖策略与原组合的逐轨道财富比较，再取外算子；收敛性由上穿次数有限的轨道构成零集推出。]
 
-轨道式 Doob 不等式的来源是路径上的恒等式。对非负实数列 $(s_i)$，由 Young–Doob 多项式 $(p - 1) - (p^2/(p - 1)) c + (p/(p - 1))^p c^p$ 的非负性可构造显式的非预期乘子 $lambda_p(x) = -(p^2/(p - 1)) x^(p-1)$，使 $(\op("max")_(i <= T) s_i)^p$ 被终端值 $s_T^p$ 与增量求和 $sum_(i < T) lambda_p(s_i)(s_(i+1) - s_i)$ 的线性组合逐轨道控制，且常数是尖锐的；$p = 1$ 时用乘子 $-op("log") x$，此时 $s_0 > 0$ 的假设不可放宽。证明用到运行最大值的分部求和恒等式。取期望即得离散时间 Doob 不等式的尖锐形式：设 $S$ 为次鞅，$S_0 >= 0$ 几乎处处，$1 < p < infinity$，则
+轨道式 Doob 不等式的来源是路径上的恒等式。对非负实数列 $(s_i)$，由 Young–Doob 多项式 $(p - 1) - (p^2/(p - 1)) c + (p/(p - 1))^p c^p$ 的非负性可构造显式的非预期乘子 $lambda_p(x) = -(p^2/(p - 1)) x^(p-1)$，使 $(op("max")_(i <= T) s_i)^p$ 被终端值 $s_T^p$ 与增量求和 $sum_(i < T) lambda_p(s_i)(s_(i+1) - s_i)$ 的线性组合逐轨道控制，且常数是尖锐的；$p = 1$ 时用乘子 $-op("log") x$，此时 $s_0 > 0$ 的假设不可放宽。证明用到运行最大值的分部求和恒等式。取期望即得离散时间 Doob 不等式的尖锐形式：设 $S$ 为次鞅，$S_0 >= 0$ 几乎处处，$1 < p < infinity$，则
 $ psi_p(norm(S_0)_(L^p), norm(op("max")_(i <= T) S_i)_(L^p)) <= norm(S_T)_(L^p) , quad psi_p(c, x) = (p - 1)/p x + c^p/(p x^(p-1)) , $
 其中 $psi_p(c, dot)$ 在 $lr([c, infinity))$ 上严格单调。由此可得常数 $p/(p - 1)$ 的经典极大不等式；在 $p = 2$ 时有更精细的
 $ norm(op("max")_(i <= T) S_i)_(L^2) <= norm(S_T)_(L^2) + norm(S_T - S_0)_(L^2) , $
@@ -2447,13 +2447,13 @@ $ norm(op("max")_(i <= T) S_i)_(L^2) <= norm(S_T)_(L^2) + norm(S_T - S_0)_(L^2) 
 
 == 矩、累积量与矩问题
 
-设 $(Omega, \mu)$ 为概率空间，$X, Y$ 为其上的实值随机变量，并记期望为 $bb(E)[f] = integral_Omega f dif mu$。
+设 $(Omega, mu)$ 为概率空间，$X, Y$ 为其上的实值随机变量，并记期望为 $bb(E)[f] = integral_Omega f dif mu$。
 
-#definition[各类矩与累积量][ 原始矩 $m_n(X) = bb(E)[X^n]$，中心矩 $mu_n(X) = bb(E)[(X - m_1(X))^n]$，下降阶乘矩 $mu_((n))(X) = bb(E)[(X)_((n))]$，其中 $(x)_((n)) = x(x-1) dots.c (x-n+1)$。令指数可积域 $cal(D)_X = lr(\{ t in bb(R) | e^(t X) in L^1(\mu) \})$，在其上定义累积量母函数 $K_X(t) = log bb(E)[e^(t X)]$，并称 $kappa_n(X) = K_X^((n))(0)$ 为 $X$ 的 $n$ 阶累积量。 ]
+#definition[各类矩与累积量][ 原始矩 $m_n(X) = bb(E)[X^n]$，中心矩 $mu_n(X) = bb(E)[(X - m_1(X))^n]$，下降阶乘矩 $mu_((n))(X) = bb(E)[(X)_((n))]$，其中 $(x)_((n)) = x(x-1) dots.c (x-n+1)$。令指数可积域 $cal(D)_X = lr(\{ t in bb(R) | e^(t X) in L^1(mu) \})$，在其上定义累积量母函数 $K_X(t) = log bb(E)[e^(t X)]$，并称 $kappa_n(X) = K_X^((n))(0)$ 为 $X$ 的 $n$ 阶累积量。 ]
 
 三种矩之间由线性关系互相转换，系数是二项式系数与两类 Stirling 数。
 
-#lemma[矩的转换公式][ 若 $X^k in L^1(\mu)$ 对所有 $k <= n$ 成立，则
+#lemma[矩的转换公式][ 若 $X^k in L^1(mu)$ 对所有 $k <= n$ 成立，则
 $ mu_n(X) = sum_(k=0)^n binom(n, k) (-m_1(X))^(n-k) m_k(X) $，
 $ m_n(X) = sum_(k=0)^n S(n, k) mu_((k))(X) $，
 $ mu_((n))(X) = sum_(k=0)^n (-1)^(n-k) s(n, k) m_k(X) $，
@@ -2480,7 +2480,7 @@ $ bb(E)["Var"[X | cal(G)_2]] <= bb(E)["Var"[X | cal(G)_1]] <= "Var"(X) $，
 并且对 $cal(G)$-可测的平方可积 $Z$ 有
 $ bb(E)[(X - Z)^2 | cal(G)] = "Var"[X | cal(G)] + (bb(E)[X | cal(G)] - Z)^2 $。 ]
 
-#proof[ 条件期望是 $L^2(\mu)$ 到 $cal(G)$-可测子空间上的正交投影；全协方差公式由塔性质对 $X Y$ 展开得到，单调性与勾股恒等式则是投影的标准性质。 ]
+#proof[ 条件期望是 $L^2(mu)$ 到 $cal(G)$-可测子空间上的正交投影；全协方差公式由塔性质对 $X Y$ 展开得到，单调性与勾股恒等式则是投影的标准性质。 ]
 
 投影观点还给出条件 Cauchy–Schwarz 不等式，以及以有限个 $cal(G)$-可测函数作线性预测时的最小二乘解由 Gram 正规方程刻画的结论。
 
@@ -2488,7 +2488,7 @@ $ bb(E)[(X - Z)^2 | cal(G)] = "Var"[X | cal(G)] + (bb(E)[X | cal(G)] - Z)^2 $。
 
 #theorem[单侧偏差与反集中界][ 设 $X$ 平方可积且 $t > 0$，则
 $ mu(lr(\{ omega | t <= X(omega) - bb(E)[X] \})) <= "Var"(X) / ("Var"(X) + t^2) $。
-若 $Z >= 0$ 且 $Z in L^p(\mu)$，$p > 1$，$0 <= theta <= 1$，则
+若 $Z >= 0$ 且 $Z in L^p(mu)$，$p > 1$，$0 <= theta <= 1$，则
 $ (1 - theta)^p bb(E)[Z]^p <= mu(lr(\{ omega | theta bb(E)[Z] < Z(omega) \}))^(p-1) bb(E)[Z^p] $。 ]
 
 #proof[ 第一式是对 $X - bb(E)[X] + "Var"(X)/t$ 应用柯西–施瓦茨不等式；第二式对事件示性函数应用 Hölder 不等式。 ]
@@ -2503,7 +2503,7 @@ $ abs("cov"(f, g)) <= kappa (M - m)(N - n) $，其中测度敏感常数 $kappa <
 
 #proof[ 必要性来自 $sum_(j,k) c_j c_k s_(j+k) = integral (sum_j c_j x^j)^2 dif mu >= 0$；充分性利用非负一元多项式可写成两个平方之和，再由 Riesz 的正线性延拓定理构造测度。 ]
 
-#theorem[Carleman 判据与矩方法][ 设 $\mu$ 的各阶矩有限。若 $sum_(n >= 1) (integral x^(2n) dif mu)^(-1/(2n)) = infinity$，则 $\mu$ 由其矩唯一确定。若概率测度列 $\mu_i$ 的各阶矩收敛于某个矩确定概率测度 $\mu$ 的各阶矩，则 $\mu_i$ 弱收敛于 $\mu$。 ]
+#theorem[Carleman 判据与矩方法][ 设 $mu$ 的各阶矩有限。若 $sum_(n >= 1) (integral x^(2n) dif mu)^(-1/(2n)) = infinity$，则 $mu$ 由其矩唯一确定。若概率测度列 $mu_i$ 的各阶矩收敛于某个矩确定概率测度 $mu$ 的各阶矩，则 $mu_i$ 弱收敛于 $mu$。 ]
 
 #proof[ 矩确定性由 Hamburger 定理与 Carleman 的发散级数判据得到；弱收敛则先用矩的收敛控制尾部、抽出子列极限，再由矩确定性识别该极限。 ]
 
@@ -2685,7 +2685,7 @@ $ hat(mu)_N = 1/N sum_(k=1)^N f(Z_k) p(Z_k) / q(Z_k) $。
 样本平均近似考虑有限决策集上的经验最优化。
 
 #theorem[样本平均近似][
-设 $F : X times Xi -> RR$ 为场景成本，$D subset X$ 为非空有限决策集，$\xi_1, dots, \xi_N$ 独立同分布，经验目标为 $hat(v)_N(x) = 1/N sum_(i=1)^N F(x, xi_i)$，$hat(v)_N^star = min_(x in D) hat(v)_N(x)$。若各 $F(x, xi_i)$ 可积，则 $hat(v)_N(x)$ 逐点无偏且方差为 $sigma^2(x) / N$，最优值有向下的偏差 $bb(E) hat(v)_N^star <= min_(x in D) bb(E) F(x, xi)$；若方差一致有界，则 $hat(v)_N^star$ 依概率收敛到真最优值，在独立同分布乘积测度下该收敛几乎必然成立，且经验最优解集最终落入真最优解集。
+设 $F : X times Xi -> RR$ 为场景成本，$D subset X$ 为非空有限决策集，$xi_1, dots, xi_N$ 独立同分布，经验目标为 $hat(v)_N(x) = 1/N sum_(i=1)^N F(x, xi_i)$，$hat(v)_N^star = min_(x in D) hat(v)_N(x)$。若各 $F(x, xi_i)$ 可积，则 $hat(v)_N(x)$ 逐点无偏且方差为 $sigma^2(x) / N$，最优值有向下的偏差 $bb(E) hat(v)_N^star <= min_(x in D) bb(E) F(x, xi)$；若方差一致有界，则 $hat(v)_N^star$ 依概率收敛到真最优值，在独立同分布乘积测度下该收敛几乎必然成立，且经验最优解集最终落入真最优解集。
 ]
 
 #proof[逐点无偏性与方差来自独立性与二阶矩计算；向下偏差来自有限个随机变量最小值的期望不超过期望的最小值；收敛由逐点 Chebyshev 估计、最小值算子的 Lipschitz 稳定性与有限决策集上的 Borel–Cantelli 论证给出。]

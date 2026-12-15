@@ -60,6 +60,9 @@ export const LATEX_FIX = {
   'varpi': 'pi.alt', 'rho': 'rho', 'varrho': 'rho.alt', 'sigma': 'sigma', 'varsigma': 'sigma.alt',
   'tau': 'tau', 'upsilon': 'upsilon', 'phi': 'phi.alt', 'varphi': 'phi', 'chi': 'chi', 'psi': 'psi',
   'omega': 'omega', 'Gamma': 'Gamma', 'Delta': 'Delta', 'Theta': 'Theta', 'Lambda': 'Lambda', 'Xi': 'Xi',
+  'bigcup': 'union.big', 'bigcap': 'inter.big', 'bigvee': 'or.big', 'bigwedge': 'and.big',
+  'bigoplus': 'plus.o.big', 'bigotimes': 'times.o.big', 'bigodot': 'dot.o.big', 'coprod': 'product.co',
+  'pmod': 'mod', 'bmod': 'mod', 'pod': 'mod',
   'Pi': 'Pi', 'Sigma': 'Sigma', 'Upsilon': 'Upsilon', 'Phi': 'Phi', 'Psi': 'Psi', 'Omega': 'Omega',
   'ell': 'ell', 'hbar': 'planck', 'aleph': 'aleph', 'wp': 'weierstrass', 'Re': 'Re', 'Im': 'Im',
   'quad': 'quad', 'qquad': 'wide', 'left': 'lr(', 'right': ')', 'bigl': 'lr(', 'bigr': ')',
@@ -102,11 +105,54 @@ export const OPERATOR_NAMES = new Set([
   'Pr', 'Sq', 'Sym', 'Alt', 'Inn', 'Out', 'Der', 'Lie', 'ad', 'Ad', 'tr', 'Tr', 'vol', 'Vol', 'Cov', 'Var',
   'bias', 'Bias', 'MSE', 'KL', 'TV', 'Lip', 'Holder', 'Per', 'Ent', 'Cap', 'Rate', 'Rel', 'Ent',
   'Hom', 'Ext', 'Tor', 'Ann', 'rad', 'nil', 'Ass', 'Supp', 'Spec', 'Proj', 'Pic', 'Div', 'Cl', 'CH', 'K',
-  'rk', 'rank', 'nullity', 'corank', 'codim', 'coh', 'dim', 'trdeg', 'trdeg', 'mult', 'length', 'reg',
-  'reg', 'reg', 'depth', 'pd', 'idim', 'gdim', 'irr', 'red', 'sat', 'rad', 'soc', 'cen', 'center',
+  'rk', 'rank', 'nullity', 'corank', 'codim', 'coh', 'dim', 'trdeg', 'trdeg', 'mult', 'length',   'reg', 'reg', 'reg', 'depth', 'pd', 'idim', 'gdim', 'irr', 'red', 'sat', 'rad', 'soc', 'cen', 'center',
+  'snr', 'sinr', 'awgn', 'bsc', 'bmc', 'mac', 'dpc', 'csi', 'dof', 'mmse', 'mrc', 'zf', 'neu', 'elu',
+  'selu', 'gelu', 'softmax', 'relu', 'reattach', 'gcd', 'lcm', 'argmin', 'argmax', 'ess', 'inf', 'sup',
 ]);
 
 const ERR_RE = /:(\d+):(\d+): error: (.*)$/;
+
+// Typst names that may compose an accidentally glued identifier (`\Omega\tau` → `Omegatau`).
+const TYPST_NAMES = new Set([
+  ...Object.values(LATEX_FIX).filter(v => /^[A-Za-z]{2,}$/.test(v)),
+  ...Object.values(SYMBOL_FIX).filter(v => /^[A-Za-z]{2,}$/.test(v)),
+  ...OPERATOR_NAMES,
+  'alpha', 'beta', 'gamma', 'delta', 'epsilon', 'zeta', 'eta', 'theta', 'iota', 'kappa', 'lambda', 'mu',
+  'nu', 'xi', 'pi', 'rho', 'sigma', 'tau', 'upsilon', 'phi', 'chi', 'psi', 'omega',
+  'Gamma', 'Delta', 'Theta', 'Lambda', 'Xi', 'Pi', 'Sigma', 'Upsilon', 'Phi', 'Psi', 'Omega',
+  'bb', 'cal', 'frak', 'scr', 'op', 'upright', 'bold', 'sans', 'mono', 'italic', 'lr', 'abs', 'norm',
+  'floor', 'ceil', 'sqrt', 'root', 'frac', 'binom', 'mat', 'cases', 'arrow', 'chevron', 'dots', 'dot',
+  'circle', 'square', 'triangle', 'star', 'ast', 'harpoon', 'bracket', 'brace', 'paren',
+  'sinh', 'cosh', 'tanh', 'arcsin', 'arccos', 'arctan', 'arcsinh', 'arccosh', 'arctanh', 'argmax', 'argmin',
+  'liminf', 'limsup', 'infinity', 'emptyset', 'without', 'subset', 'supset', 'union', 'inter', 'div', 'mod',
+  'image', 'im', 'ker', 'coker', 'rank', 'trace', 'span', 'supp', 'codim', 'dim', 'top', 'bot', 'in', 'not',
+  'and', 'or', 'quad', 'wide', 'thin', 'times', 'plus', 'minus', 'eq', 'lt', 'gt', 'neq', 'approx', 'equiv',
+]);
+
+// Splits an unknown identifier into known mathematical names and free letters, space-separated:
+// `Omegatau` → `Omega tau`, `Dphi` → `D phi`, `xy` → `x y`. Words that do not decompose
+// (`Stab`, `snr`) are quoted as upright names instead.
+function splitIdent(name) {
+  if (OPERATOR_NAMES.has(name) && name.length > 1) return `"${name}"`;
+  const parts = [];
+  let singles = 0, known = 0, i = 0;
+  while (i < name.length) {
+    let hit = null;
+    for (let len = Math.min(name.length - i, 12); len >= 2; len--) {
+      const w = name.slice(i, i + len);
+      if (TYPST_NAMES.has(w)) { hit = w; break; }
+    }
+    if (hit) { parts.push(hit); i += hit.length; known++; }
+    else { parts.push(name[i]); singles++; i += 1; }
+  }
+  if (parts.length === 1) return null;
+  if (!known) {
+    if (name.length <= 3) return parts.join(' ');          // products: xy, rw, UCV, DP
+    return name.length <= 12 ? `"${name}"` : null;          // Stab, snr -> upright name
+  }
+  if (singles > 2) return `"${name}"`;
+  return parts.join(' ');
+}
 
 export function splitMath(body) {
   // returns [{math: bool, text}]
@@ -136,17 +182,27 @@ function latexCommand(name) {
   return undefined;
 }
 
+function spacedRepl(str, off, len, repl) {
+  if (repl === '') return '';
+  const before = str[off - 1], after = str[off + len];
+  const lead = /^[A-Za-z0-9]/.test(repl) && before && /[A-Za-z0-9]/.test(before) ? ' ' : '';
+  const trail = /[A-Za-z0-9]$/.test(repl) && after && /[A-Za-z0-9]/.test(after) ? ' ' : '';
+  return lead + repl + trail;
+}
+
 export function normalizeMath(body) {
   return mapMath(body, t => t
+    // `\frac12` shorthand: `frac(1, 2)`
+    .replace(/\\(?:d|t)?frac[ \t]*([0-9A-Za-z])[ \t]*([0-9A-Za-z])/g, (m, a, b) => `frac(${a}, ${b})`)
     // `\La m b d a` / `\va r p h i`: Typst ate the first one or two letters as an escape and
     // the repair then split the rest into single letters. Rejoin and convert the real command.
-    .replace(/\\([A-Za-z]+)((?:[ \t]+[A-Za-z]){1,})/g, (m, head, rest) => {
+    .replace(/\\([A-Za-z]+)((?:[ \t]+[A-Za-z]){1,})/g, (m, head, rest, off, str) => {
       const word = head + rest.replace(/[ \t]+/g, '');
       const r = latexCommand(word);
-      return r === undefined ? m : r;
+      return r === undefined ? m : spacedRepl(str, off, m.length, r);
     })
-    // plain leak: `\mu`, `\mathbb`, `\ldots`
-    .replace(/\\([A-Za-z]+)/g, (m, name) => latexCommand(name) ?? name));
+    // plain leak: `\mu`, `\mathbb`, `\ldots`; keep a word boundary next to neighbouring letters
+    .replace(/\\([A-Za-z]+)/g, (m, name, off, str) => spacedRepl(str, off, m.length, latexCommand(name) ?? name)));
 }
 
 function escapeRe(s) {
@@ -248,7 +304,9 @@ function tryFix(body, line, col, msg) {
     if (SYMBOL_FIX[name] !== undefined) return { body: replaceToken(body, name, SYMBOL_FIX[name]), what: `${name}→${SYMBOL_FIX[name]}` };
     if (/^[A-Za-z]+$/.test(name) && name.length > 1) {
       if (OPERATOR_NAMES.has(name)) return { body: replaceToken(body, name, `"${name}"`), what: `${name}→"${name}"` };
-      return { body: replaceToken(body, name, name.split('').join(' ')), what: `${name}→${name.split('').join(' ')}` };
+      const sp = splitIdent(name);
+      if (!sp) return null;
+      return { body: replaceToken(body, name, sp), what: `${name}→${sp}` };
     }
     let mm = name.match(/^([A-Za-z]+)(\d+)$/);
     if (mm) {
@@ -300,8 +358,8 @@ export async function fixAndCompile(id, body, maxIter = 25) {
       // the token sits where the boundary regex cannot see it (after a digit, say): use the position
       const m = e.msg.match(/^unknown variable: (\S+)/);
       const tok = m ? m[1].replace(/[`,;].*$/, '') : tokenAt(body, e.line, e.col);
-      const repl = OPERATOR_NAMES.has(tok) ? `"${tok}"` : tok.split('').join(' ');
-      if (/^[A-Za-z]+$/.test(tok) && tok.length > 1) {
+      const repl = /^[A-Za-z]+$/.test(tok) ? splitIdent(tok) : null;
+      if (repl) {
         const alt = replaceAt(body, e.line, e.col, tok, repl);
         if (alt !== body) f = { body: alt, what: `${tok}→${repl} (at)` };
       }

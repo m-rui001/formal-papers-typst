@@ -544,7 +544,7 @@ James 空间 $J_p$（$1 < p < infinity$）由趋于零且循环 $p$-变差有限
 
 == 加权序列空间及其对偶
 
-设 $\io t a$ 为指标集，$w : \io t a -> bb(R)$ 满足 $w_i > 0$，$X$ 为赋范加法交换群。对 $p in [0, infinity]$，加权序列空间 $ell^p_w(iota, X)$ 由所有使 $(w_i norm(f_i))_(i in iota) in ell^p$ 的族 $f : iota -> X$ 组成，范数即该加权范数列的 $ell^p$ 范数。构造时不要求 $X$ 上有实数数乘：先在每个坐标上把范数换成 $r norm(x)$（$r > 0$），再取依坐标的 $ell^p$ 空间。于是 $norm(f) = sup_i w_i norm(f_i)$（$p = infinity$），$norm(f) = sum_i w_i norm(f_i)$（$p = 1$），而对 $0 < p < infinity$ 有 $sum_i (w_i norm(f_i))^p = norm(f)^p$。逐坐标的加法、数乘与有限和按定义成立，坐标求值算子连续且范数不超过 $w_i^(-1)$。
+设 $iota$ 为指标集，$w : iota -> bb(R)$ 满足 $w_i > 0$，$X$ 为赋范加法交换群。对 $p in [0, infinity]$，加权序列空间 $ell^p_w(iota, X)$ 由所有使 $(w_i norm(f_i))_(i in iota) in ell^p$ 的族 $f : iota -> X$ 组成，范数即该加权范数列的 $ell^p$ 范数。构造时不要求 $X$ 上有实数数乘：先在每个坐标上把范数换成 $r norm(x)$（$r > 0$），再取依坐标的 $ell^p$ 空间。于是 $norm(f) = sup_i w_i norm(f_i)$（$p = infinity$），$norm(f) = sum_i w_i norm(f_i)$（$p = 1$），而对 $0 < p < infinity$ 有 $sum_i (w_i norm(f_i))^p = norm(f)^p$。逐坐标的加法、数乘与有限和按定义成立，坐标求值算子连续且范数不超过 $w_i^(-1)$。
 
 #definition[加权零序列空间][对严格正权 $w$，$c_0(w, X)$ 是所有满足 $w_i norm(f_i) -> 0$（沿余有限滤子）的族 $f : iota -> X$ 构成的空间，范数为 $sup_i w_i norm(f_i)$。]
 
@@ -1133,7 +1133,7 @@ $ integral_(-pi)^pi integral_(-pi)^pi f(x)K(x-y)f(y) dif y dif x <= integral_(-p
 $ integral_a^b (u')^2 dif x <= ((b-a)^2/2) integral_a^b (u'')^2 dif x , quad (u'(b))^2 <= (b-a) integral_a^b (u'')^2 dif x $，
 两个常数均由二次函数取等。]
 
-二阶导算子给出左端固定空间 $H^2_"cl"(a,b)$ 与 $L^2(a,b)$ 之间的拓扑同构，其逆为二重 Volterra 积分。四阶悬臂空间 $H^4_"cant"(a,b)=lr(\{u in H^4(a,b) | u(a)=u'(a)=u''(b)=u'''(b)=0\})$ 满足 $integral (D^4 u)v = integral (D^2 u)(D^2 v)$，其中 $v in H^2_"cl"(a,b)$，且在 $H^2_"cl"(a,b)$ 中稠密。设 $\si g m a$ 为 $(0,1)$ 上的退化权，加权空间 $H^2_"sigma"(0,1)$ 由 $u in H^1(0,1)$ 且 $sqrt(sigma)u'' in L^2(0,1)$ 的函数组成；在 $u(0)=0$ 的子空间上有 $norm(u)_(L^2)^2<=(1/2)norm(u')_(L^2)^2$。若弯矩 $M=sigma u''$ 属于 $H^1(0,1)$，则在强退化端点处 $M(0)=0$，并有相应的 Rellich 乘子恒等式。
+二阶导算子给出左端固定空间 $H^2_"cl"(a,b)$ 与 $L^2(a,b)$ 之间的拓扑同构，其逆为二重 Volterra 积分。四阶悬臂空间 $H^4_"cant"(a,b)=lr(\{u in H^4(a,b) | u(a)=u'(a)=u''(b)=u'''(b)=0\})$ 满足 $integral (D^4 u)v = integral (D^2 u)(D^2 v)$，其中 $v in H^2_"cl"(a,b)$，且在 $H^2_"cl"(a,b)$ 中稠密。设 $sigma$ 为 $(0,1)$ 上的退化权，加权空间 $H^2_"sigma"(0,1)$ 由 $u in H^1(0,1)$ 且 $sqrt(sigma)u'' in L^2(0,1)$ 的函数组成；在 $u(0)=0$ 的子空间上有 $norm(u)_(L^2)^2<=(1/2)norm(u')_(L^2)^2$。若弯矩 $M=sigma u''$ 属于 $H^1(0,1)$，则在强退化端点处 $M(0)=0$，并有相应的 Rellich 乘子恒等式。
 
 #definition[Bessel 对][设 $R in [0,infinity]$。系数对 $(V,W)$ 称为 $(0,R)$ 上的 Bessel 对，如果 Sturm–Liouville 方程 $(V y')'+W y=0$ 在 $(0,R)$ 上有严格正的 $C^1$ 解 $f$。]
 
@@ -2533,7 +2533,7 @@ $ abs(J_nu(x)-sqrt(2/(pi x))(cos omega P_N(nu,x)-sin omega Q_N(nu,x))) <= sqrt(2
 
 == 双曲函数、椭圆积分与不完全伽马函数
 
-双曲余切、正割与余割分别定义为 $\op("coth") x = cosh x / sinh x$、$\op("sech") x = (cosh x)^(-1)$ 与 $\op("csch") x = (sinh x)^(-1)$，并在分母为零处取零值。它们的奇偶性、毕达哥拉斯型恒等式 $\op("coth")^2 x - 1 = 1 / sinh^2 x$ 与 $1 - tanh^2 x = \op("sech")^2 x$，以及导数公式 $- 1 / sinh^2 x$、$- \op("sech") x tanh x$ 均按通常方式成立。正割还满足 $\op("sech")'' = \op("sech") - 2 \op("sech")^3$，因而 $u = 2 \op("sech")^2$ 是孤立子方程 $u''' + 6 u u' = 4 u'$ 的解。基数双曲正弦 $\op("sinhc") x = sinh x / x$（在原点取 $1$）是偶函数且不小于 $1$，其积分 $\op("Shi")(x) = integral_0^x \op("sinhc") t dif t$ 为奇函数，导数即 $\op("sinhc") x$，二者都有处处收敛的麦克劳林级数。
+双曲余切、正割与余割分别定义为 $op("coth") x = cosh x / sinh x$、$op("sech") x = (cosh x)^(-1)$ 与 $op("csch") x = (sinh x)^(-1)$，并在分母为零处取零值。它们的奇偶性、毕达哥拉斯型恒等式 $op("coth")^2 x - 1 = 1 / sinh^2 x$ 与 $1 - tanh^2 x = op("sech")^2 x$，以及导数公式 $- 1 / sinh^2 x$、$- op("sech") x tanh x$ 均按通常方式成立。正割还满足 $op("sech")'' = op("sech") - 2 op("sech")^3$，因而 $u = 2 op("sech")^2$ 是孤立子方程 $u''' + 6 u u' = 4 u'$ 的解。基数双曲正弦 $op("sinhc") x = sinh x / x$（在原点取 $1$）是偶函数且不小于 $1$，其积分 $op("Shi")(x) = integral_0^x op("sinhc") t dif t$ 为奇函数，导数即 $op("sinhc") x$，二者都有处处收敛的麦克劳林级数。
 
 #definition[指数弦符号与正则化双曲符号][令 $psi_1(u) = (1 - e^(-2 u)) / u$（$u != 0$），$psi_1(0) = 2$；令 $psi_2(u) = u op("coth") u$（$u != 0$），$psi_2(0) = 1$。则 $psi_1(u) = 2 integral_0^1 e^(-2 a u) dif a$ 对一切实数 $u$ 成立，$psi_2$ 为偶函数。]
 
@@ -2561,7 +2561,7 @@ $ cal(K)(s) = K(sqrt(-s) / sqrt(1 - s)) / sqrt(1 - s) $，$ cal(E)(s) = sqrt(1 -
 
 #proof[由 $P$ 关于形状参数与自变量的严格单调性，比较 $P(s + a, x)$ 在阈值 $x_s$ 处两侧的取值即可。]
 
-其余专题各自成类。Kaniadakis 变形给出 $exp_kappa(x) = exp(a r s i n h(kappa x) / kappa)$ 与 $ln_kappa(x) = (x^kappa - x^(-kappa)) / (2 kappa)$，在 $kappa -> 0$ 时回到通常的指数与对数，并诱导出相应的变形加法与变形积分。$k$-伽马函数 $Gamma_k(x) = k^(x / k - 1) Gamma(x / k)$ 满足 $Gamma_k(x + k) = x Gamma_k(x)$。一般 Heun 方程在 $z = 0$ 处的 Frobenius 级数在显式正半径内解析并满足该方程，沿负实轴可延拓为光滑解，且由一阶初值唯一确定。闭区间截断映射 $x |-> max(a, min(b, x))$ 单调、幂等且为 $1$-利普希茨映射。迭代对数及其乘积构成的比较核在充分大的半轴上光滑、严格递增且平方根倒数不可积。主值反正割在 $z = 1$ 处有平方根分支奇点，在 $abs(z - 1) < 1$ 上有半角反正切表示，并可展开为 Puiseux–Laurent 级数。各向同性谐振子的乘积厄米函数给出特征值 $omega (sum_mu nu_mu + D / 2)$。逆中心二项式级数满足 $sum_(n=1)^infinity u^n / (n^2 binom(2 n, n)) = theta^2 / 2$，其中 $u = 4 sin^2(theta / 2)$。
+其余专题各自成类。Kaniadakis 变形给出 $exp_kappa(x) = exp(op("arsinh")(kappa x) / kappa)$ 与 $ln_kappa(x) = (x^kappa - x^(-kappa)) / (2 kappa)$，在 $kappa -> 0$ 时回到通常的指数与对数，并诱导出相应的变形加法与变形积分。$k$-伽马函数 $Gamma_k(x) = k^(x / k - 1) Gamma(x / k)$ 满足 $Gamma_k(x + k) = x Gamma_k(x)$。一般 Heun 方程在 $z = 0$ 处的 Frobenius 级数在显式正半径内解析并满足该方程，沿负实轴可延拓为光滑解，且由一阶初值唯一确定。闭区间截断映射 $x |-> max(a, min(b, x))$ 单调、幂等且为 $1$-利普希茨映射。迭代对数及其乘积构成的比较核在充分大的半轴上光滑、严格递增且平方根倒数不可积。主值反正割在 $z = 1$ 处有平方根分支奇点，在 $abs(z - 1) < 1$ 上有半角反正切表示，并可展开为 Puiseux–Laurent 级数。各向同性谐振子的乘积厄米函数给出特征值 $omega (sum_mu nu_mu + D / 2)$。逆中心二项式级数满足 $sum_(n=1)^infinity u^n / (n^2 binom(2 n, n)) = theta^2 / 2$，其中 $u = 4 sin^2(theta / 2)$。
 
 #proposition[双曲比核的正性阈值][设 $0 < alpha < 1$，$0 <= l_1 < l_2$，并令 $K_alpha$ 为 $sinh(l_1 s^alpha) / sinh(l_2 s^alpha)$ 的逆拉普拉斯核。则 $K_alpha$ 在实轴上处处非负当且仅当 $alpha <= 1 / 2$，且此时 $integral_0^infinity K_alpha(t) dif t = l_1 / l_2$。]
 

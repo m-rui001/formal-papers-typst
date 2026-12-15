@@ -41,12 +41,14 @@ for (const [k, v] of Object.entries({
 
 // `x t r i a n g l e r i g h t y` -> `x triangle.r y`: the longest known name inside the run wins,
 // the surrounding single letters stay variables.
+const SHORT = new Set([]);
 function repairRun(run) {
   const letters = run.replace(/[ \t]+/g, "");
   if (lex.has(letters)) return lex.get(letters);
-  for (let len = letters.length - 1; len >= 3; len--) {
+  for (let len = letters.length - 1; len >= 2; len--) {
     for (let start = 0; start + len <= letters.length; start++) {
       const word = letters.slice(start, start + len);
+      if (len === 2 && !SHORT.has(word)) continue;
       if (!lex.has(word)) continue;
       const pre = letters.slice(0, start).split("").join(" ");
       const post = letters.slice(start + len).split("").join(" ");
@@ -57,16 +59,21 @@ function repairRun(run) {
 }
 
 // Only inside math, and never inside a `"..."` literal (those are upright operator names).
+// Several passes: `O m e g a t a u` first yields `Omega t a u`, then `Omega tau`.
 function repairSplits(body) {
-  let math = false, out = [];
-  for (const seg of splitMath(body)) {
-    out.push(seg.text);
-    if (!seg.math) { math = false; continue; }
-    math = true;
-    out[out.length - 1] = seg.text.replace(/"([^"]*)"|(?<![A-Za-z.\\])([A-Za-z](?:[ \t]+[A-Za-z]){2,})(?![A-Za-z])/g,
-      (m, quoted, run) => (run === undefined ? m : (repairRun(run) ?? m)));
+  let cur = body;
+  for (let pass = 0; pass < 4; pass++) {
+    const out = [];
+    for (const seg of splitMath(cur)) {
+      if (!seg.math) { out.push(seg.text); continue; }
+      out.push(seg.text.replace(/"([^"]*)"|(?<![A-Za-z.\\])([A-Za-z](?:[ \t]+[A-Za-z]){2,})(?![A-Za-z])/g,
+        (m, quoted, run) => (run === undefined ? m : (repairRun(run) ?? m))));
+    }
+    const next = out.join("$");
+    if (next === cur) return cur;
+    cur = next;
   }
-  return out.join("$");
+  return cur;
 }
 
 let changed = 0, broken = 0, touched = 0;

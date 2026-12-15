@@ -1831,7 +1831,7 @@ $ op("str")(A)=A_(0 0)+A_(1 1)-A_(2 2)-A_(3 3) $。
 超迹为零的矩阵构成 $frak("sl")(2|2)$，其标量中心为 $bb(C)I$，故
 $ frak("psl")(2|2)=frak("sl")(2|2)/bb(C)I $。
 令 $hat(A)(1,1)$ 为 $frak("psl")(2|2)$ 的 Laurent 环部分与中心元 $K$、伸缩导子 $d$ 的线性直和。它具有由负幂零部分、Cartan 部分和正幂零部分组成的标准三角分解。其 Cartan 子代数是四维的，以 $(Lambda_0,theta,alpha_2,delta)$ 为基；有限 Cartan 子代数是对角超迹零矩阵模去标量直线所得的二维空间。在坐标 $u=(u_0,u_theta,u_2,u_delta)$ 下，不变对称非退化形式为
-$ B(u,v)=u_0v_delta+u_d e l t a v_0+2u_t h e t a v_theta-2u_2v_2 $。
+$ B(u,v)=u_0v_delta+u_delta v_0+2u_theta v_theta-2u_2v_2 $。
 简单根与 Weyl 向量取为
 $ alpha_0=delta-theta, quad alpha_1=alpha_3=frac(theta-alpha_2,2), quad rho=-frac(alpha_1+alpha_3,2) $，
 其 Gram 矩阵正是对称化 Cartan 矩阵。
@@ -1839,7 +1839,7 @@ $ alpha_0=delta-theta, quad alpha_1=alpha_3=frac(theta-alpha_2,2), quad rho=-fra
 对非迷向根 $alpha$，权 $u$ 称为在 $alpha$ 处可积，若
 $ B(alpha,alpha)!=0, quad frac(2B(u,alpha),B(alpha,alpha))in bb(N) $。
 在 $alpha_0$ 处，这等价于 $B(u+rho,alpha_0)$ 为正整数。基准权为
-$ Lambda^{[K(m),m_2]}=-m L a m b d a_0-frac(m_2,2)(alpha_1+alpha_3) $；
+$ Lambda^{[K(m),m_2]}=-m Lambda_0-frac(m_2,2)(alpha_1+alpha_3) $；
 主可容许权由四类简单子集 I–IV 及点作用给出，其级为 $-m/M$。谱流扭曲为
 $ w_0=r_(alpha_2)t_(alpha_2/2) $。
 取 $x_(upright("QHR"))=theta/2$，量子约化的中心荷、荷与共形权分别为
@@ -2379,7 +2379,7 @@ $ alpha(a dot x)=a alpha(x), quad lr([x,a dot y])=a dot lr([x,y])+alpha(x)(a) do
 对 $(R,A)$-模 $M$，一个 $(A,L)$-联络是 $R$-线性的算子族 $nabla_x$，满足
 $ nabla_(a dot x)m=a nabla_x m, quad nabla_x(a m)=lr([x,a])m+a nabla_x m $。
 联络构成 $op("Hom")_A(L,op("End")_A(M))$ 上的仿射 torsor，其曲率为
-$ R_nabla(x,y)=nabla_x n a b l a_y-nabla_y n a b l a_x-nabla_lr([x,y]) $。
+$ R_nabla(x,y)=nabla_x nabla_y-nabla_y nabla_x-nabla_lr([x,y]) $。
 
 #theorem[平坦联络与 Rinehart 上同调][联络平坦当且仅当 $R_nabla=0$，也当且仅当 $d_1^nabla d_0^nabla=0$。平坦联络与 $M$ 上的 Lie–Rinehart 模结构一一对应；内 Hom、对偶及张量积联络保持平坦性，曲率满足代数与微分 Bianchi 恒等式。平坦联络的外微分平方为零，因而定义 Rinehart 上同调。]
 
@@ -2750,7 +2750,7 @@ $ abs(G)sum_C norm(epsilon_C(x))^2/abs(C)=sum_i norm(chi_i(x))^2 $。
 任意乘法幺半群中，不可约元无右逆，在非单位两侧乘单位不改变长度集；自由幺半群和群均原子，同构保持原子性与长度集。交换时，单位消去性等价于无环性，即 $y x z=x$ 迫使 $y,z$ 均为单位。
 
 #theorem[分解层次与权判别][
-在交换加法情形，唯一分解推出半阶乘，半阶乘推出有界分解，有界分解推出主理想升链条件；唯一分解推出有限分解，有限分解推出有界分解。可消去时，主理想升链条件推出原子性。若尖点（即单位群平凡）幺半群有同态 $w:M -> bb(R)$，且非零元满足 $w(x)>=delta>0$，则分解长度均不超过 $w(x)/delta$，故 $M$ 有界分解；若每个 $B in bb(R)$ 下满足 $w(a)<=B$ 的原子有限，则 $M$ 为有限分解幺半群。原子幺半群半阶乘，当且仅当存在同态 $ell:M -> bb(N)$ 把每个原子送到 $1$。尖点原子子幺半群位于 $\bb(Q)$-向量空间中时，唯一分解当且仅当其原子在 $\bb(Q)$ 上线性无关。
+在交换加法情形，唯一分解推出半阶乘，半阶乘推出有界分解，有界分解推出主理想升链条件；唯一分解推出有限分解，有限分解推出有界分解。可消去时，主理想升链条件推出原子性。若尖点（即单位群平凡）幺半群有同态 $w:M -> bb(R)$，且非零元满足 $w(x)>=delta>0$，则分解长度均不超过 $w(x)/delta$，故 $M$ 有界分解；若每个 $B in bb(R)$ 下满足 $w(a)<=B$ 的原子有限，则 $M$ 为有限分解幺半群。原子幺半群半阶乘，当且仅当存在同态 $ell:M -> bb(N)$ 把每个原子送到 $1$。尖点原子子幺半群位于 $bb(Q)$-向量空间中时，唯一分解当且仅当其原子在 $bb(Q)$ 上线性无关。
 ]
 
 #proof[有限分解集有有限长度像，半阶乘性给出单点长度集；正权给出统一长度上界，有限原子条件则限制分解的支集。主理想链的结论由可消去性化为严格分解链。长度同态由唯一长度相加得到；线性无关性分别由关系式的唯一性及其反向的有理关系刻画。]
@@ -3292,7 +3292,7 @@ $ M_(m+1)(a_0,dots,a_m;b)=a_0M_m(a_1,dots,a_m;b)-sum_(i=1)^m M_m(a_1,dots,a_0a_i
 
 非幺非结合 $R$-代数 $A$ 上的线性自同态 $P$ 称为权 $lambda$ 的 Rota–Baxter 算子，若
 $ P(x)P(y)=P(P(x)y+x P(y)+lambda x y) $。
-李代数情形将乘法换成李括号。保持乘法并与两个算子交换的线性映射是态射。零算子可取任意权，恒等算子的权为 $-1$；数乘 $c P$ 的权为 $c l a m b d a$，代数自同构共轭保持权，而 $-lambda op("id")-P$ 仍为同权算子。给定预李模，令 $C^0=op("Hom")_R(A,W)$，$C^(n+1)=op("Alt")_R^n(A,op("Hom")_R(A,W))$，并以 Dzhumadil'daev 公式定义微分 $d^n$。
+李代数情形将乘法换成李括号。保持乘法并与两个算子交换的线性映射是态射。零算子可取任意权，恒等算子的权为 $-1$；数乘 $c P$ 的权为 $c lambda$，代数自同构共轭保持权，而 $-lambda op("id")-P$ 仍为同权算子。给定预李模，令 $C^0=op("Hom")_R(A,W)$，$C^(n+1)=op("Alt")_R^n(A,op("Hom")_R(A,W))$，并以 Dzhumadil'daev 公式定义微分 $d^n$。
 
 #theorem[分裂与预李上同调][在 $A$ 上令 $x *_P y=P(x)y+x P(y)+lambda x y$。则 $P$ 是扭乘积代数上的同权算子，并且是它到 $A$ 的态射。若 $A$ 结合，该乘积带有 Aguiar–Loday 树枝形分裂；作用 $x ▷_P m=P(x)m-P(x m)$ 与 $m ◁_P x=m P(x)-P(m x)$ 使其成为结合双模。若 $P$ 是李代数 $L$ 上的权 $lambda$ 算子，则李括号 $lambda lr([x,y])$ 与 $x ▷ y=lr([P x,y])$ 构成后李代数，且 $P$ 是从属李代数到 $L$ 的同态；权为零时得到左预李代数。此外，任意预李模上的 Dzhumadil'daev 微分均满足 $d^(n+1)d^n=0$，从而定义预李上同调。]
 #proof[结合情形展开 Rota–Baxter 恒等式即可得到双乘积及模律，李情形再用 Jacobi 恒等式。预李微分则嵌入半直积李代数的 Chevalley–Eilenberg 复形，由后者的平方为零推出结论。]
@@ -3316,7 +3316,7 @@ $ (d^0f)(x and y)(z)=rho(x,y)f(z)+rho(y,z)f(x)+rho(z,x)f(y)-f(lr([x,y,z])) $。
 伴随表示中的一阶闭上链恰为导子。交替三线性映射 $Phi$ 是二阶闭上链，当且仅当其卷曲上链属于 $op("ker")d^1$；此时在 $L times V$ 上由 $rho$ 的循环作用及 $Phi$ 扭结所得的半直积是三重李代数。零扭结时有分裂截面，而上同调的二阶闭上链给出同构的阿贝尔扩张。]
 #proof[变形括号的交替性由原括号逐项展开，Filippov 恒等式的各项则由 Nijenhuis 恒等式配对。上同调微分平方为零来自 Leibniz 双模上边缘的相应性质，扩张的 Filippov 恒等式正是二阶闭上链条件；典范情形及直积反例可直接计算。]
 
-设 $cal(A)$ 为带线性对合的幺非结合代数。令 $cal(A)(x,y,z)=(x o v e r l i n e(y))z-x(overline(y)z)$；若 $cal(A)(x,y,z)+cal(A)(z,y,x)=0$，则称其为结构代数。三次组由迹形式、两个对称交叉乘积和两个三线性范数组成；在 $2$、$6$ 可逆时，锐运算由 $j^\#=frac(1,2)(j times j)$ 给出，容许性由迹形式非退化及十条相容公理刻画。锥形交错代数是每个元素的迹与范数均为标量的交错代数；若极化范数配对非退化，则称合成代数。每个元素满足二次恒等式 $x^2-t x+n thin 1=0$。
+设 $cal(A)$ 为带线性对合的幺非结合代数。令 $cal(A)(x,y,z)=(x overline(y))z-x(overline(y)z)$；若 $cal(A)(x,y,z)+cal(A)(z,y,x)=0$，则称其为结构代数。三次组由迹形式、两个对称交叉乘积和两个三线性范数组成；在 $2$、$6$ 可逆时，锐运算由 $j^\#=frac(1,2)(j times j)$ 给出，容许性由迹形式非退化及十条相容公理刻画。锥形交错代数是每个元素的迹与范数均为标量的交错代数；若极化范数配对非退化，则称合成代数。每个元素满足二次恒等式 $x^2-t x+n thin 1=0$。
 
 #theorem[结构代数的构造][容许三次组 $t$ 给出矩阵代数
 $ A(t)=lr(\{ mat(delim: "(", a, j; j', b) | a,b in R, j in J, j' in J' \}) $，
@@ -3467,15 +3467,15 @@ $ t(z^k)=k, quad t(z^k g)=k+t(g), $
 == 序半群、实二次模、伪 BL 代数与相对一致收敛
 
 #definition[有序半群、理想与格林关系][设 $S$ 为偏序半群，且乘法对两个变量单调。集合 $A$ 的下闭包定义为
-$ A^d o w n a r r o w = lr(\{ x in S | exists a in A, x <= a \}) $。
+$ A^arrow.b = lr(\{ x in S | exists a in A, x <= a \}) $。
 若存在 $x$ 使 $a <= a x a$，则称 $a$ 为有序正则元；满足 $a <= a b a$ 与 $b <= b a b$ 的 $b$ 称为其有序逆元。非空下集在左、右或双侧乘法下封闭时，分别称为相应理想。主理想为
-$ L(a)=({a} union S a)^d o w n a r r o w, quad R(a)=({a} union a S)^d o w n a r r o w, quad J(a)=({a} union S a union a S union S a S)^d o w n a r r o w $。
+$ L(a)=({a} union S a)^arrow.b, quad R(a)=({a} union a S)^arrow.b, quad J(a)=({a} union S a union a S union S a S)^arrow.b $。
 格林关系 $cal(L),cal(R),cal(J)$ 分别由相应主理想相等定义，$cal(H)=cal(L) inter cal(R)$，而 $cal(D)$ 是由 $cal(L)$ 与 $cal(R)$ 生成的等价关系。乘法封闭子集若本身为逆有序半群，包含每个元素的一个有序逆元，且其中同一元素的逆元彼此 $cal(H)$-相关，则称为逆横截。]
 
 下闭包幂等，且等于自身的集合恰为下集；下闭包乘法满足
-$ (A^d o w n a r r o w B^d o w n a r r o w)^d o w n a r r o w=(A B)^d o w n a r r o w $，
+$ (A^arrow.b B^arrow.b)^arrow.b=(A B)^arrow.b $，
 正幂在子半群集合上随指数增大而缩小。左、右理想都是拟理想，拟理想都是双理想，且恰为某个右理想与左理想的交。正则性等价于对所有右理想 $R$ 和左理想 $L$ 都有
-$ (R L)^d o w n a r r o w=R inter L $。
+$ (R L)^arrow.b=R inter L $。
 在正则有序半群中，$a cal(L) b$ 当且仅当存在 $x,y$ 使 $a <= x b$、$b <= y a$。若交换半群具有吸收顶元 $z$，即对所有 $a$ 有 $a <= z$ 且 $z a=z$，则所有主左理想均为 $S$，格林关系 $cal(L)$ 为全关系，并且不存在真双边理想。
 
 #definition[二次模、实根与阿基米德性][设 $R$ 为交换环。加法子幺半群 $M$ 称为二次模，若 $1 in M$，且对任意 $a in R$、$x in M$ 有 $a^2 x in M$。由 $G$ 生成的二次模 $M_G$ 是由平方元及 $a^2g$ 加法生成的子幺半群，预序闭包 $T_G$ 是由平方元与 $G$ 生成的子半环。理想 $I$ 称为实理想，若 $s$ 为平方和且 $a^2+s in I$ 时必有 $a in I$；其实根由条件 $a^(2m)+s in I$ 刻画。若 $x,y in M$ 且 $x+y in I$ 时总有 $x in I$，则称 $I$ 为 $M$-凸的。对实代数 $A$，实特征轨迹为

@@ -1465,7 +1465,7 @@ $ (partial_t + u dot nabla) omega = nu Delta omega $。
 
 非定常 Taylor–Green 涡给出显式的整体经典解，其涡度在原点处非零。三维中则存在无散而旋度处处非零的向量场，它不能由平面流函数的提升表示。
 
-多原子动理学在相空间 $bb(R)^d times bb(R)^l$ 上进行，$l$ 是内能自由度数。双温度麦克斯韦分布为 $M(v, eta) = n G_(u, Lambda/m)(v) G_(0, Theta/m)(eta)$，其中 $G_(u,sigma)$ 是均值为 $u$、方差为 $sigma$ 的高斯密度，其质量、一阶矩与两个二阶矩分别为 $n$、$n u$ 与 $d n Lambda$、$l n Theta$。速度方向的线性 Fokker–Planck 算子为
+多原子动理学在相空间 $bb(R)^d times bb(R)^l$ 上进行，$l$ 是内能自由度数。双温度麦克斯韦分布为 $M(v, eta) = n G_(u, Lambda/m)(v) G_(0, Theta/m)(eta)$，其中 $G_(u,sigma)$ 是均值为 $u$、方差为 $sigma$ 的高斯密度，其质量、一阶矩与两个二阶矩分别为 $n$、$n u$ 与 $d n Lambda$、$ln Theta$。速度方向的线性 Fokker–Planck 算子为
 $ cal(L)_v f = sigma sum_(i=1)^d partial_(v_i) lr(( (v_i - u_i) f + sigma partial_(v_i) f )) $，
 它保持质量，内能方向有相应的算子与矩恒等式。
 

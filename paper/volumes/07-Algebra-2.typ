@@ -138,7 +138,7 @@ $ ((k-1)/k)^(k-1)op("inf")_(t>0)Q(t)/t<=q_1 $，
 $ sum_(j=0)^d p_j x_(j+j_0)=0 $。
 
 #theorem[可计算与不可约判据][
-在域或整数环上，若 $P_1,P_2$ 零化同一序列段且 $op("deg")P_1+op("deg")P_2<=N$，则 $op("gcd")(P_1,P_2)$ 也零化该序列段。平衡子乘积树的根多项式为 $product_(i=1)^n(X-a_i)$，自顶向下的首一余式遍历给出全部点值；对 $n$ 个点，深度至多 $ceil(op("log")_2n)+1$，内部乘法与除法的次数权至多 $n c e i l(op("log")_2n)$。有理系数 Sturm 序列可精确计算四种端点区间内的不同实根数，并认证无根及严格正性。Rabin 不可约性检验在 $bb(F)_p$ 上可靠；不可约模约化以及两个素数处因子次数子集和不相交的证书，均推出整数多项式在 $bb(Z)[X]$ 与 $bb(Q)[X]$ 中不可约。若本原偶次互反整数多项式的互反迹不可约，且 $abs(p(1))$、$abs(p(-1))$ 至少一个不是自然数平方，则原多项式不可约；反向 Eisenstein 判据亦成立。
+在域或整数环上，若 $P_1,P_2$ 零化同一序列段且 $op("deg")P_1+op("deg")P_2<=N$，则 $op("gcd")(P_1,P_2)$ 也零化该序列段。平衡子乘积树的根多项式为 $product_(i=1)^n(X-a_i)$，自顶向下的首一余式遍历给出全部点值；对 $n$ 个点，深度至多 $ceil(op("log")_2n)+1$，内部乘法与除法的次数权至多 $n ceil(op("log")_2n)$。有理系数 Sturm 序列可精确计算四种端点区间内的不同实根数，并认证无根及严格正性。Rabin 不可约性检验在 $bb(F)_p$ 上可靠；不可约模约化以及两个素数处因子次数子集和不相交的证书，均推出整数多项式在 $bb(Z)[X]$ 与 $bb(Q)[X]$ 中不可约。若本原偶次互反整数多项式的互反迹不可约，且 $abs(p(1))$、$abs(p(-1))$ 至少一个不是自然数平方，则原多项式不可约；反向 Eisenstein 判据亦成立。
 ]
 
 #proof[
@@ -323,11 +323,11 @@ $ op("exp")(w_1+w_2)=op("exp")(w_1)op("exp")(w_2) $。
 
 == 架、拟群及其表示
 
-#definition[左分配系、架与拟群][设 $S$ 带二元运算 $x t r i a n g l e r i g h t y$。若 $ x t r i a n g l e r i g h t (y t r i a n g l e r i g h t z)=(x t r i a n g l e r i g h t y) t r i a n g l e r i g h t (x t r i a n g l e r i g h t z) $，则称 $S$ 为左分配系；若每个左平移 $L_x$ 均为双射，则称 $S$ 为架；若再有 $x t r i a n g l e r i g h t x=x$，则称 $S$ 为拟群。保持运算的映射称同态，双射同态称同构。]
+#definition[左分配系、架与拟群][设 $S$ 带二元运算 $x triangle.r y$。若 $ x triangle.r (y triangle.r z)=(x triangle.r y) triangle.r (x triangle.r z) $，则称 $S$ 为左分配系；若每个左平移 $L_x$ 均为双射，则称 $S$ 为架；若再有 $x triangle.r x=x$，则称 $S$ 为拟群。保持运算的映射称同态，双射同态称同构。]
 
-右作用约定由 $x t r i a n g l e r i g h t_R y=y t r i a n g l e r i g h t_L x$ 与左作用约定互化，两者的范畴同构。平凡性要求 $x t r i a n g l e r i g h t y=y$；对合性要求每个 $L_x$ 为对合；中置性由 $ (x t r i a n g l e r i g h t y) t r i a n g l e r i g h t (z t r i a n g l e r i g h t w)=(x t r i a n g l e r i g h t z) t r i a n g l e r i g h t (y t r i a n g l e r i g h t w) $ 刻画。忠实性要求从 $x$ 到 $L_x$ 的映射单射；连通性与齐次性分别要求 $op("Inn")(R)$ 与 $op("Aut")(R)$ 在非空载体上传递；拉丁性要求各右平移 $R_y(x)=x t r i a n g l e r i g h t y$ 双射。内自同构生成 $op("Aut")(R)$ 的正规子群，拟群与同态构成具体范畴。
+右作用约定由 $x triangle.r_R y=y triangle.r_L x$ 与左作用约定互化，两者的范畴同构。平凡性要求 $x triangle.r y=y$；对合性要求每个 $L_x$ 为对合；中置性由 $ (x triangle.r y) triangle.r (z triangle.r w)=(x triangle.r z) triangle.r (y triangle.r w) $ 刻画。忠实性要求从 $x$ 到 $L_x$ 的映射单射；连通性与齐次性分别要求 $op("Inn")(R)$ 与 $op("Aut")(R)$ 在非空载体上传递；拉丁性要求各右平移 $R_y(x)=x triangle.r y$ 双射。内自同构生成 $op("Aut")(R)$ 的正规子群，拟群与同态构成具体范畴。
 
-群 $G$ 给出共轭拟群 $x t r i a n g l e r i g h t y=x y x^(-1)$、$n$ 重共轭拟群 $x^n y x^(-n)$ 及核心拟群 $x y^(-1)x$。左模上的 Alexander 拟群由 $x t r i a n g l e r i g h t y=t y+(1-t)x$ 给出，群上的广义 Alexander 拟群由 $x t r i a n g l e r i g h t y=phi(y x^(-1))x$ 给出，二面体拟群则为 $x t r i a n g l e r i g h t y=2x-y$。若 $phi$ 逐点固定子群 $H$，则陪集上的 Joyce 运算为 $ (a H) t r i a n g l e r i g h t (b H)=a phi(a^(-1)b)H $。中置目标使同态集逐点成为架或拟群；整数迭代运算为 $x t r i a n g l e r i g h t_n y=L_x^n(y)$。
+群 $G$ 给出共轭拟群 $x triangle.r y=x y x^(-1)$、$n$ 重共轭拟群 $x^n y x^(-n)$ 及核心拟群 $x y^(-1)x$。左模上的 Alexander 拟群由 $x triangle.r y=t y+(1-t)x$ 给出，群上的广义 Alexander 拟群由 $x triangle.r y=phi(y x^(-1))x$ 给出，二面体拟群则为 $x triangle.r y=2x-y$。若 $phi$ 逐点固定子群 $H$，则陪集上的 Joyce 运算为 $ (a H) triangle.r (b H)=a phi(a^(-1)b)H $。中置目标使同态集逐点成为架或拟群；整数迭代运算为 $x triangle.r_n y=L_x^n(y)$。
 
 子分配系、子架和子拟群按包含构成完备格，闭包、像与原像均具有通常的泛性质。
 
@@ -335,13 +335,13 @@ $ op("exp")(w_1+w_2)=op("exp")(w_1)op("exp")(w_2) $。
 
 同态核给出同余，商映射具有泛性质，第一同构定理把核商等同于像。收缩同余识别具有相同左平移的元素；非平凡架为单架当且仅当只有相等与全等同余，故单拟群或者忠实，或者为二元平凡拟群。最小生成同余给出呈示架，自由架再模去幂等关系得到自由拟群。中置化、交换化和平凡化是相应的泛商，其中平凡化同构于内自同构轨道集上的平凡拟群。强补子架的补集仍为子架，逆极限是直积中的子拟群。
 
-#theorem[包络群与齐次表示][对任意架 $R$，存在由生成元 $iota(x)$ 及关系 $ iota(x t r i a n g l e r i g h t y)=iota(x)iota(y)iota(x)^(-1) $ 刻画的群 $E(R)$，并给出到共轭拟群的同态的泛性质。典范作用 $E(R) arrow.r op("Aut")(R)$ 的像为 $op("Inn")(R)$，且 $ op("Ab")(E(R)) tilde.eq bb(Z)^((R/op("Inn")(R))) $；连通时右端为 $bb(Z)$。架在范畴 $cal(V)$ 中的表示范畴与 $E(R)$ 的作用范畴等价。若传递子群 $G$ 被 $L_(x_0)$ 规范化，则相应拟群同构于 $cal(Q)(G,H,phi)$，其中 $H$ 是 $x_0$ 的稳定子，$phi$ 由 $L_(x_0)$ 的共轭给出。每个架还经 $E(R)$ 同构于一个增广架。]
+#theorem[包络群与齐次表示][对任意架 $R$，存在由生成元 $iota(x)$ 及关系 $ iota(x triangle.r y)=iota(x)iota(y)iota(x)^(-1) $ 刻画的群 $E(R)$，并给出到共轭拟群的同态的泛性质。典范作用 $E(R) arrow.r op("Aut")(R)$ 的像为 $op("Inn")(R)$，且 $ op("Ab")(E(R)) tilde.eq bb(Z)^((R/op("Inn")(R))) $；连通时右端为 $bb(Z)$。架在范畴 $cal(V)$ 中的表示范畴与 $E(R)$ 的作用范畴等价。若传递子群 $G$ 被 $L_(x_0)$ 规范化，则相应拟群同构于 $cal(Q)(G,H,phi)$，其中 $H$ 是 $x_0$ 的稳定子，$phi$ 由 $L_(x_0)$ 的共轭给出。每个架还经 $E(R)$ 同构于一个增广架。]
 
 加法及模 Alexander 拟群的典范包络映射均为单射；自由架的包络群是自由群，自由拟群嵌入自由群的共轭拟群。
 
-交叉辫 $c(x,y)=(x t r i a n g l e r i g h t y,x)$ 是 Yang--Baxter 方程的解当且仅当原运算左分配，非退化性则等价于每个左平移双射。设 $A$ 为加法阿贝尔群；映射 $phi:S times S arrow.r A$ 是架二上闭链，当且仅当 $ phi(x,y t r i a n g l e r i g h t z)+phi(y,z)=phi(x t r i a n g l e r i g h t y,x t r i a n g l e r i g h t z)+phi(x,z) $。拟群二上闭链还要求 $phi(x,x)=0$，上边缘由 $(delta gamma)(x,y)=gamma(x t r i a n g l e r i g h t y)-gamma(y)$ 给出。取上闭链模上边缘得到二阶上同调。链复形由 $d_2(x,y)=(x t r i a n g l e r i g h t y)-y$ 及 $ d_3(x,y,z)=(x,y t r i a n g l e r i g h t z)+(y,z)-(x t r i a n g l e r i g h t y,x t r i a n g l e r i g h t z)-(x,z) $ 给出；模去对角退化链后得到拟群二阶同调。
+交叉辫 $c(x,y)=(x triangle.r y,x)$ 是 Yang--Baxter 方程的解当且仅当原运算左分配，非退化性则等价于每个左平移双射。设 $A$ 为加法阿贝尔群；映射 $phi:S times S arrow.r A$ 是架二上闭链，当且仅当 $ phi(x,y triangle.r z)+phi(y,z)=phi(x triangle.r y,x triangle.r z)+phi(x,z) $。拟群二上闭链还要求 $phi(x,x)=0$，上边缘由 $(delta gamma)(x,y)=gamma(x triangle.r y)-gamma(y)$ 给出。取上闭链模上边缘得到二阶上同调。链复形由 $d_2(x,y)=(x triangle.r y)-y$ 及 $ d_3(x,y,z)=(x,y triangle.r z)+(y,z)-(x triangle.r y,x triangle.r z)-(x,z) $ 给出；模去对角退化链后得到拟群二阶同调。
 
-#theorem[上同调、扩张与同调][扭曲运算 $ (x,a) t r i a n g l e r i g h t_(phi) (y,b)=(x t r i a n g l e r i g h t y,b+phi(x,y)) $ 左分配当且仅当 $phi$ 是架二上闭链；其成为拟群运算当且仅当 $phi$ 在对角线上为零。两个上闭链扩张由规范双射同构，当且仅当相应上闭链之差为上边缘。满射架同态的各纤维等势时，它同构于一个动力学上闭链扩张。上同调与同调之间有典范 Kronecker 配对。若为每个内自同构轨道选取代表元 $x_(cal(O))$，并令 $epsilon$ 为把每个生成元映到 $1$ 的增广，则 $ H_2^Q(Q) tilde.eq plus.o.big_(cal(O) in Q/op("Inn")(Q)) op("Ab")(op("Stab")_(E(Q))(x_(cal(O))) inter op("ker")(epsilon)) $；连通时直和只有一项。]
+#theorem[上同调、扩张与同调][扭曲运算 $ (x,a) triangle.r_(phi) (y,b)=(x triangle.r y,b+phi(x,y)) $ 左分配当且仅当 $phi$ 是架二上闭链；其成为拟群运算当且仅当 $phi$ 在对角线上为零。两个上闭链扩张由规范双射同构，当且仅当相应上闭链之差为上边缘。满射架同态的各纤维等势时，它同构于一个动力学上闭链扩张。上同调与同调之间有典范 Kronecker 配对。若为每个内自同构轨道选取代表元 $x_(cal(O))$，并令 $epsilon$ 为把每个生成元映到 $1$ 的增广，则 $ H_2^Q(Q) tilde.eq plus.o.big_(cal(O) in Q/op("Inn")(Q)) op("Ab")(op("Stab")_(E(Q))(x_(cal(O))) inter op("ker")(epsilon)) $；连通时直和只有一项。]
 
 #proof[包络群由自由群按共轭关系取商得到，其泛性质同时给出函子性、增广作用及表示范畴的等价。阿贝尔化中共轭消失，生成关系恰好按内自同构轨道合并。Joyce 表示取稳定子，并以 $L_(x_0)$ 的共轭定义陪集上的自同构。展开扭曲运算可得上闭链条件，规范变换正是纤维坐标的改变。链复形计算给出 Kronecker 配对，轨道稳定子公式则由二闭链在各轨道上的稳定子分量得到。]
 
@@ -637,20 +637,20 @@ $ Delta(t_(i j)^(m))=sum_(k=1)^2 sum_(r=0)^m t_(i k)^(r) times.o t_(k j)^(m-r) $
 泛性质与归纳原理直接来自商代数的定义。三角分解由换位包含关系及对生成元词长的归纳得到，顶点嵌入的像由其定义生成元生成。低次公式由秩一关系逐次换位得到；Gauss 分解及生成元上的计算验证其余同态，余结合性只需在低次生成元上检验。
 ]
 
-在无穷远形式 Laurent 级数环 $bb(C)((u^(-1)))$ 中，多项式自然嵌入，平移 $u arrow.r u+c$ 与非零伸缩 $u arrow.r u/d$ 均诱导代数自同构。给定 $\mu:bb(N) -> bb(C)$，定义权级数
+在无穷远形式 Laurent 级数环 $bb(C)((u^(-1)))$ 中，多项式自然嵌入，平移 $u arrow.r u+c$ 与非零伸缩 $u arrow.r u/d$ 均诱导代数自同构。给定 $mu:bb(N) -> bb(C)$，定义权级数
 $ W_mu(u)=1+sum_(r>=0)mu_r u^(-r-1) $
-若 $P in bb(C)[u]$ 首一且 $W_mu(u)=frac(P(u+d),P(u))$，则称 $P$ 为权序列 $\mu$、平移参数 $d$ 的 Drinfeld 多项式。两个权级数相乘时，第 $r$ 个系数为
+若 $P in bb(C)[u]$ 首一且 $W_mu(u)=frac(P(u+d),P(u))$，则称 $P$ 为权序列 $mu$、平移参数 $d$ 的 Drinfeld 多项式。两个权级数相乘时，第 $r$ 个系数为
 $ mu_r+nu_r+sum_(s=0)^(r-1)mu_s nu_(r-1-s) $
 其中空和取零。
 
 #theorem[Laurent 分解与伸缩][
-若 $\mu_0=n in bb(N)$，则存在唯一首一 $n$ 次形式 Laurent 级数 $Q$ 满足
+若 $mu_0=n in bb(N)$，则存在唯一首一 $n$ 次形式 Laurent 级数 $Q$ 满足
 $ W_mu(u)=frac(Q(u+1),Q(u)) $
 其非负次系数可递归确定；$Q$ 是多项式当且仅当其关于 $u$ 的负次项全部消失。若 $d !=0$ 且 $tilde(P)$ 首一，则
 $ frac(tilde(P)(u+1),tilde(P)(u))=1+sum_(r>=0)d^(-r-1)mu_r u^(-r-1) $
 当且仅当 $P(u)=d^(op("deg") tilde(P))tilde(P)(u/d)$ 满足
 $ frac(P(u+d),P(u))=1+sum_(r>=0)mu_r u^(-r-1) $
-特别地，首一 Drinfeld 多项式唯一，且 $\mu_0=d op("deg") P$。
+特别地，首一 Drinfeld 多项式唯一，且 $mu_0=d op("deg") P$。
 ]
 #proof[
 逐次比较 $u^(-r-1)$ 的系数得到递推式，从而给出存在唯一性。伸缩结论由代入 $u/d$ 得到。负次项全部消失等价于级数仅含有限个非负次项，因而恰为多项式。
@@ -718,7 +718,7 @@ $ Phi:S^3 times S^3 arrow.r.twohead op("SO")(4), quad Phi(a,b)(x)=a x overline(b
 若 $2$ 在 $R$ 中可逆，则
 $ (p,t) arrow.r.bar p+frac(1,2)epsilon t p $
 给出单位四元数 $p$ 与纯元 $t$ 的乘积到位偶四元数群的 bijection，并将该群分解为纯平移群与单位四元数群的半直积。其螺旋作用为
-$ q tack.r v=p v o v e r l i n e(p)+d o v e r l i n e(p)-p o v e r l i n e(d). $
+$ q tack.r v=p v overline(p)+d overline(p)-p overline(d). $
 ]
 #proof[比较乘积的对偶部分，并利用 Study 条件验证参数化及其逆；半直积乘法律由平移部分被旋转共轭得到。]
 
@@ -1403,7 +1403,7 @@ $ c_("tot")=3abs(I)-6sum_(i in I)frac(1,k_i+2), $
 光滑圆周上，万有覆盖的保向微分同胚群作用于周期向量场。Gelfand–Fuchs 上闭链为
 $ omega(xi,eta)=frac(1,2pi)integral_0^(2pi) xi(theta)eta^((3))(theta) dif theta, $
 由此得到光滑 Virasoro 中心扩张。其正则对偶上的有限余伴随作用含 Schwarzian 项，无穷小作用由三阶 Bol 算子
-$ xi u'+2xi'u+q x i^((3)) $
+$ xi u'+2xi'u+q xi^((3)) $
 给出，并满足配对不变性及 Kirillov 型公式。矩阵圈群相应的 Kac–Moody 上闭链为
 $ frac(1,2pi)integral_0^(2pi)op("tr")(Lambda_1(theta)Lambda_2'(theta))dif theta; $
 其规范余伴随作用与圆周向量场组成半直积，经典 Sugawara 势为 $D-frac(1,2kappa)op("tr")(A^2)$。
@@ -1536,7 +1536,7 @@ $ a dot lr([b,c,d]) = lr([a dot b, a dot c, a dot d]), quad lr([a,b,c]) dot d = 
 
 在乘积堆 $T times T$ 上，
 $ (a,x) op("tw")_e (b,y) = (a dot b, lr([a dot y, e dot x dot y, x dot b])), quad (a,x) op("sd")_e (b,y) = (a dot b, lr([a dot y, e, x dot b])) $
-分别是扭曲积与半直积乘法：$e$ 为中心元时前者是桁乘法，$e$ 为吸收元时后者是桁乘法，且此时二者同构。图 $lr(\{ (f(x), x) | x in T \})$ 为子桁，当且仅当 $f$ 是堆同态并满足带权 Rota–Baxter 型恒等式，例如 $f(x) dot f(y) = f(lr([f(x) dot y, e, x dot f(y)]))$。乘法 $(a,x) t r i a n g l e r i g h t (b,y) = (a dot b, a dot y)$ 与 $(a,x) t r i a n g l e l e f t (b,y) = (a dot b, x dot b)$ 也给出桁，其图子桁分别由左、右平均恒等式 $f(x) dot f(y) = f(f(x) dot y)$ 与 $f(x) dot f(y) = f(x dot f(y))$ 刻画。
+分别是扭曲积与半直积乘法：$e$ 为中心元时前者是桁乘法，$e$ 为吸收元时后者是桁乘法，且此时二者同构。图 $lr(\{ (f(x), x) | x in T \})$ 为子桁，当且仅当 $f$ 是堆同态并满足带权 Rota–Baxter 型恒等式，例如 $f(x) dot f(y) = f(lr([f(x) dot y, e, x dot f(y)]))$。乘法 $(a,x) triangle.r (b,y) = (a dot b, a dot y)$ 与 $(a,x) triangle.l (b,y) = (a dot b, x dot b)$ 也给出桁，其图子桁分别由左、右平均恒等式 $f(x) dot f(y) = f(f(x) dot y)$ 与 $f(x) dot f(y) = f(x dot f(y))$ 刻画。
 
 #theorem[Prüfer–Baer–Brzeziński 对应][$T$ 上的三元运算可写成某个阿贝尔群结构下的 $x-y+z$，当且仅当 $T$ 非空且该运算满足阿贝尔堆公理。桁可括号化当且仅当其乘法半群可扩张为群；此时 $1$-收缩连同原乘法是双侧左括号。反之，双侧左括号 $A$ 以 $lr([x,y,z]) = x-y+z$ 及原乘法成为可括号化桁。]
 #proof[固定基点后，堆公理给出收缩群的结合律、交换律与逆元，故非空堆与阿贝尔群互相确定。可括号化时，单位元与逆元使乘法成为群，两侧分配律把 $x +_1 y$ 翻译为左、右括号恒等式；反向由括号恒等式与群公理直接验证。]
@@ -1878,7 +1878,7 @@ $ op("exp")(-U) thin op("exp")(U)=1. $
 
 == 斜左括号的结构、级数与群论对应
 
-#definition[斜左括号][设 $(A,+)$ 与 $(A,\cdot)$ 是同一载体上的两个群，$0=1$，并且
+#definition[斜左括号][设 $(A,+)$ 与 $(A,dot.op)$ 是同一载体上的两个群，$0=1$，并且
 $ a dot (b+c)=a dot b+a dot c-a $。
 令 $lambda_a(b)=-a+a dot b$，则 $lambda_a$ 是加法群自同构，各 $lambda_a$ 构成乘法群到 $op("Aut")(A,+)$ 的同态，且 $a dot b=a+lambda_a(b)$。]
 
@@ -2102,12 +2102,12 @@ MV-同态保持零、取否与 Łukasiewicz 加法。子代数含零并对取否
 ]
 #proof[无限分配律给出框架与完全分配格结构，原子分解和完全链分类给出乘积分解。素理想与极大理想的理想格刻画给出最后一项等价。]
 
-自由 MV-代数是 MV-项按全部 MV-恒等式所作的商，记 $F_n$ 为 $n$ 个生成元上的自由代数。令 $cal(M)_n$ 为 $lr([0,1]^n)$ 上连续、分片整数仿射且取值于 $lr([0,1])$ 的 McNaughton 函数所成的 MV-代数。有理多面体是有限个由有限组整数仿射形式截出的集合之并。$\bb(Z)$-映射是 McNaughton 函数组成的元组；限制后互为逆的两个 $\bb(Z)$-映射给出 $\bb(Z)$-同胚，幂等 $\bb(Z)$-映射的值域称 $\bb(Z)$-收缩。自由元素取值恒为 $1$ 的点集称其一集。对 $P subset.eq lr([0,1]^n)$，令 $cal(F)_P$ 为在 $P$ 上恒等于 $1$ 的 $F_n$ 元素所成的滤子。若对每个满同态 $g:C arrow.r.twohead B$ 及同态 $f:A arrow.r B$，均存在 $h:A arrow.r C$ 使 $g$ 与 $h$ 的复合等于 $f$，则称 $A$ 为射影 MV-代数。
+自由 MV-代数是 MV-项按全部 MV-恒等式所作的商，记 $F_n$ 为 $n$ 个生成元上的自由代数。令 $cal(M)_n$ 为 $lr([0,1]^n)$ 上连续、分片整数仿射且取值于 $lr([0,1])$ 的 McNaughton 函数所成的 MV-代数。有理多面体是有限个由有限组整数仿射形式截出的集合之并。$bb(Z)$-映射是 McNaughton 函数组成的元组；限制后互为逆的两个 $bb(Z)$-映射给出 $bb(Z)$-同胚，幂等 $bb(Z)$-映射的值域称 $bb(Z)$-收缩。自由元素取值恒为 $1$ 的点集称其一集。对 $P subset.eq lr([0,1]^n)$，令 $cal(F)_P$ 为在 $P$ 上恒等于 $1$ 的 $F_n$ 元素所成的滤子。若对每个满同态 $g:C arrow.r.twohead B$ 及同态 $f:A arrow.r B$，均存在 $h:A arrow.r C$ 使 $g$ 与 $h$ 的复合等于 $f$，则称 $A$ 为射影 MV-代数。
 
 #theorem[McNaughton 表示与多面体对偶][
-对每个 $n$，自由代数 $F_n$ 同构于 $cal(M)_n$，且有理多面体恰为自由元素的一集。对有理多面体 $P subset.eq lr([0,1]^m)$ 与 $Q subset.eq lr([0,1]^n)$，商代数 $F_m slash cal(F)_P$ 与 $F_n slash cal(F)_Q$ 同构，当且仅当 $P$ 与 $Q$ 是 $\bb(Z)$-同胚的。有限生成 MV-代数是射影的，当且仅当它同构于某个 $\bb(Z)$-收缩 $P$ 所对应的商 $F_n slash cal(F)_P$。
+对每个 $n$，自由代数 $F_n$ 同构于 $cal(M)_n$，且有理多面体恰为自由元素的一集。对有理多面体 $P subset.eq lr([0,1]^m)$ 与 $Q subset.eq lr([0,1]^n)$，商代数 $F_m slash cal(F)_P$ 与 $F_n slash cal(F)_Q$ 同构，当且仅当 $P$ 与 $Q$ 是 $bb(Z)$-同胚的。有限生成 MV-代数是射影的，当且仅当它同构于某个 $bb(Z)$-收缩 $P$ 所对应的商 $F_n slash cal(F)_P$。
 ]
-#proof[整数仿射截断可由自由项实现，结合有理 Weyl-Minkowski 定理得到一集对应。$\bb(Z)$-映射的拉回给出商代数间的同态，互逆映射给出同构；收缩所产生的分裂刻画射影性。]
+#proof[整数仿射截断可由自由项实现，结合有理 Weyl-Minkowski 定理得到一集对应。$bb(Z)$-映射的拉回给出商代数间的同态，互逆映射给出同构；收缩所产生的分裂刻画射影性。]
 
 若 $Z_f$ 表示自由元素 $f$ 的零点集，则分段线性 Łojasiewicz 界为
 $ Z_f subset.eq Z_g <=> exists m in bb(N), quad g<=S_m(f). $

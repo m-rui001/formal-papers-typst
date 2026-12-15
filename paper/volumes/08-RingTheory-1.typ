@@ -789,7 +789,7 @@ $ op("Ext")_"gr"^n(M,N)=0. $
 在 Betti 表中，剪切 $(i,j) mapsto (i,j-i)$ 把 $d_0$-线移到第 $d_0$ 行，因此正则性就是表中非零行的最大指标。
 
 #theorem[Koszul 分解与纯分解公式][
-设 $A$ 为交换分次 $k$-代数，$x_1,dots,x_r$ 是次数分别为 $d_1,dots,d_r$ 的齐次弱正则序列。赋予外幂 $b i g w e d g e^p A^r$ 子集权分次后，Koszul 复形成为 $A/(x_1,dots,x_r)$ 的分次投射分解。若 $A=S$ 且 $I=(x_1,dots,x_r)$，则 $beta_(i,j)(S/I)$ 等于满足
+设 $A$ 为交换分次 $k$-代数，$x_1,dots,x_r$ 是次数分别为 $d_1,dots,d_r$ 的齐次弱正则序列。赋予外幂 $and.big^p A^r$ 子集权分次后，Koszul 复形成为 $A/(x_1,dots,x_r)$ 的分次投射分解。若 $A=S$ 且 $I=(x_1,dots,x_r)$，则 $beta_(i,j)(S/I)$ 等于满足
 $ op("card") T=i, quad sum_(ell in T)d_ell=j $
 的 $r$ 元指标集 $T$ 的个数，并且
 $ op("pd")(S/I)=r, quad op("reg")(S/I)=sum_(ell=1)^r d_ell-r. $
@@ -1479,14 +1479,14 @@ $ upright("dlog")_(S/R)(u)=u^(-1) upright("d")_(S/R)(u) $.
 
 == Koszul 复形、深度与 Krull 维数
 
-设 $R$ 为交换环，$x=(x_1,\ldots,x_r)$ 为有限序列，$N$ 为 $R$-模。
+设 $R$ 为交换环，$x=(x_1,dots.h,x_r)$ 为有限序列，$N$ 为 $R$-模。
 
 #definition[Koszul 复形][
-令 $I=(x_1,\ldots,x_r)$。复形的第 $p$ 项为
+令 $I=(x_1,dots.h,x_r)$。复形的第 $p$ 项为
 $ K_p(x;N)=Lambda_R^p(R^r) ⊗_R N $，
 微分由对 $x$ 的缩并给出，增广为 $K_0(x;N) -> N/I N$。基本一阶合冲为
 $ s_(i j)=x_j e_i-x_i e_j $。
-若每个 $x_i$ 在 $R/(x_1,\ldots,x_(i-1))$ 上为非零因子，则称 $x$ 为弱正则序列。
+若每个 $x_i$ 在 $R/(x_1,dots.h,x_(i-1))$ 上为非零因子，则称 $x$ 为弱正则序列。
 ]
 
 #theorem[Koszul 正合性与一阶合冲][
@@ -1521,7 +1521,7 @@ $ op("dim") R/(I inter J)=op("max")(op("dim") R/I,op("dim") R/J) $，
 且
 $ op("dim") R/I=op("sup")_(p in op("Min") I) op("dim") R/p $。
 环的维数等于其在各素理想或极大理想处局部化维数的上确界。若 $R$ 为 Noetherian 环且变量数 $s$ 有限，则常数项映射诱导极大谱的双射，并且
-$ op("dim") R⟦X_1,\ldots,X_s⟧=op("dim") R+s, quad op("ht")(epsilon^(-1)(I))=op("ht") I+s $。
+$ op("dim") R⟦X_1,dots.h,X_s⟧=op("dim") R+s, quad op("ht")(epsilon^(-1)(I))=op("ht") I+s $。
 指标集任意时，维数按扩展自然数中的基数相加。若 $V$ 为赋值整环，则
 $ op("dim") V[T]=op("dim") V+1 $。
 ]
@@ -1535,7 +1535,7 @@ $ op("sdim")_R M=op("sup")_(p in op("Min") op("Ann")_R M) op("dim") R/p $；
 Noetherian 环上任意模的相应上确界可改取伴随素理想。张量积的支撑维数不超过两个因子的最小值，有限生成时则等于模去其零化子之和所得商环的维数。
 
 设 $(R,frak(m))$ 为 Noetherian 局部环，$d=op("dim") R$。理想 $I$ 称为 $frak(m)$-进主理想，若 $sqrt(I)=frak(m)$。参数子系是位于 $frak(m)$ 中且满足
-$ op("dim") R/(x_1,\ldots,x_k)+k=d $
+$ op("dim") R/(x_1,dots.h,x_k)+k=d $
 的序列；长度为 $d$ 且商环维数为零的序列是参数系。完全交局部环是指其极大理想进完备化同构于正则局部环模去一个正则序列所得的商。
 
 #theorem[参数系、维数下降与完全交][
@@ -2004,7 +2004,7 @@ $ op("Res")_(d_1d_2)(F_0(G),dots,F_(n-1)(G))=op("Res")_(d_1)(F)^(d_2^(n-1))op("R
 $ op("Res")_(k,dots,k)(f_0,dots,f_m)=op("Res")_(k,dots,k)(f_0^0,dots,f_(m-1)^0)^k op("det")M_(1-t F_m(z,1)). $
 ]
 
-#proof[鸽巢原理保证枢轴存在，而 Cramer 法则给出 $x^\mu op("det")M(F)=0$；在 $x_(n-1)=1$ 的泛关联图上，这迫使泛行列式消失。反向由关联图消元、特征零时函数域扩张的有限性及射影特化得到。不可约性所需的本原性与整除下降由泛行列式和多元 Gauss 引理给出。多重齐次性、线性代换律与非退化齐次映射的射影满射性给出复合公式。变形公式先在泛系数环上化为商代数的乘法行列式，再用边界特化及雅可比留数—迹公式识别其因子，最后下降到任意交换环。]
+#proof[鸽巢原理保证枢轴存在，而 Cramer 法则给出 $x^mu op("det")M(F)=0$；在 $x_(n-1)=1$ 的泛关联图上，这迫使泛行列式消失。反向由关联图消元、特征零时函数域扩张的有限性及射影特化得到。不可约性所需的本原性与整除下降由泛行列式和多元 Gauss 引理给出。多重齐次性、线性代换律与非退化齐次映射的射影满射性给出复合公式。变形公式先在泛系数环上化为商代数的乘法行列式，再用边界特化及雅可比留数—迹公式识别其因子，最后下降到任意交换环。]
 
 特别地，纯幂系统的结式为 $1$；所有次数均为 $1$ 时，结式就是线性系数行列式；二元齐次式的结式与经典结式一致。
 
@@ -2736,7 +2736,7 @@ $ (H_1,T_1) star (H_2,T_2)=(H_1,T_1+H_2+T_2), quad (H_1,T_1) bullet (H_2,T_2)=(H
 
 #definition[Segre 坐标代数][设 $R$ 为交换半环，$sigma,tau$ 为指标集，$P$ 为以 $x_i,y_j$ 为变元的多项式环。单项式的左、右总次数分别是其在两组变量上的指数和；二者相等时称为平衡。令
 $ S=R[x_i y_j | i in sigma, j in tau], quad Phi:R[u_(i j)] -> S, quad Phi(u_(i j))=x_i y_j. $
-保留平衡单项式的 $R$-线性投影记为 $rho$，由 $x_i y_j$ 生成的 $S$-理想记为 $f r a k a$。]
+保留平衡单项式的 $R$-线性投影记为 $rho$，由 $x_i y_j$ 生成的 $S$-理想记为 $frak a$。]
 
 #theorem[Segre 理想定理][若 $R$ 为交换环，则对任意指标集，
 $ op("ker") Phi=I_2=(u_(i_1 j_1)u_(i_2 j_2)-u_(i_1 j_2)u_(i_2 j_1) | i_1 != i_2, j_1 != j_2), $
@@ -2744,7 +2744,7 @@ $ op("ker") Phi=I_2=(u_(i_1 j_1)u_(i_2 j_2)-u_(i_1 j_2)u_(i_2 j_1) | i_1 != i_2,
 
 #proof[单项式的像只由其行、列边际决定。有限支撑的等边际列联表可由二阶交换逐步化到同一标准形，从而把一切关系归结为上述二阶二项式。]
 
-投影 $rho$ 是到 $S$ 的收缩：多项式属于 $S$，当且仅当它被 $rho$ 固定，也当且仅当所有不平衡单项式的系数均为零；此外有 Reynolds 恒等式。代数 $S$ 对总次数及左、右次数分级均为齐次，其第 $n$ 个对角分量由一次分量的 $n$ 次幂生成。常数项映射给出 $S/f r a k a tilde.eq R$，故 $f r a k a$ 在域上极大、在整环上为素理想。指标集有限时 $S$ 有限生成；若 $R$ 为诺特环，则 $S$ 亦为诺特环。
+投影 $rho$ 是到 $S$ 的收缩：多项式属于 $S$，当且仅当它被 $rho$ 固定，也当且仅当所有不平衡单项式的系数均为零；此外有 Reynolds 恒等式。代数 $S$ 对总次数及左、右次数分级均为齐次，其第 $n$ 个对角分量由一次分量的 $n$ 次幂生成。常数项映射给出 $S/frak a tilde.eq R$，故 $frak a$ 在域上极大、在整环上为素理想。指标集有限时 $S$ 有限生成；若 $R$ 为诺特环，则 $S$ 亦为诺特环。
 
 设 $A$ 为环。模的基座是其全部简单子模之和；模称为 duo 模，若每个子模都在其自同态作用下不变。环 $A$ 称为正合代数，若每个单模均有非零自同态分解为经过某个投射模的复合；称为左 GV-环，若每个单左模或投射或内射。环称为半单环，若每个左模均为半单模。
 
@@ -2855,10 +2855,10 @@ $ mu(I^2)=ell(I)mu(I)-binom(ell(I),2). $
 
 #proof[基本开集的原像仍为基本开集；可构造拓扑中紧空间到 Hausdorff 空间的连续映射为真。有限呈现代数实现有限布尔运算，反向则由可构造拓扑中的闭性得到。]
 
-在 $"Spec" bb(Z)$ 中，$\{f r a k t u r(0)\}=inter.big_(n>=1)D(n)$ 是 pro-可构造而非可构造的；$D(2)$ 与闭点 $\{f r a k t u r(2)\}$ 则给出正面例子。
+在 $"Spec" bb(Z)$ 中，$\{frak(0)\}=inter.big_(n>=1)D(n)$ 是 pro-可构造而非可构造的；$D(2)$ 与闭点 $\{frak(2)\}$ 则给出正面例子。
 
 极大谱是素谱的拓扑子空间，基本开集成基且空间拟紧。Jacobson 环的两种谱具有相同的开、闭集格；零维时二者同胚，并等价于素谱具有 $T_1$、Hausdorff、全分离性以及可构造拓扑与 Zariski 拓扑相同。Boolean 环同构于其素谱开闭集所成的 Boolean 环。记 $J(R)$ 为 Jacobson 根，则 $R$ 半局部当且仅当 $R/J(R)$ 为 Artin 环；中国剩余定理给出
-$ R/J(R) tilde.equiv product_(f r a k t u r(m) in "Max" R) R/f r a k t u r(m) $，
+$ R/J(R) tilde.equiv product_(frak(m) in "Max" R) R/frak(m) $，
 且该商为半单环。对子模类 $D$，以 $V_D(N)=lr(\{L in D | N subset.eq L\})$ 为闭子基的结构空间是 $T_0$ 空间，特化序为包含；有限生成模的真子模结构空间是谱空间，Noetherian 情形下谱性等价于不可约闭集有泛点。
 
 #definition[Zariski 格与 Joyal 支撑][将 $R$ 放宽为交换半环。有限生成元列表按所生成理想的根相等取商，得到 Zariski 格 $cal(L)(R)$；映到根理想是序嵌入，单元素列表代表 $D(f)$。到有界分配格 $L$ 的 Joyal 支撑是满足
@@ -2892,7 +2892,7 @@ $ "HP"_M(X)=sum_(j in bb(Z)) op("dim")_K M_j X^j $。
 
 #proof[Hilbert–Serre 定理给出有理展开及分子在 $1$ 处的正性。对正分子作 Uliczka 的非负有理分解即可得到充分性；系数最终严格为正及维数上界给出反向结论和有限性。]
 
-取齐次极大理想 $f r a k t u r(m)=(x_i | i in sigma)$。当 $sigma$ 有限非空时，Boolean 区间分割的上下界与上述正性定理给出
-$ "sdepth"(f r a k t u r(m))="sdepth"_1(f r a k t u r(m))="hdepth"_n(f r a k t u r(m))="hdepth"_1(f r a k t u r(m))=ceil(abs(sigma)/2) $。
+取齐次极大理想 $frak(m)=(x_i | i in sigma)$。当 $sigma$ 有限非空时，Boolean 区间分割的上下界与上述正性定理给出
+$ "sdepth"(frak(m))="sdepth"_1(frak(m))="hdepth"_n(frak(m))="hdepth"_1(frak(m))=ceil(abs(sigma)/2) $。
 例如在 $bb(Q)[X_0,X_1,X_2]$ 中，该值等于 $2$。
 #context metadata(counter(page).get().first()) <pages>

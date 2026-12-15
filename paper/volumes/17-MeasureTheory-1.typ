@@ -1153,7 +1153,7 @@ $m = infinity$ 时相应地变为 $norm(f)_(L^s) <= norm(f)_(L^l)^(l / s) norm(f
 #theorem[可数可加性的刻画][集合代数上的可加内容可数可加，当且仅当它是 $sigma$-次可加的。]
 #proof[可数可加性直接给出 $sigma$-次可加性。反之，把可数并中的重叠部分逐层剥离成不交并，再用有限可加性与单调性逼近。]
 
-由 $m$ 可诱导 $X$ 上的 Carathéodory 外测度 $m^*$，即对 $Omega$ 的可数覆盖取和的下确界。若 $m$ 是 $sigma$-次可加的，则 $m^*$ 在 $Omega$ 上与 $m$ 一致；此时 Carathéodory 可测集构成 $sigma$-代数，$m^*$ 在其上给出测度 $\hat m$，且仍与 $m$ 在 $Omega$ 上一致。
+由 $m$ 可诱导 $X$ 上的 Carathéodory 外测度 $m^*$，即对 $Omega$ 的可数覆盖取和的下确界。若 $m$ 是 $sigma$-次可加的，则 $m^*$ 在 $Omega$ 上与 $m$ 一致；此时 Carathéodory 可测集构成 $sigma$-代数，$m^*$ 在其上给出测度 $hat m$，且仍与 $m$ 在 $Omega$ 上一致。
 
 当 $m$ 有限时，可以在 $Omega$ 上取实值对称差伪度量。
 
@@ -1170,7 +1170,7 @@ $m = infinity$ 时相应地变为 $norm(f)_(L^s) <= norm(f)_(L^l)^(l / s) norm(f
 
 #theorem[Carathéodory 等价][设 $m$ 有限且 $sigma$-次可加。则 $tilde(S)$ 是集合代数；子集 $S$ 属于 $tilde(S)$ 当且仅当 $S$ 是 Carathéodory 可测的，并且此时 $m(B_n) -> m^*(S)$。]
 
-#theorem[与测度代数的等距同构][设 $m$ 为集合代数 $Omega$ 上有限且 $sigma$-次可加的可加内容，$\hat m$ 为相应的 Carathéodory 测度。则存在等距等价 $Phi : overline(Omega) -> cal(M)(hat m)$，它同时是布尔代数的序同构，并保持赋值，即 $\hat m(Phi(E)) = overline(m)(E)$。特别地，$overline(Omega)$ 是完备布尔代数，$overline(m)$ 对可数不交族可数可加，任意上确界被 $Phi$ 保持。]
+#theorem[与测度代数的等距同构][设 $m$ 为集合代数 $Omega$ 上有限且 $sigma$-次可加的可加内容，$hat m$ 为相应的 Carathéodory 测度。则存在等距等价 $Phi : overline(Omega) -> cal(M)(hat m)$，它同时是布尔代数的序同构，并保持赋值，即 $hat m(Phi(E)) = overline(m)(E)$。特别地，$overline(Omega)$ 是完备布尔代数，$overline(m)$ 对可数不交族可数可加，任意上确界被 $Phi$ 保持。]
 #proof[把 $overline(Omega)$ 的元素用 Cauchy 序列表示，并将序列的极限集送入测度代数；外测度为零的对称差给出同一类，故映射良定义。等距性与赋值保持性来自 $bar(d)(E, F) = overline(m)(E triangle F)$ 以及 $m^*$ 在 $Omega$ 上与 $m$ 一致；满射性来自每个可测集都可由 $Omega$ 的 Cauchy 序列逼近。]
 
 将 Cauchy 逼近闭包模去 $m^*$-零对称差所得的商，与 $overline(Omega)$ 等距且序同构，因此也与测度代数同构；可数并可由对角 Cauchy 序列显式构造。以限制在 $[0, 1]$ 上的 Lebesgue 测度为例，相应的完备化正是其测度代数。

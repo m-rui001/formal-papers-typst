@@ -9,16 +9,16 @@
   #v(0.5em)
   #text(size: 13pt, fill: luma(80))[Information Theory]
   #v(1.5em)
-  #text(size: 9pt, fill: luma(110))[44 节]
+  #text(size: 9pt, fill: luma(110))[57 节]
 ]]
 #pagebreak()
 #outline(title: [目录], depth: 2, indent: 0em)
 #pagebreak()
 == 本章范围
 
-本章按依赖顺序叙述 801 个模块的内容，分为 44 节，涵盖 编码、Entropy、Kullback Leibler、信道容量、率失真、量子熵、Renyi、差分隐私、Fisher Information、酉设计、散度、F Divergence、信道编码、Cryptography、Generalized Hamming Weight、Constacyclic QMDS，等 19 个方向。各节先给出定义，再给出主要结果。
+本章按依赖顺序叙述 985 个模块的内容，分为 57 节，涵盖 编码、Entropy、Kullback Leibler、信道容量、差分隐私、率失真、量子熵、Fisher Information、Renyi、量子信道、酉设计、散度、F Divergence、量子、信道编码、Locally Repairable Code，等 30 个方向。各节先给出定义，再给出主要结果。
 
-#remark[规模][编码 355 个模块；Entropy 118 个模块；Kullback Leibler 61 个模块；信道容量 48 个模块；率失真 41 个模块；量子熵 30 个模块；Renyi 30 个模块；差分隐私 18 个模块；Fisher Information 18 个模块；酉设计 16 个模块；散度 15 个模块；F Divergence 13 个模块；信道编码 10 个模块；Cryptography 9 个模块；Generalized Hamming Weight 7 个模块；Constacyclic QMDS 5 个模块。]
+#remark[规模][编码 355 个模块；Entropy 127 个模块；Kullback Leibler 85 个模块；信道容量 48 个模块；差分隐私 48 个模块；率失真 43 个模块；量子熵 41 个模块；Fisher Information 38 个模块；Renyi 30 个模块；量子信道 24 个模块；酉设计 16 个模块；散度 15 个模块；F Divergence 13 个模块；量子 12 个模块；信道编码 10 个模块；Locally Repairable Code 10 个模块。]
 #pagebreak()
 == 信道容量
 
@@ -122,7 +122,7 @@ $ abs(g_0 + sum_i overline(g_"R"(i)) Phi_(i i) g_"T"(i)) <= abs(g_0) + sum_i abs
 且取 $Phi_(i i) = e^(i (op("arg") g_0 - op("arg") overline(g_"R"(i)) - op("arg") g_"T"(i)))$ 时等号成立；当 $g_0 != 0$ 且各反射路径非零时，这样的矩阵唯一。若两面之间的信道秩为一，则存在一对协同相移矩阵，使双重反射信道达到其范数上界，并在所有幺模对角矩阵对中全局最优；在常模条件下，两条单次反射路径同时与双重反射路径同相叠加。
 ]
 
-阵列信道的容量标度由每实自由度的速率 $C_R(s n r) = frac(1, 2) log_2 (1 + s n r)$ 决定：信噪比收敛于非负常数时，归一化速率趋于 $0$；若 $g(M) / M^p -> L > 0$，则 $C_R(g(M)) / log_2 M -> p / 2$。于是线性阵列增益 $gamma (a + b M)^2$ 给出标度指数 $1$，而两个线性增长的子阵之积的平方给出标度指数 $2$；精细项中的 $rho (1 - 2 rho)$ 在 $rho = 1 / 4$ 处取得最大值 $1 / 8$，对应的整数子阵规模为 $M / 4$ 与 $M - 2 (M / 4)$。
+阵列信道的容量标度由每实自由度的速率 $C_R("snr") = frac(1, 2) log_2 (1 + "snr")$ 决定：信噪比收敛于非负常数时，归一化速率趋于 $0$；若 $g(M) / M^p -> L > 0$，则 $C_R(g(M)) / log_2 M -> p / 2$。于是线性阵列增益 $gamma (a + b M)^2$ 给出标度指数 $1$，而两个线性增长的子阵之积的平方给出标度指数 $2$；精细项中的 $rho (1 - 2 rho)$ 在 $rho = 1 / 4$ 处取得最大值 $1 / 8$，对应的整数子阵规模为 $M / 4$ 与 $M - 2 (M / 4)$。
 
 == 干扰对齐、多址信道容量与中继压缩转发
 
@@ -1276,7 +1276,7 @@ $ cal(E)^gamma_psi (mu; s) = frac(1, "Gamma"(gamma + 1)) integral_((0, s)) psi(x
 
 若 $P$ 在 $U times X times Y$ 上极小化相对熵，约束为保持 $(U, X)$ 与 $(U, Y)$ 边缘，则存在正函数 $h_1(u, x)$、$h_2(u, y)$，使 $P(u, x, y) = h_1(u, x) h_2(u, y) Q(u, x, y)$ 在 $P$ 的支撑上成立。
 
-分布式检验方案由编码器与译码器组成，接受域为译码结果为真的 $(x, y)$，第一类与第二类错误概率分别为 $P$ 下拒绝域的概率与 $Q$ 下接受域的概率。对 $n$ 次独立同分布样本，可达成对 $(R, E)$ 构成 Stein 区域上的可达成区域，由此定义最大指数 $E(R)$ 与临界速率 $R_(c r i t) = inf lr(\{ R >= 0 | E(R) = D(P parallel Q) \})$。
+分布式检验方案由编码器与译码器组成，接受域为译码结果为真的 $(x, y)$，第一类与第二类错误概率分别为 $P$ 下拒绝域的概率与 $Q$ 下接受域的概率。对 $n$ 次独立同分布样本，可达成对 $(R, E)$ 构成 Stein 区域上的可达成区域，由此定义最大指数 $E(R)$ 与临界速率 $R_"crit" = inf lr(\{ R >= 0 | E(R) = D(P parallel Q) \})$。
 
 #theorem[Stein 区域的单字母界][
 对任意速率 $R >= 0$ 有 $E(R) <= D(P parallel Q)$；若 $R >= H_P(X mid Y)$，则 $E(R) >= E_("bin")(P, Q, R)$。
@@ -1333,6 +1333,116 @@ $ cal(L)(U -> Y) = log frac(abs(R(U)), op("min")_(y in R(Y)) abs(lr(\{ u | exist
 #proof[上确界由一个把条件值域最小的那一层整体坍缩为一个值、把其余值保持单射的属性达到；其余性质由闭式直接推出。]
 
 按条件值域的重叠连通性把 $R(X)$ 分成重叠块，其块数记为 $N_star(X | Y)$，极大极小信息为 $I_star(X; Y) = log N_star(X | Y)$。它对称，不超过极大泄漏与 Hartley 熵，并对 $Y$ 的后处理单调；共同不确定变量 $X and Y$ 达到它，即 $cal(L)(X and Y -> Y) = I_star(X; Y)$。随机一侧的极大泄漏为 $tilde(cal(L))_star(P_(X Y)) = log (sum_y op("max")_x P_(Y | X)(y | x))$，与 $alpha = infinity$ 阶的 Sibson 互信息相同。三种量在有限非空字母表上的信道上确界分别为 $min \{ log |alpha|, log |beta| \}$（随机极大泄漏与极大极小信息）和 $log |alpha|$（极大猜测泄漏，$|beta| >= 2$ 时）；对实值变量作步长 $delta$ 的均匀量化只使这些量不增。
+
+== 参数信息测度、熵多拟阵与软化最大分布
+
+本节先固定概率单形及基本分割运算，再讨论参数方程与信息测度的分类。
+
+#definition[概率单形与参数信息方程][
+对 $n>=1$，开概率子单形与开概率单形分别为
+$ D_n = lr(\{ p in bb(R)^n | forall i, 0 < p_i < 1 and 0 < sum_(i=1)^n p_i < 1 \}), quad Gamma_n^o = lr(\{ p in bb(R)^n | forall i, 0 < p_i < 1 and sum_(i=1)^n p_i = 1 \}) . $
+其半闭版本以 $[0,1)$ 取代 $(0,1)$，并允许坐标和不超过 $1$；特别地，开三角形为
+$ D_2 = lr(\{ (x,y) in bb(R)^2 | x>0, y>0, x+y<1 \}) . $
+给定 $f:bb(R)->bb(R)$ 与 $alpha in bb(R)$，置
+$ L_alpha(f;x,y)=f(x)+(1-x)^alpha f(y/(1-x)) . $
+称 $f$ 满足度 $alpha$ 参数信息方程，若
+$ L_alpha(f;x,y)=L_alpha(f;y,x) quad ((x,y) in D_2) . $
+]
+
+#theorem[参数信息方程的通解][
+设 $alpha in bb(R) without \{0,1\}$。函数 $f$ 在 $D_2$ 上满足度 $alpha$ 参数信息方程，当且仅当其在 $(0,1)$ 上与某个
+$ c x^alpha + d(1-x)^alpha - d quad (c,d in bb(R)) $
+一致。该模型可延拓到半闭三角形，在 $x=0$ 取 $0$，在 $x=1$ 取 $c-d$；此时参数 $c$ 在 $(0,1)$ 上唯一确定。若 $alpha=0$ 或 $alpha=1$，上述模型族并不穷尽所有解：例如 $log(1-x)$ 给出度 $0$ 的额外解，二元香农熵函数则不与任何度 $1$ 模型一致。
+]
+
+#proof[
+令 $G_f(x,y)=f(x)+(1-x)^alpha f(y/(1-x))-f(x+y)$。原方程等价于 $G_f$ 在 $D_2$ 上对称；三元开单形上的闭链恒等式给出 $G_f$ 的缩放齐次性，余下的函数方程化为柯西型方程并解得上述形式。退化阶数 $alpha=0,1$ 分别由对数型可乘可加函数与香农熵产生额外解。
+]
+
+在开概率单形上，定义位归一化度 $alpha$ 熵
+$ H_n^alpha(p)=frac(sum_(i=1)^n p_i^alpha - 1, 2^(1-alpha)-1) quad (alpha != 1), $
+而在 $alpha=1$ 处取香农极限 $H_n^1(p)=-(log 2)^(-1) sum_(i=1)^n p_i log p_i$；它满足 $H_2^alpha(1/2,1/2)=1$ 且非负。把前两坐标合并为和的收缩记作 $C$，把前两坐标归一化为二点分布的算子记作 $N$。一族映射 $I_n$ 称为 $alpha$-递归，若对任意 $p in Gamma_(m+3)^o$，
+$ I_(m+3)(p)=I_(m+2)(C p)+(p_1+p_2)^alpha I_2(N p) . $
+再称 $I$ 为三点半对称，若 $I_3(p_1,p_2,p_3)=I_3(p_1,p_3,p_2)$；二元对称则交换两个坐标不变。记模型族
+$ I_n^(a,b,alpha)(p)=a H_n^alpha(p)+b(p_1^alpha-1) . $
+
+#theorem[α-递归信息测度的刻画][
+设 $alpha in bb(R) without \{0,1\}$。定义在开概率单形上的一族映射 $I_n$ 同时为 $alpha$-递归且三点半对称，当且仅当存在 $a,b in bb(R)$，使得对所有 $n>=2$ 与 $p in Gamma_n^o$，均有 $I_n(p)=I_n^(a,b,alpha)(p)$。若再要求二元对称，则必有 $b=0$，故这些测度恰为 $a H_n^alpha$ 的标量倍数。参数 $(a,b)$ 由其二元值唯一确定；度 $alpha$ 熵与首坐标幂缺陷本身对每个 $alpha$ 都是 $alpha$-递归且三点半对称的。
+]
+
+对有限指标集 $I$ 上的集函数 $f$，称条件秩 $f(A|B)=f(A union B)-f(B)$。若 $f$ 单调、次模且 $f(emptyset)=0$，则为多拟阵秩函数。若存在有限随机变量族 $(X_i)_(i in I)$，使 $f(S)$ 等于联合熵 $H(X_S)$，则称 $f$ 为熵秩函数；其在逐点拓扑中的闭包给出几乎熵剖面。条件秩满足链式法则、非负性与关于条件集的单调性，子模条件互信息非负。
+
+#theorem[熵多拟阵与几乎熵锥][
+熵秩函数对限制、补零扩张及坐标分组拉回封闭；逐点和由独立乘积实现。几乎熵剖面构成凸锥，并在坐标拉回、求和、对称化、条件独立黏合及复制运算下封闭。任一熵秩函数均满足四变量 Zhang--Yeung 非香农不等式；另一方面，四元素 Vámos 型多拟阵秩函数给出非熵可实现的分离例子。
+]
+
+对有限状态空间 $Y$，给定 $beta in bb(R)$ 与 $z:Y->bb(R)$，令
+$ Z(beta,z)=sum_(y in Y) exp(beta z_y), quad sigma_beta(z)_y=frac(exp(beta z_y), Z(beta,z)) . $
+若 $p$ 非负且至少有一个正坐标，其幂软化分布为
+$ p_beta(y)=frac(p(y)^beta, sum_(y' in Y) p(y')^beta) . $
+又记 $alpha$ 阶 Rényi 熵 $H_alpha(p)=(1-alpha)^(-1) log sum_y p(y)^alpha$。
+
+#theorem[软化最大分布的变分、主序化与投影][
+对任意概率分布 $q$，有
+$ beta E_q[z]+H(q)+D_("KL")(q,sigma_beta(z))=log Z(beta,z), $
+故 $sigma_beta(z)$ 是 Gibbs 变分原理的唯一极大者。当 $0<=beta_1<=beta_2$ 时，逆温度增大使分布按主序化集中；Shannon 熵与 Rényi 熵均随之不增，非均匀时严格。KL 散度满足 Bregman--Pythagorean 恒等式；在等熵切片 $H(q)=H(p_beta)$ 且 $op("supp")(q) subset.eq op("supp")(p)$ 时，
+$ beta (D_("KL")(q,p)-D_("KL")(p_beta,p))=D_("KL")(q,p_beta), $
+从而得到等熵 KL 投影的存在唯一性。当 $beta->0$ 时，软化分布趋于均匀，幂软化分布趋于支撑上的均匀；当 $beta->infinity$ 时，两者集中于最大坐标集上的均匀分布，唯一最大时集中于一点，香农熵趋于 $log abs(M)$。对全支撑且唯一最大的 $p$ 与目标熵 $h_0 in (0,log abs(Y)]$，存在唯一 $beta>=0$ 使 $H(p_beta)=h_0$；支撑受限情形亦然。
+]
+
+== 评分规则、Stein 位置信息与高斯极值
+
+评分规则是定义在观测与候选分布上的函数，其在真实分布下的期望值不小于在候选分布下的期望值时称为恰当，若唯一则称严格恰当。
+
+#definition[恰当评分与 Hyvärinen 评分][
+设 $cal(A)$ 是某可测空间上的一族概率测度。映射 $S$ 称为相对于 $cal(A)$ 的恰当评分规则，如果对所有 $P,Q in cal(A)$ 有
+$ integral S(x,P) dif P(x) <= integral S(x,Q) dif P(x) $；
+若 $Q != P$ 时严格不等，则称为严格恰当。设 $q$ 为 $bb(R)^m$ 上的严格正光滑密度，令 $nabla "log" q$ 为对数密度梯度，$Delta "log" q$ 为其拉普拉斯。定义 Hyvärinen 评分
+$ S_H(x,q) = frac(1,2) norm(nabla "log" q(x))^2 + Delta "log" q(x) $
+及 Fisher 散度
+$ D_F(p parallel q) = integral frac(1,2) norm(nabla "log" p(x) - nabla "log" q(x))^2 p(x) dif x $。
+]
+
+#theorem[得分匹配与严格恰当性][
+在 Hyvärinen 正则条件下，期望评分差与 Fisher 散度一致：
+$ integral (S_H(x,q)-S_H(x,p)) p(x) dif x = D_F(p parallel q) >= 0 $。
+因此真实密度的期望评分不大于任意候选密度；当 $D_F(p parallel q)>0$ 时严格小于。该评分及散度的第二变量均对常数缩放不变。这一恒等式来自高斯分部积分中二阶项与梯度平方项的抵消。
+]
+
+在实直线上，平移敏感性由 Stein 恒等式刻画。
+
+#definition[Stein 位置得分][
+设 $mu$ 为 $bb(R)$ 上的概率测度。若存在 $rho in L^2(mu)$ 使得对所有有界的 $C^1$ 函数 $phi$（其导数亦有界）有
+$ integral phi'(x) dif mu(x) = integral phi(x) rho(x) dif mu(x) $，
+则称 $rho$ 为 $mu$ 的 Stein 位置得分，并定义非参数位置 Fisher 信息 $J(mu)=norm(rho)^2$；若不存在则令 $J(mu)=infinity$。
+]
+
+位置得分唯一且位置信息严格为正；在仿射变换下按 $a^(-2)$ 缩放。对光滑密度 $f dif x$ 有 $J(f dif x)=integral (f')^2/f$，非退化高斯律满足 $J(N(m,v))=v^(-1)$，点质量的信息为无穷大。更一般的 Stein 权重产生条件期望权重与 Stein 密度，并在 $L^1$ 与 $L^2$ 两种情形分别给出绝对连续表示和唯一的平方可积得分。
+
+#theorem[位置 Cramér–Rao 界与高斯刚性][
+设 $mu$ 有 Stein 位置得分且 $id in L^2(mu)$，记 $m=integral x dif mu$ 与 $v="Var"(id;mu)>0$。则
+$ integral (x-m) rho(x) dif mu(x) = 1 $，且 $ 1 <= J(mu) v $。
+等号成立当且仅当 $mu$ 是均值 $m$、方差 $v$ 的高斯分布。更精确地，
+$ integral (rho(x)-frac(x-m,v))^2 dif mu(x) = J(mu) - frac(1,v) $。
+]
+
+#theorem[Blachman–Stam 不等式][
+设 $mu,nu$ 为 $bb(R)$ 上具有 Stein 位置得分的概率测度，则
+$ J(mu)^(-1) + J(nu)^(-1) <= J(mu * nu)^(-1) $，
+等价地 $J(mu * nu) <= frac(J(mu)J(nu), J(mu)+J(nu))$；在扩展实数中该式无条件成立。等号当且仅当卷积得分几乎处处等于按逆 Fisher 信息加权的边际得分凸组合。此外，与概率测度作卷积不会增大位置信息，并存在相应的加权 $L^2$ 精确缺陷恒等式。
+]
+
+参数模型中，局部平方可微性使 Fisher 信息等于得分函数的 $L^2$ 范数；自然指数族中它等于充分统计量的方差与累积量母函数的二阶导数。广义正态尺度族在 $s,p>0$ 时信息为 $p/s^2$，$n$ 个独立样本为 $n p/s^2$；指数率族对应 $theta^(-2)$ 与 $n theta^(-2)$。多元高斯的 Fisher 矩阵由 Slepian–Bangs 项与协方差项组成，在位置模型中正定当且仅当位置导数单射，并等于高斯 KL 散度沿参数曲线的 Hessian；适当复高斯位置模型具有相同结构。先验与贝叶斯 Fisher 信息给出 van Trees 型下界，余弦平方先验的信息为 $pi^2/r^2$，结合 $L^p$ 最大熵界得到 Efroimovich 与贝叶斯 $L^p$ van Trees 不等式。
+
+在复标量高斯白噪声信道中，转移核为 $K_v(z)=(pi v)^(-1) exp(-norm(z)^2/v)$。均匀有限星座的混合输出确定信道互信息与后验均值最优估计，从而有：
+
+#theorem[复 AWGN 的 I–MMSE 恒等式][
+对任意有限非空复星座 $x$ 及 $gamma>0$，以纳特计的互信息 $I(x,gamma)$ 在 $gamma$ 处可导且
+$ frac("d","d" gamma) I(x,gamma) = "MMSE"(x,gamma) $。
+零信噪比处右极限为零，互信息在 $[0,infinity)$ 上连续且凹；当星座至少取两个不同值时严格递增，并满足 $0 <= I(x,gamma) <= "log" abs(iota)$。该恒等式由后验均值正交性与热核半群性质推出。
+]
+
+任意概率测度的高斯卷积在正时间给出归一化光滑密度，满足热方程 $partial_t f_t = frac(1,2) Delta f_t$；即使原测度无矩，对数梯度的各阶矩与 Fisher 信息仍有限，并满足加权拉普拉斯表示。有限混合的拉回信息矩阵保持对称半正定，高斯尾密度上界与占优分量极限控制小尺度行为。
 
 == Fisher 信息、数据处理与 Fisher–Rao 几何
 
@@ -1565,6 +1675,161 @@ $ integral exp(v X) dif P <= exp(v integral X dif P + v^2 M^2 / 2) ，$
 
 互信息是相对熵的特例：$I(rho) = D(rho parallel rho_1 times.o rho_2)$，其中 $rho_1$、$rho_2$ 是 $rho$ 的两个边缘。它为零当且仅当 $rho$ 是乘积测度，并满足链式法则 $I(X; (Y, Z)) = I(X; Z) + I(X; Y | Z)$。对 $n + 1$ 个坐标的乘积空间，去掉一个坐标的边缘相对熵之和不超过 $n$ 倍的联合相对熵，多信息有相应的推论。若一簇概率测度被有限族 $(P_l)_(l in J)$ 以相对熵 $epsilon$ 覆盖，则到其均匀混合的平均相对熵不超过 $epsilon + log abs(J)$，且均匀混合极小化平均相对熵。在有限概率单纯形上，Jensen–Shannon 散度与平方 Hellinger 距离相互控制：$(log 2) H^2 <= D_"JS" <= H^2$，并与三角判别式和总变差范数有相应的两侧界；其平方根可等距嵌入 $L^2((0, infinity))$，从而在无穷远处也给出三角不等式。
 
+== 输运–熵不等式与相对熵的变分原理
+
+#definition[输运–熵不等式][设 $X$ 为伪度量可测空间，$nu$ 为概率测度。对 $c >= 0$ 与 $p >= 1$，若对每个满足 $D(mu parallel nu) < infinity$ 的概率测度 $mu$ 都有
+$ W_p(mu,nu)^2 <= 2 c D(mu parallel nu), $
+则称 $nu$ 满足 $L^p$ 运输–熵不等式 $T_p(c)$。]
+
+#theorem[加权 Pinsker 不等式][若 $1 <= p$，$nu$ 具有有限的指数 $p$ 次矩，即存在 $x_0$ 与 $s > 0$，使 $upright("exp")(s d(x_0,x)^p)$ 关于 $nu$ 可积，并令 $C_(nu,p)$ 为相应指数矩常数取下确界，则
+$ W_p(mu,nu) <= C_(nu,p) r_p(D(mu parallel nu)), $
+其中 $r_p(t) = t^(p^(-1)) + (t/2)^((2 p)^(-1))$。]
+
+取 $p=1,2$ 分别得到 Marton 与 Talagrand 型不等式；$T_2(c)$ 蕴含 $T_1(c)$。Talagrand 型不等式对有限乘积测度张量化，两类不等式均在 Lipschitz 推前下保持。若 $nu$ 集中于直径至多 $D$ 的集合，则由 Hoeffding 型估计得到 $T_1(D^2/4)$。标准高斯测度满足 $T_1(pi^2/4)$ 与 $T_2(1)$；一元高斯 $cal(N)(m,v)$ 满足 $T_2(c)$ 当且仅当 $v <= c$，且均值平移使等号成立。Rademacher 测度满足 $T_1(1)$，但不满足 $T_1(1/2)$。
+
+#theorem[Marton 与 Bobkov–Götze 判据][在第二可数伪度量空间上，对第一矩有限的概率测度 $nu$，$T_1(c)$ 等价于：每个 $K$-Lipschitz 函数 $f$ 的中心化函数 $f - integral f dif nu$ 在 $nu$ 下的矩母函数具有由 $K^2 c$ 控制的亚高斯界。]
+
+#theorem[Talagrand 二次输运–熵不等式][在有限维实内积空间上，标准高斯测度满足 $T_2(1)$；更一般地，一元高斯 $cal(N)(m,v)$ 的最优常数正是 $v$。等方差高斯间的 $2$-Wasserstein 距离等于均值差，故平移族给出等号例子。]
+
+加权 Pinsker 不等式的证明先将加权全变差写成 Radon–Nikodym 积分，再用指数矩估计观测期望差；加权全变差与加权 $f$-变差一致。在标准高斯下取二次权可给出显式的 $W_1$ 界，而平移高斯说明常数不可改进。
+
+尺度化 Hellinger 距离 $h(mu, nu) = sqrt(H^2(mu, nu)/2)$ 是有限测度上的度量，并满足 $2 h^2 <= D$；结合三测度分解可控制链式相对熵。另一方面，Pearson 二阶矩与 Hellinger 平方距离给出 Wong–Shen 型的对数割线界，说明一般情形中对数因子不可省去。
+
+#theorem[相对熵的变分表示][对概率测度 $mu,nu$，
+$ D(mu parallel nu) = sup_(f) (integral f dif mu - upright("log")(integral upright("exp")(f) dif nu)), $
+上确界取遍有界可测函数，也可取遍使指数项可积的函数。]
+
+该表示的子 $sigma$-代数版本给出相对熵的单调性，并导出条件化、有限分割、纤维投影及乘积边缘平均的比较式。相对熵在可测嵌入与标准 Borel 空间间的连续单射推前下不变，并在第二可数度量空间上关于弱收敛下半连续。条件 KL 表示进一步给出互信息的 Barber–Agakov 下界、MINE 变分下界与 CLUB 上界；证据下界的不等式及精确后验取等号是同一散度分解。
+
+#theorem[精化 Pinsker 与事件收缩][记 $D_p(p parallel q)$ 为伯努利相对熵。对 $p, q in [0,1]$ 与 $q in (0,1)$，令 $eta=p-q$，则
+$ frac(eta^2, 2 ((p+2 q)/3)(1-(p+2 q)/3)) <= D_p(p parallel q), $
+且
+$ 2 eta^2 + frac(4,9) eta^4 + frac(32,135) eta^6 + frac(7072,42525) eta^8 <= D_p(p parallel q). $
+以任意可测事件的概率差替代 $eta$，同一多项式下界仍成立，从而控制事件概率差与总变差。]
+
+在有限空间上，归一化全变差等于单点质量差之和的一半；乘积测度的全变差满足次可加性，并有 Hellinger 上下界与截断估计。有限字母 KL 散度满足链式法则、Gibbs 不等式以及单坐标 KL 耦合定理，后者可张量到任意有限乘积；满支撑乘积律的反超收缩与事件扩张由此推出，满支撑条件在退化耦合下不可去。信道串联、Markov 三元组和互信息数据处理不等式给出去输入的后处理强数据处理系数；无记忆软覆盖与随机编码界则可由乘积核、经验平均大数律及互信息密度阈值化得到。复高斯加性噪声在最坏不相关条件下满足容量型互信息界，独立高斯噪声取等；确定性互信息呈零或无穷二分，最大互信息与经典子态定理相连，二元 Fano 界和交互信息的正负例子补足了离散情形。
+
+== 局部可修复码、注水容量与子模互信息
+
+#definition[局部性][
+设 $C subset.eq (iota -> A)$ 为分组码。称坐标 $i in iota$ 具有局部性 $r$，若存在 $I subset.eq iota$ 使 $i in.not I$、$abs(I) <= r$，且 $C$ 在 $I$ 上的投影唯一决定第 $i$ 个坐标；若每个坐标均如此，则称 $C$ 具有局部性 $r$。对线性码这等价于：每个坐标都落在某个重量不超过 $r+1$ 的对偶校验字的支集中且对应分量非零。更一般地，若存在包含 $i$ 的坐标集 $S$，$abs(S) <= r+delta-1$，使 $C$ 在 $S$ 上的删余码最小距离至少 $delta$，则称 $i$ 具有 $(r,delta)$ 局部性。若某个信息集的每个坐标均具有此性质，称 $C$ 有信息局部 $(r,delta)_i$；若所有坐标均具有，称 $C$ 有全符号局部 $(r,delta)_a$。
+]
+
+单项等价和坐标置换保持局部性；循环码传递，且 $delta-1$ 个连续根给出 $d_("min") >= delta$ 的 BCH 界。在信息局部情形，有限 $delta-1$ 独立局部校验族的最大基数 $a$ 满足 $ceil(k/r) <= a$，这是距离界证明的组合核心。局部校验子空间的支集增量与维数增量不等式给出系统校验秩引理。
+
+#theorem[Singleton型界][
+设 $C$ 为长度 $n$、维数 $k>=1$ 的非零线性码，局部性为 $r>=1$。则
+$ d_("min") + k + ceil(k/r) <= n + 2. $
+更一般地，若 $C$ 有 $(r,delta)$ 信息局部性或全符号局部性，则
+$ d_("min") <= n - k + 1 - (ceil(k/r) - 1)(delta - 1). $
+等号成立的码称为最优局部修复码；$delta=2$ 时即经典的 $d_("min") <= n-k-ceil(k/r)+2$。
+]
+
+最优码可由两两不交的局部修复组实现：在 $n=m(r+delta-1)$、$k=u r$、$u>=2$ 等自然条件下，最优全符号 $(r,delta)_a$ 码的局部组可分解为不交修复块。此类码与最大可恢复局部修复码（MR-LRC）密切相关。MR-LRC 的两级校验矩阵为 $H = mat(delim: "[", "diag"(A_0, dots, A_(g-1)); B)$，其删除模式可纠正当且仅当对应列线性无关。当 $1<=a<r$ 且 $h <= (g-1)(r-a)$ 时，此类码具有全符号 $(r-a,a+1)_a$ 局部性，并在自然参数条件下达到 $d_("min")=a+h+1$。另外，广义 Cadambe–Mazumdar 界由 $s r + k_("opt")(n-s(r+delta-1), d_("min"))$ 对正整数 $s$ 的最小值给出，而域大小下界由对偶码商空间中的部分展形计数得到。
+
+记 $"snr">0$，并行子信道增益为 $g_1,dots,g_N$。水位 $nu$ 下的功率为 $p_i = cases(max(nu - g_i^(-1),0) & g_i>0, 0 & g_i<=0)$，并取唯一的 $nu_0$ 使 $sum_i p_i = "snr"$；总功率连续单调，当 $"snr">0$ 且至少一个 $g_i>0$ 时存在唯一水位，否则水位取零。相应速率为 $sum_i op("log")_2(1+p_i g_i)$。对复 MIMO 信道矩阵 $H$，将增益取为 $H H^dagger$ 的特征值，其非负且和等于迹。
+
+#theorem[注水容量与紧上界][
+注水分配由 KKT 条件达到全局最优：在总功率约束下，任何非负功率分配所得速率都不超过 $sum_i op("log")_2(1+p_i g_i)$ 的注水值。若 $g_i>=0$ 且 $sum_i g_i <= N^2$，则注水容量不超过
+$ op("max")_(1<=rho<=N) rho op("log")_2 (1 + ("snr"/rho)(N^2/rho)). $
+该界由恰有 $rho$ 个相等正增益 $N^2/rho$ 的增益剖面达到；当 $"snr" >= 4$ 时上界化为满秩高斯容量 $N op("log")_2(1+"snr")$。
+]
+
+在互信息方面，记 $A <=_P B$ 表示确定性细化，即 $H_P(A|B)=0$。它显然自反，且若 $A <=_P B$，则互信息满足数据处理单调性 $I_P(A;Z) <= I_P(B;Z)$。对有限值随机变量族 $X=(X_i)$，令 $C_("GK")(X;P)$ 为所有同时为每个 $X_i$ 的可测函数的 $Q$ 的 Shannon 熵的上确界；令 $R_P(X -> Y)$ 为相应 $I_P(Q;Y)$ 的上确界。二者分别称为 Gács–Körner 公共信息与确定性集合交冗余。
+
+#proposition[公共信息与冗余的基本性质][
+上述两个量均非负；$C_("GK")(X;P) <= H_P(X_i)$ 对所有 $i$ 成立，且 $R_P(X -> Y) <= H_P(Y)$。它们对源变量置换不变，并满足单源恒等式 $R_P(X_0 -> Y)=I_P(X_0;Y)$ 与目标包含恒等式 $R_P(X -> X_i)=C_("GK")(X;P)$。独立公平比特的公共信息和冗余均为零，而相同公平比特均取 $op("log") 2$。
+]
+
+最后，对有限集函数 $f$ 定义
+$ I_f(A;B|C)=f(A union C)+f(B union C)-f(C)-f(A union B union C). $
+
+#theorem[子模互信息的数据处理][
+若 $f$ 归一化且子模，则 $I_f(A;B|C)>=0$，并满足链式法则
+$ I_f(A;B union C)-I_f(A;B)=I_f(A;C|B). $
+若 $f$ 单调子模且 $I_f(A;C|B)=0$，则 $I_f(A;C)$ 同时不超过 $I_f(A;B)$ 与 $I_f(C;B)$。
+
+对有限族 $(A_i)_(i in s)$，总相关定义为 $T_f = sum_i f(A_i) - f(union.big_(i in s) A_i)$。在归一化单调子模下，$T_f=0$ 推出任意两元互信息为零；但反之不然，三单点上的截断基数秩函数即成对独立而不相互独立的例子。加权集合覆盖函数 $S -> sum_(u in union.big_(i in S) gamma_i) w_u$ 给出多拟阵秩函数，其互信息等于覆盖集的加权交，且多集互信息由容斥等于公共交的权重和。
+]
+
+== 量子信道与量子信息处理
+
+#definition[有限维量子装置][
+设 $n$ 级量子系统对应矩阵代数 $M_n(bb(C))$。密度矩阵 $rho$ 是半正定且 $op("Tr") rho = 1$ 的矩阵，纯态为 $psi psi^†$。POVM 是有限族 $A_x$，满足 $A_x >= 0$ 且 $sum_x A_x = 1$；量子仪器 $J_x$ 是有限族完全正映射，且 $sum_x J_x$ 保迹。量子信道 $cal(N)$ 是完全正保迹线性映射 $M_n(bb(C)) -> M_m(bb(C))$。线性映射 $Phi$ 的 Hilbert–Schmidt 伴随由 $op("Tr")(Phi(X)Y)=op("Tr")(X Phi^†(Y))$ 刻画。
+]
+
+#theorem[Choi–Kraus–Stinespring 表示][
+取矩阵单位 $E_(i j)$，线性映射 $Phi: M_n(bb(C)) -> M_m(bb(C))$ 的 Choi 矩阵为 $C_Phi = sum_(i,j) E_(i j) times.o Phi(E_(i j))$。则 $Phi$ 完全正，当且仅当 $C_Phi$ 半正定，也当且仅当存在有限 Kraus 族 $K_s$ 使 $Phi(X) = sum_s K_s X K_s^†$。此时 $Phi$ 保迹当且仅当 $sum_s K_s^† K_s = 1$，等价地其 Heisenberg 对偶保单位。每个量子信道存在 Stinespring 等距扩张 $V$，满足 $V^† V = 1$ 且 $Phi(X) = op("Tr")_2(V X V^†)$，并可取线性无关的最小 Kraus 族。
+]
+#proof[Choi 矩阵的半正定分解给出 Kraus 算符；对等距扩张取环境并作部分迹即得 Stinespring 形式，保迹条件由循环性推出。]
+
+#theorem[测量与信道的相容性][
+两个 POVM $A,B$ 相容，当且仅当存在联合 POVM $G$，其两个边缘分别为 $A,B$；两个信道 $Phi_1,Phi_2$ 相容，当且仅当存在联合广播信道 $Gamma$，其两个部分迹分别等于 $Phi_1,Phi_2$。POVM 与信道的相容性由联合仪器刻画。每个 POVM 均由矩阵平方根共轭给出的典范仪器实现；若存在联合仪器，Weyl–Heisenberg 扭转保持联合性。非平凡有限维系统上，恒等信道与自身不相容，即不可克隆定理。二维系统中，Pauli-$Z$ 与 Pauli-$X$ 的锐 POVM 互不相容，且 Pauli-$Z$ 观测与恒等信道不相容。
+]
+
+锐 POVM 恰为标准正交基的秩一投影族；互相无偏的两组锐 POVM 满足 $op("Tr")(A_x B_y)=1/n$。多时隙量子梳的 Choi 算子恒为正，其与性能张量的连接积配对等于复合信道与目标矩阵的配对。保厄米且保迹的映射可写成两量子信道的实线性组合之差。
+
+#theorem[数据处理与收缩][
+设 $cal(N)$ 为任意量子信道。Umegaki 相对熵 $D(rho || sigma)$ 在等迹半正定矩阵对上联合凸，并在 $cal(N)$ 下不增；BKM 度量 $g_sigma(X)$ 满足 $g_(cal(N)(sigma))(cal(N)(X)) <= g_sigma(X)$；根 Uhlmann 保真度 $F_"root"$ 不减，等价地 Bures 距离不增。迹范数、Hockey–Stick 散度及迹距离收缩系数给出同一收缩；等迹正定矩阵的 Umegaki 相对熵由 Frenkel 的 Hockey–Stick 积分表示。若信道保单位，则 von Neumann 熵不减，且相对极大混合态的 Umegaki 相对熵不增。
+]
+
+#theorem[GKSL 生成元][
+有限维矩阵代数上一族量子信道若构成连续半群 $t -> op("exp")(t L)$（$t >= 0$），则存在厄米矩阵 $H$、半正定 Kossakowski 矩阵 $alpha$ 与跳跃算符 $F_k$，使
+$ L(X) = -i lr([H, X]) + sum_(k,l) alpha_(k l) (2 F_k X F_l^† - lr(\{F_l^† F_k, X\})) . $
+反之，任一此类生成元生成保迹完全正半群。等价地，生成元可分解为哈密顿交换子与正权耗散项之和，且可对角化跳跃算符。
+]
+
+连续变量情形以相空间协方差矩阵 $Gamma$ 与位移向量 $d$ 描述高斯态，其满足不确定性条件 $Gamma + i Omega_mu >= 0$；高斯信道按 $Gamma -> K Gamma K^T + M$ 与位移的仿射变换作用，其中 $M$ 对称并满足完全正条件。对任意复相位空间向量 $w$，在所有高斯态上的二次型下确界为 $inf_rho op("Re")(w^† Gamma_rho w) = abs(w^† Omega_mu w)$。高斯超信道由线性后处理、正交变换与噪声参数刻画，其对信道的作用可分解为顺序复合。
+
+== 量子纠错码、辛稳定子与循环提升乘积
+
+#definition[酉基与正规误差基][
+设 $cal(H)=bb(C)^alpha$ 为有限维复希尔伯特空间。若一族酉算子 $(U_i)_(i in I)$ 含恒等元，共有 $abs(I)=abs(alpha)^2$ 个元素，并在希尔伯特–施密特内积下两两正交，从而构成 $"End"(cal(H))$ 的一组基，则称其为酉基。若进一步存在相位函数 $omega:I times I -> bb(C)$ 及整数 $m>0$，使乘积 $U_i U_j$ 等于相位与某个基元的乘积，且所有相位均为 $m$ 次单位根，则称之为正规误差基。
+]
+
+#theorem[外尔–泡利误差基][
+设 $q>=1$，$zeta$ 为 $q$ 次本原单位根。在 $bb(C)^q$ 上取标准基 $(e_j)$，令
+$ X e_j = e_(j+1), quad Z e_j = zeta^j e_j, quad E_p = X^(p_1) Z^(p_2), $
+其中 $p=(p_1,p_2) in (bb(Z)_q)^2$，$bb(Z)_q$ 为模 $q$ 剩余类环。则
+$ E_p E_r = zeta^(p_2 r_1 - p_1 r_2) E_r E_p, quad E_p E_r = zeta^(p_2 r_1) E_(p+r). $
+因此 $(E_p)$ 构成酉基与 $q$ 级正规误差基，其共轭转置对应指标 $-p$，标量为 $zeta^(p_1 p_2)$。多个格点的张量积仍为正规误差基；当 $q=2$ 时即单量子比特泡利基。
+]
+#proof[由 $Z X=zeta X Z$ 及 $E_p$ 的定义直接相乘，指数相加即得两条乘积公式；正交性由特征标求和得到，而共轭转置公式来自 $X^*=X^(-1)$、$Z^*=Z^(-1)$。张量积情形逐格点相乘并合并相位。]
+
+#definition[二元辛稳定子码][
+设 $iota$ 为有限物理比特集，$n=abs(iota)$。在 $V=bb(F)_2^iota times bb(F)_2^iota$ 上，对 $v=(a,b)$ 与 $v'=(a',b')$ 定义辛内积 $s(v,v')=a dot b'+b dot a'$；$v$ 的泡利权 $w_P(v)$ 是使 $(a_i,b_i)!=(0,0)$ 的格点数。设 $H_X,H_Z$ 为 $r times n$ 二元矩阵，若
+$ H_X H_Z^T + H_Z H_X^T = 0, $
+则称其为辛校验对。记合并矩阵为 $H$，其行张成稳定子空间 $S$，辛正交补 $N=S^(perp)$ 为正规化子空间。相应稳定子码取 $S$ 中所有泡利算子的公共 $+1$ 特征空间，编码比特数为 $k=n-"rank" H$，最小距离为
+$ d = min lr(\{ w_P(v) | v in N without S \}). $
+]
+
+#theorem[稳定子码的维数与 CSS 特化][
+若上述辛校验矩阵的行线性无关，则稳定子群阶为 $2^r$，码空间维数为 $2^(n-r)$；一个错误属于正规化子当且仅当它与所有校验行辛正交，亦即具有零综合征。若进一步 $H_X H_Z^T=0$，则得 CSS 码，等价地，$H_X$ 的行空间包含于 $"ker" H_Z$，且 $H_Z$ 的行空间包含于 $"ker" H_X$。此时 $X$ 型逻辑空间为 $"ker" H_Z$ 模去 $"row" H_X$，故逻辑比特数为
+$ k=n-"rank" H_X-"rank" H_Z, $
+而最小距离 $d=min(d_X,d_Z)$，其中
+$ d_X = min lr(\{ w(x) | x in "ker" H_Z without "row" H_X \}), $
+$w$ 为汉明权，$d_Z$ 定义对称；特别有 $"rank" H_X+"rank" H_Z<=n$。经典码表述则等价于 $C_X^(perp) subset.eq C_Z$。
+]
+#proof[辛正交条件保证校验算子两两交换，故可同时对角化；行的线性无关性给出稳定子群阶与码空间维数。零综合征恰等价于与所有校验行辛正交，因而刻画正规化子。CSS 情形中 $"ker" H_Z$ 与 $"row" H_X$ 分别给出逻辑候选与稳定子，商空间维数由秩–零化度公式得到；矩阵乘积为零又给出秩和不超过 $n$。]
+
+#definition[循环商环与提升乘积][
+设 $L>=1$，$R_L=bb(F)_2[D]/(D^L+1)$，于是 $D^L=1$。令共轭 $sigma$ 将 $D$ 映到 $D^(L-1)$，它是 $R_L$ 的对合。标准循环提升 $Lambda_L:R_L -> M_L(bb(F)_2)$ 把 $D$ 映到循环移位矩阵 $S$，即 $S_(i j)=1$ 当且仅当 $j equiv i+1$（模 $L$）。对 $L!=0$，$Lambda_L$ 为单射且满足 $Lambda_L(sigma(p))=Lambda_L(p)^T$；一般称满足
+$ Phi(sigma(p))=Phi(p)^T, quad p in R_L $
+的环同态 $Phi:R_L -> M_L(bb(F)_2)$ 为与共轭相容。给定条目在 $R_L$ 中的 $m_1 times n_1$ 矩阵 $B_1$ 与 $m_2 times n_2$ 矩阵 $B_2$，以 $B^dagger$ 记转置后逐项施加 $sigma$，考察分块矩阵
+$ B_X = lr([ B_1 times.o I_(n_2) quad I_(m_1) times.o B_2^dagger ]), $
+$ B_Z = lr([ I_(n_1) times.o B_2 quad B_1^dagger times.o I_(m_2) ]). $
+将各条目经 $Phi$ 替换，并分别按对应的块规模展平，即得二元校验矩阵 $H_X^(Phi),H_Z^(Phi)$。
+]
+
+#theorem[提升乘积的 CSS 正交性][
+在 $R_L$ 中恒有 $B_X B_Z^dagger=0$。因此，对任意与共轭相容的 $Phi$，展平后的二元校验矩阵满足
+$ H_X^(Phi) (H_Z^(Phi))^T = 0, $
+从而构成 CSS 校验对并给出 CSS 量子码。取标准循环提升 $Phi=Lambda_L$，所得码有 $(n_1 n_2+m_1 m_2)L$ 个物理比特，逻辑比特数等于该数减去两校验矩阵秩之和。若去掉共轭相容性，正交性可能失效。
+]
+#proof[把两个分块行相乘，$B_X B_Z^dagger$ 的两个分块均为 $B_1 B_2^dagger$；因底域特征为 $2$，两项相加为零。与共轭相容保证 $Phi$ 把共轭转置变为矩阵转置，故提升后仍保持正交；标准循环提升显然满足这一条件。]
+
+例如在 $L=3$ 时取 $1 times 2$ 底矩阵 $(1+D,1+D^2)$ 与一个 $2 times 1$ 底矩阵，所得 $12$ 比特非对称提升乘积码至少编码一个逻辑比特。
+
 == 量子熵、量子通道与量子信息不等式
 
 设 $bb(K)$ 为 $bb(R)$ 或 $bb(C)$，$M_n(bb(K))$ 为 $n$ 阶矩阵代数，$A^*$ 表示共轭转置。密度矩阵、von Neumann 熵与相对熵是本节的基本对象。
@@ -1653,6 +1918,94 @@ $ N_1(mu ast nu) >= N_1(mu) + N_1(nu). $
 
 #corollary[Barenblatt 廓线的最优性][
 记 $E(f)$ 为二阶矩，$I_p(f)$ 为 $p$-Fisher 信息。对 $p > 0$、$p != 1$，定常 Barenblatt 廓线 $tilde(M)_p(x) = max(C - lambda norm(x)^2, 0)^(1/(p - 1))$ 在 $p$-Cramér–Rao 不等式 $n^2 exp((1 - p) h_p(f)) <= E(f) I_p(f)$ 中取等，并在质量与二阶矩的约束下使 Rényi 熵幂达到最优；沿其自相似解，熵幂随时间线性增长。
+]
+
+== Rényi 信道容量与信源编码
+
+设 $X,Y$ 为有限字母表，$W$ 为离散信道，$W(y | x)$ 表条件转移概率，$cal(P)(X)$ 表输入分布集。对 $p in cal(P)(X)$，记 $I(p,W)$ 为以自然对数计的 Shannon 互信息，$C(W)=sup_(p in cal(P)(X)) I(p,W)$。下面把 Shannon 容量推广到 Rényi 阶。
+
+#definition[Rényi 容量][对 $0 < alpha < infinity$ 且 $alpha != 1$，定义 Sibson 互信息 $ I_alpha(p,W) = frac(alpha, alpha - 1) log sum_(y in Y) lr((sum_(x in X) p(x) W(y | x)^alpha))^(1/alpha) $ 及 Rényi 信道容量 $R_alpha(W)=sup_(p in cal(P)(X)) I_alpha(p,W)$；端点阶 $alpha=0,1,infinity$ 由相应闭式或极限延拓。]
+
+#theorem[极小极大与端点][记 $W_x$ 为由输入 $x$ 决定的输出分布。对 $0 < alpha < infinity$、$alpha != 1$，当输入字母表非空时，Rényi 容量满足 Csiszár 极小极大公式 $ R_alpha(W) = inf_(q in cal(P)(Y)) sup_(x in X) D_alpha(W_x || q), $ 其中 $D_alpha$ 为 Rényi 散度；容量达到时对应的 Sibson 倾斜输出唯一。其连续延拓在端点为 $R_1(W)=C(W)$，$ R_infinity(W)=log sum_(y in Y) max_(x in X) W(y | x), $ 以及 $ R_0(W)=log alpha^*(W)=log tau^*(W) = -log min_(p in cal(P)(X)) max_(y in Y) sum_(x in X : W(y | x)>0) p(x), $ 其中分数填充数 $alpha^*(W)$ 与分数横截数 $tau^*(W)$ 由相应线性规划定义，且二者相等。]
+
+若 $w_("min")$ 是最小正转移概率，则对 $0<alpha<1$ 有 $ R_alpha(W) <= R_0(W) + frac(alpha, 1-alpha)(-log w_("min") + log abs(Y)), $ 故 $lim_(alpha arrow.b 0) R_alpha(W)=R_0(W)$；当 $alpha arrow.t infinity$ 时容量也趋于 $R_infinity(W)$。此外，Sibson 互信息与容量在独立平行乘积信道上可加，且 $n$ 重无记忆扩展的容量等于 $n R_alpha(W)$。
+
+二进制前缀码若满足 $sum_(x in X) 2^(-L(x))=1$，称为完全前缀码，其中 $L(x)$ 是码字长度。对满支撑分布 $p$，Shannon–Fano–Elias 二进区间编码取 $L(x)=ceil(-log_2 p(x))+1$，它在每点满足 $L(x)< -log_2 p(x)+2$，并给出前缀码；在非平凡字母表上亦可唯一译码。称一个由过去上下文指定下一符号分布的映射为因果信源，其顺序交叉熵率为沿轨迹的条件对数损失平均。
+
+#theorem[预测—压缩对偶][设对每个上下文 $u$，二元码 $c_u$ 为完全前缀码，则令下一符号条件分布为 $q(a | u)=2^(-L_u(a))$ 所得的因果信源，其比特顺序交叉熵率恰等于平均顺序码长。反过来，任意满支撑因果信源在任意给定正余量下，都可用长度 $n$ 轨迹上的单射前缀码使每符号平均码长任意接近其顺序交叉熵率。]
+
+对遍历有限字母过程，Shannon–McMillan–Breiman 定理断言归一化负对数前缀概率几乎处处收敛到过程熵率。对满支撑有限记忆因果预测器，其经验顺序交叉熵亦几乎处处收敛，并满足 Cover–King 下界：不小于过程熵率；公平硬币上的均匀预测达到等号，而偏置预测严格大于熵率。
+
+把 $\{0, 1, ..., T-1\}$ 分成连续非空区间的划分 $B$ 称为区间划分。记第 $i$ 箱的概率为 $w_i$、长度为 $n_i$，其 $D$ 进分箱比特代价为 $ sum_i frac(w_i log_D n_i - w_i log w_i, log D). $ 该代价总是不小于 Shannon 熵，而细分为单点箱时取等号。
+
+#proposition[分箱冗余][对单调分布及整数 $k>=2$，存在不超过 $k$ 箱的区间划分，使分箱代价与熵之差为 $O((log_2 T)/(k-1))$；若分布由 $s$ 个互不相交区间上的单调分量组成且 $2s<k$，则存在划分使差为 $O((s log_2 T)/(k-2s))$。总冗余可按外层箱作精确混合条件分解，且在九点均匀分布上存在说明上述界阶为锐的例子。]
+
+最后，由左正则不平衡二部扩展图的存在性，结合 Hall 婚配定理与多数票译码，可构造零误差稀疏向量压缩器；配合扩展图技术还可得到强局部编码。
+
+#corollary[强局部信源编码][对任意有限非空字母表、无记忆信源 $p$ 及任意率 $R>H_2(p)$，存在常数查询局部性与分块码，使每符号错误概率和整块错误概率分别以 $2^(-c n)$ 的速度衰减，其中 $c>0$ 为常数。]
+
+== 向量量化与 Vajda–Pinsker 不等式
+
+设 $E$ 为有限维实赋范空间，$d$ 为 $E$ 上取值于 $[0,infinity]$ 的度量，$P$ 为有限 Borel 测度，$r>0$。
+
+#definition[量化失真与最优码本][
+对有限非空码本 $Gamma subset E$，定义其 $r$ 阶量化失真与 $L^r$ 量化误差为
+$ D_r(P,Gamma) = integral min_(a in Gamma) d(xi,a)^r dif P(xi), quad e_r(P,Gamma) = D_r(P,Gamma)^(1/r), $
+并约定空码本的失真为 $infinity$。对 $S subset E$，最优 $n$ 点误差定义为
+$ e_(r,n)(P,S) = op("inf")_(Gamma subset S, 1 <= |Gamma| <= n) e_r(P,Gamma). $
+]
+
+对于半范数 $N$，取 $d_N(xi,a)=N(xi-a)$；有限时直接使用相应实数值。有限维空间上正定半范数与给定范数等价，因而相应矩条件等价。有限测度下，将码本限制于 $S$ 或闭包 $overline S$ 给相同最优失真；支撑于闭凸集的测度也可只取集内码本。
+
+记 $U_d$ 为 $[0,1]^d$ 上均匀概率测度，并令
+$ Q_r([0,1]^d,N) = op("inf")_(n>=1) n^(r/d) e_(r,n)(U_d,N)^r . $
+
+#theorem[超立方体常数与一维精确值][
+当 $d>=1$、$N$ 为正定半范数时，$0<Q_r([0,1]^d,N)<infinity$，且
+$ n^(r/d) e_(r,n)(U_d,N)^r -> Q_r([0,1]^d,N) quad (n->infinity). $
+当 $d=1$、$N(x)=abs(x)$ 时，
+$ Q_r([0,1],abs(dot)) = frac(1, 2^r (r+1)), quad e_(r,n)(U_1,abs(dot))^r = frac(1, (2n)^r (r+1)), $
+并且达到最优的唯一码本为等距中点集
+$ Gamma_n = lr(\{ frac(2k+1, 2n) | 0 <= k < n \}). $
+]
+
+在闭超立方体上取均匀 $m^d$ 点中点网格，任一邻边的覆盖半径不超过 $L/(2m)$，在任意正定半范数下至多相差常数倍。此即 Pierce 确定性上界；若 $P$ 有有限的 $(r+delta)$ 阶矩且 $delta>0$，它给出 $e_(r,n)(P,N) <= C n^(-1/d)$，其中 $C$ 仅依赖 $d,N,r,delta$ 与该阶矩。
+
+#theorem[正则 Zador 定理][
+设 $1<=d$，$N$ 为正定半范数，$r>0$，$delta>0$，且 $P$ 为 $bb(R)^d$ 上有限 Borel 测度，满足
+$ integral norm(xi)^(r+delta) dif P(xi) < infinity . $
+记 $P^a$ 为 $P$ 关于 Lebesgue 测度 $lambda_d$ 的绝对连续部分，$f=frac(dif P^a,dif lambda_d)$。则
+$ lim_(n -> infinity) n^(r/d) e_(r,n)(P,N)^r = Q_r([0,1]^d,N) lr( integral f(x)^(d/(d+r)) dif x )^((d+r)/d). $
+取 $1/r$ 次幂即得相应的 $L^r$ 误差极限。
+]
+
+#proof[
+关键是把绝对连续部分与奇异部分分开。对 $P^a$ 使用立方体阶梯逼近，局部阶梯函数下界与立方体平均数收敛给出下极限不少于右端，而 Pierce 上界给出上极限不多于右端。另一方面，奇异测度的 $n^{r/d}$ 阶失真趋于 $0$，故不影响极限。最后取 $1/r$ 次幂即得误差形式，正定半范数下各阶矩的等价性保证假设可互换。
+]
+
+特别地，若 $nu$ 关于 Lebesgue 测度奇异且具有有限 $(r+delta)$ 阶矩，则 $n^{r/d} e_(r,n)(nu,N)^r -> 0$。又若 $P$ 支撑于非空闭凸集 $C$，最优失真与仅取 $C$ 内码本相同。对对称半正定矩阵 $S in bb(R)^(d times d)$，马氏半范数定义为 $abs(x)_S=sqrt(x^T S x)$；当 $S$ 正定时它为正定半范数，$S=1$ 时还原为欧氏范数。其超立方体常数为
+$ Q_r([0,1]^d,abs(x)_S) = Q_r([0,1]^d,norm(x)_2) op("det")(S)^(r/(2d)) . $
+在均匀测度 $U([A,B]^d)$ 上，令 $Q_r$ 指相应超立方体常数，则
+$ n^(1/d) e_(r,n)(U([A,B]^d),abs(x)_S) -> (B-A) Q_r^(1/r) op("det")(S)^(1/(2d)). $
+
+对概率测度 $P,Q$，记
+$ Delta(P,Q) = op("sup")_(B) abs(P(B)-Q(B)) $
+为归一化总变差距离，并令 $v(delta)$ 为所有满足 $Delta(P,Q)=delta$ 的概率对的相对熵下确界。由 Hahn 集达到与二元压缩，$v(delta)$ 等于参数差为 $delta$ 的 Bernoulli 对之相对熵下确界。故 $v$ 在 $[0,1)$ 上有限、单调且凸，并满足 Pinsker 下界
+$ v(delta) >= 2 delta^2 . $
+区间外取 $infinity$。
+
+设 $0<m<=1<M$，Binette 常数为
+$ B(m,M)=frac(M log M, M-1)+frac(m log m, 1-m), $
+在边界处按连续延拓理解。记 $R(delta,m,M)$ 为所有满足 $m<=frac(dif P,dif Q)<=M$ 几乎处处的概率对在 $Delta(P,Q)=delta$ 时相对熵的上确界；无可行对时规定为 $0$。
+
+#theorem[Vajda–Pinsker–Binette 双向界][
+设 $0<m<1<M$，概率测度 $P$ 关于 $Q$ 绝对连续且 $m<=frac(dif P,dif Q)<=M$ 几乎处处。则
+$ Delta(P,Q) <= frac((1-m)(M-1),M-m), quad v(Delta(P,Q)) <= op("KL")(P,Q) <= Delta(P,Q) B(m,M). $
+更一般地，$v(delta)<=op("KL")(P,Q)<=R(delta,m,M)$。当参数可行时 $R(delta,m,M)=delta B(m,M)$；等号由 $lr(\{0,1,2\})$ 上的三点测度达到，其权重恰为 $delta/(1-m)$、$delta/(M-1)$ 与剩余质量。
+]
+
+#proof[
+Vajda 部分由 Hahn 事件化为二元 Bernoulli 对，并利用相对熵的凸性；Pinsker 界随即由二元估计得到。Binette 部分令 $h=frac(dif P,dif Q)$，在 $[m,M]$ 上对凸函数 $t log t$ 用割线估计；尖锐性由三点权 $delta/(1-m)$、$delta/(M-1)$ 直接计算。
 ]
 
 == f-散度与种子随机性提取器
@@ -1860,7 +2213,7 @@ $ R(D) = 1/2 sum_i max(0, log(lambda_i / theta)) . $
 正向由高斯测试信道耦合达到该互信息。逆向对每个坐标使用标量高斯下界，再由特征分解的酉不变性合并；适正复高斯的情形经坐标分裂后同样归入此式。
 ]
 
-间接编码中信源 $X$ 不可直接观察，只能看到 $Y$。此时极小化取遍以 $Y$ 为条件的马尔可夫核，得到远程率失真函数 $R_r e m(D)$，其逆定理同样由坐标平均给出，而直接情形是它的对角特例。若 $X = g(Y) + E$，其中 $E$ 与 $Y$ 独立且均值为零，则远程函数化为以 $bb(E) norm(E)^2$ 为偏移的直接函数。
+间接编码中信源 $X$ 不可直接观察，只能看到 $Y$。此时极小化取遍以 $Y$ 为条件的马尔可夫核，得到远程率失真函数 $R_"rem"(D)$，其逆定理同样由坐标平均给出，而直接情形是它的对角特例。若 $X = g(Y) + E$，其中 $E$ 与 $Y$ 独立且均值为零，则远程函数化为以 $bb(E) norm(E)^2$ 为偏移的直接函数。
 
 边信息 $S$ 为编码器与解码器所不知时，率失真函数是所有满足 $S arrow.l.r X arrow.r hat(X)$ 的马尔可夫三元组上的互信息下确界，它关于失真阈值向量单调不增且为凸，并由随机编码直接定理与单字母化逆定理给出操作性刻画。若边信息 $(U, S)$ 为两端所知，则条件信道给出的函数按 $S$ 的纤维分解为 $sum_s p_S(s) R(p_(U | S = s), d, D)$，且不超过无侧信息时的值。
 
@@ -1934,7 +2287,7 @@ $ op("wt")(g_i + g_k) = 2^(w(i)) + 2^(w(k)) - 2^(w(i and k) + 1) $。
 
 #proof[任一非零码字形如 $g_i$ 加上若干下标更大的行之和，由陪集重量下界其重量不小于 $2^(w(i))$；而单个行本身就是码字，故下界可达。]
 
-在指标集上定义偏序 $p r e c e q$：它是“二进制支撑包含”与“相邻位上移”（把某一位的 $1$ 与其上一位的 $0$ 交换）生成的传递闭包。它可由后缀重量刻画：$ i p r e c e q j <=> forall t < n, w_t(i) <= w_t(j) $，其中 $w_t(i)$ 是 $i$ 在第 $t$ 位及更高位上 $1$ 的个数。因此该偏序可判定，它加细数值大小并保持 $w$ 单调。对上闭的信息集称为递减极化集，它由其极小元反链唯一生成。取 $cal(I) = lr(\{j | w(j) >= n - r\})$ 得极化 Reed–Muller 码：维数为 $sum_(s=0)^(min(r,n)) binom(n, s)$，最小距离为 $2^(n-r)$，并且与二元 Reed–Muller 码置换等价。仅取末行 $g_(2^n - 1)$ 得重复码，仅冻结第 $0$ 位得单奇偶校验码。
+在指标集上定义偏序 $prec.eq$：它是“二进制支撑包含”与“相邻位上移”（把某一位的 $1$ 与其上一位的 $0$ 交换）生成的传递闭包。它可由后缀重量刻画：$ i prec.eq j <=> forall t < n, w_t(i) <= w_t(j) $，其中 $w_t(i)$ 是 $i$ 在第 $t$ 位及更高位上 $1$ 的个数。因此该偏序可判定，它加细数值大小并保持 $w$ 单调。对上闭的信息集称为递减极化集，它由其极小元反链唯一生成。取 $cal(I) = lr(\{j | w(j) >= n - r\})$ 得极化 Reed–Muller 码：维数为 $sum_(s=0)^(min(r,n)) binom(n, s)$，最小距离为 $2^(n-r)$，并且与二元 Reed–Muller 码置换等价。仅取末行 $g_(2^n - 1)$ 得重复码，仅冻结第 $0$ 位得单奇偶校验码。
 
 #definition[极化核][设 $K$ 是 $bb(F)_2$ 上的 $l times l$ 矩阵。若 $K$ 可逆，且对任何列置换 $sigma$，$K$ 都不能化为分块下三角矩阵，则称 $K$ 为极化核。]
 
@@ -1944,7 +2297,7 @@ $ op("wt")(g_i + g_k) = 2^(w(i)) + 2^(w(k)) - 2^(w(i and k) + 1) $。
 
 设 $V$ 是二元输入离散无记忆信道，$I(V)$ 为均匀输入下的对称容量，$Z(V)$ 为 Bhattacharyya 参数。若存在后处理信道把 $V'$ 的输出变为 $V''$ 的输出，则称 $V'$ 升级于 $V''$。此时互信息与对称容量单调不增，而 $Z(V') <= Z(V'')$。二元对称信道满足 $I = 1 - h_2(epsilon)$ 与 $Z = 2 sqrt(epsilon(1 - epsilon))$，故当 $epsilon_1 <= epsilon_2 <= 1/2$ 时，$op("BSC")(epsilon_1)$ 升级于 $op("BSC")(epsilon_2)$。
 
-极化子信道 $V_(2^n)^((i))$ 的输出由整块接收值与前 $i$ 个已译码比特组成；沿路径反复作一步极化 $V arrow.r V^0 = V^-$ 与 $V arrow.r V^1 = V^+$ 即得全部子信道，且恒有 $V^0 p r e c e q V^1$。各子信道的容量之和守恒：$ sum_i I(V_(2^n)^((i))) = 2^n I(V) $。一步极化满足 $T(V^-) = T(V)^2$、$Z(V^+) = Z(V)^2$ 与 $Z(V^-) <= 2 Z(V) - Z(V)^2$，其中 $T(V) = (sum_z abs(V(z|0) - V(z|1))) / 2$；以 $Psi(V) = sqrt(T(V) Z(V))$ 为势，有 $ (Psi(V^-) + Psi(V^+)) / 2 <= 1999/2000 Psi(V) $。此外 $I(V) <= T(V)$，$1 - I(V) <= 2 Z(V) / log 2$，以及 $T(V)^2 + Z(V)^2 <= 1$。
+极化子信道 $V_(2^n)^((i))$ 的输出由整块接收值与前 $i$ 个已译码比特组成；沿路径反复作一步极化 $V arrow.r V^0 = V^-$ 与 $V arrow.r V^1 = V^+$ 即得全部子信道，且恒有 $V^0 prec.eq V^1$。各子信道的容量之和守恒：$ sum_i I(V_(2^n)^((i))) = 2^n I(V) $。一步极化满足 $T(V^-) = T(V)^2$、$Z(V^+) = Z(V)^2$ 与 $Z(V^-) <= 2 Z(V) - Z(V)^2$，其中 $T(V) = (sum_z abs(V(z|0) - V(z|1))) / 2$；以 $Psi(V) = sqrt(T(V) Z(V))$ 为势，有 $ (Psi(V^-) + Psi(V^+)) / 2 <= 1999/2000 Psi(V) $。此外 $I(V) <= T(V)$，$1 - I(V) <= 2 Z(V) / log 2$，以及 $T(V)^2 + Z(V)^2 <= 1$。
 
 #theorem[信道极化定理][对任意二元输入离散无记忆信道 $V$ 与 $0 < delta < 1$，当 $n -> infinity$ 时，容量大于 $1 - delta$ 的极化子信道所占比例趋于 $I(V)$，容量落在 $lr([delta, 1 - delta])$ 内的比例趋于 $0$；Bhattacharyya 参数小于 $4^(-n)$ 的子信道比例趋于同一极限。]
 
@@ -1952,7 +2305,55 @@ $ op("wt")(g_i + g_k) = 2^(w(i)) + 2^(w(k)) - 2^(w(i and k) + 1) $。
 
 逐位最大似然判决给出逐次抵消译码器：冻结位取固定值，信息位按相应子信道判决，并使用已译出的前缀。已知真实前缀时，第 $i$ 个子信道的单比特错误概率不超过 $Z(V_(2^n)^((i))) / 2$；对全部冻结位赋值取平均，块错误概率不超过 $ (sum_(i in A) Z(V_(2^n)^((i)))) / 2 $，因而存在确定性的 $lr((2^n, 2^(abs(A))))$ 极化码达到此界。升级关系沿极化保持，所以好指标集具有嵌套性。
 
-对二元擦除信道，Bhattacharyya 参数沿路径按 $Z_0 (x) = 1 - (1 - x)^2$ 与 $Z_1 (x) = x^2$ 迭代，且 $op("BEC")(epsilon)^alpha$ 与擦除概率为 $Z_alpha(epsilon)$ 的擦除信道随机退化等价。由此定义 $alpha p r e c e q_(op("BEC")) gamma$ 当且仅当 $Z_gamma(x) <= Z_alpha(x)$ 对所有 $x in lr([0, 1])$ 成立；前述通用偏序在此偏序下可靠，并且 $01 0^k 10 p r e c e q 10 0^k 01$，而 $1^m 0^n p r e c e q 0^m 1^n$ 当且仅当 $(1 - 2^(-2^m))^(2^n) <= 1/2$。
+对二元擦除信道，Bhattacharyya 参数沿路径按 $Z_0 (x) = 1 - (1 - x)^2$ 与 $Z_1 (x) = x^2$ 迭代，且 $op("BEC")(epsilon)^alpha$ 与擦除概率为 $Z_alpha(epsilon)$ 的擦除信道随机退化等价。由此定义 $alpha prec.eq_(op("BEC")) gamma$ 当且仅当 $Z_gamma(x) <= Z_alpha(x)$ 对所有 $x in lr([0, 1])$ 成立；前述通用偏序在此偏序下可靠，并且 $01 0^k 10 prec.eq 10 0^k 01$，而 $1^m 0^n prec.eq 0^m 1^n$ 当且仅当 $(1 - 2^(-2^m))^(2^n) <= 1/2$。
+
+== 差分隐私与可复合隐私机制
+
+差分隐私以相邻数据集之输出分布不可区分为核心。设 $tilde$ 为数据集空间 $D$ 上的相邻关系，输出均取值于可测空间 $Y$。
+
+#definition[近似不可区分与差分隐私][
+称实数 $a,b$ 为 $(alpha,beta)$-不可区分，若
+$ a <= e^(alpha) b + beta, quad b <= e^(alpha) a + beta. $
+若两个有限测度 $P,Q$ 在每个可测集 $E$ 上的质量均如此，则称二者 $(alpha,beta)$-不可区分。取值于 $Y$ 上有限测度的机制 $M$ 称为 $(epsilon,delta)$-差分隐私，若对任意 $x tilde x'$，$M(x)$ 与 $M(x')$ 为 $(epsilon,delta)$-不可区分；$delta=0$ 时称为纯差分隐私。若机制由带测度的随机种子驱动，则对其推前测度施加同一条件。
+]
+
+#theorem[闭包、复合与群隐私][
+后处理、概率混合及同一输入上的独立乘积都保持差分隐私；若各机制参数为 $(epsilon_i,delta_i)$，则乘积参数为 $(sum_i epsilon_i,sum_i delta_i)$，自适应顺序复合亦按步累加。沿 $k$ 步相邻链，纯隐私参数乘 $k$；在样本空间上以汉明距离 $d_H$ 相连时，$(alpha,beta)$-隐私放宽为 $(d_H alpha, d_H e^(d_H alpha)beta)$。此外，单步纯 $epsilon$-隐私给出相对熵界 $D_("KL")(P,Q) <= epsilon$，并控制全变差及有限结果空间上的单点 $ell_1$ 差。
+]
+
+#definition[标准噪声机制][
+设查询 $q:D -> Y -> RR$ 对相邻输入的敏感度为不超过 $Delta$，即 $abs(q(x,y)-q(x',y)) <= Delta$。在有限候选集 $Y$ 上，指数机制取
+$ M_E(x,y) = frac(e^(epsilon q(x,y) \/ (2 Delta)), sum_(z in Y) e^(epsilon q(x,z) \/ (2 Delta))). $
+在实数或欧氏空间上，拉普拉斯机制取位置 $q(x)$、尺度 $Delta/epsilon$ 的拉普拉斯律及其逐坐标乘积；高斯机制取均值 $q(x)$、协方差 $sigma^2 I$ 的各向同性正态律。
+]
+
+#theorem[标准机制的隐私保证][
+若 $Delta>0$ 且 $epsilon>=0$，指数机制为 $epsilon$-纯差分隐私，并给次优候选集合以指数尾界。若 $Delta,epsilon>0$，敏感度为 $Delta$ 的标量或 $ell_1$ 向量查询在加入尺度 $Delta/epsilon$ 的拉普拉斯噪声后为 $epsilon$-纯差分隐私。对 $ell_2$ 敏感度不超过 $Delta$ 的查询，令 $nu=(Delta/sigma)^2$，并以 $Q$ 表示标准正态上尾，则当
+$ delta_("BW")(epsilon,nu) = Q((epsilon - nu/2)/sqrt(nu)) - e^(epsilon) Q((epsilon + nu/2)/sqrt(nu)) <= delta $
+时，各向同性高斯机制为 $(epsilon,delta)$-差分隐私。小预算 $0<epsilon<=1$ 下，标定 $sigma >= Delta sqrt(2 ln(1.25/delta))/epsilon$ 已足够；对同方差单变量高斯，以均值差的平方除以方差代替 $nu$ 后，该条件反向也成立。耦合论证把单步界推广到任意有限维实内积空间及多轮自适应查询。
+]
+
+#proof[
+指数机制只需将相邻输入的权重比控制在 $e^(epsilon)$ 内；拉普拉斯密度比给出同界。高斯情形将事件质量比较化为半空间比较，由对数似然比的线性性及 Neyman--Pearson 最优性得到单尾松弛，取两个半空间中较小者即得上述松弛。
+]
+
+#theorem[高级复合与隐私放大][
+以 $D_alpha$ 记 $alpha$ 阶 Rényi 散度。独立乘积的 Rényi 预算按阶相加；当 $alpha>1$ 时，矩转换给出 $epsilon <= gamma + frac(ln(1/delta), alpha -1)$。概率为 $gamma$ 的泊松子采样把纯参数 $epsilon$ 放大为 $ln(1+gamma(e^(epsilon)-1))$，并令松弛乘 $gamma$。利用隐私损失对数似然比的矩生成函数，可得 $k$ 步自适应复合的次线性界；三支最优有限乘积界在轮数充分大时严格优于线性界。纯差分隐私下隐私损失具有次高斯性，因而又得到尖锐的近似最大信息界。
+]
+
+#proof[
+将每步条件分布之比的矩生成函数归纳相乘，纯参数经指数矩产生高斯型集中，再由 Markov 不等式把对数似然比尾部转化为事件界。乘积的 Rényi 散度由链式法则相加，矩转换来自变分表示。子采样则把每步混合比展开为 $(1-gamma)+gamma e^(epsilon)$，取对数得到放大参数。
+]
+
+局域模型把相邻性移到单个观测：若马尔可夫核 $W$ 满足 $W(x)(C) <= e^(epsilon) W(x')(C)$ 对所有输入及可测集 $C$ 成立，则称其为 $epsilon$-局域差分隐私；这等价于所有纤维两两纯 $epsilon$-不可区分。度量隐私则要求机制 $A$ 的输出在 $x,x'$ 间为 $(alpha d(x,x'),beta)$-不可区分。
+
+#theorem[局域收缩与强数据处理][
+常数核总是局域的，后处理保持局域性，且 $0$-局域隐私当且仅当所有纤维相同。二元随机响应以概率 $e^(epsilon)/(e^(epsilon)+1)$ 报告真值，恰在 $epsilon>=0$ 时满足 $epsilon$-局域隐私。令
+$ c(epsilon) = min(4,e^(2 epsilon))(e^(epsilon)-1)^2. $
+对任意 $epsilon$-局域私有核，输出的 Jeffreys 散度及 Kullback--Leibler 散度满足由 $c(epsilon)$ 控制的强数据处理收缩，输入的接近性也随之放大；该系数仅在 $epsilon=0$ 消失，小参数时呈二次量级。非平凡空间上的恒等核不满足任何有限参数局域隐私，说明上述条件不可省略。
+]
+
+同一框架还涵盖若干扩展：连通图上的着色隐私可沿最短路迭代上下界，并由边界命中集判定最优扩展；强凸目标扰动借助 Hessian 行列式比获得纯差分隐私；逐点最大泄漏等价于最坏猜测概率比；差分隐私 Fano 界则把邻接链与极小极大检验风险联系起来。
 
 == 概率密度与经典统计散度
 
@@ -2047,6 +2448,49 @@ $ sigma(F, p) <= 4 sqrt(d + 3) N^(1 - 1/d) - 4 sqrt(d + 3) $，
 从而得到阶为 $O(N^(1 - 1/d))$ 的次优误差界。
 ]
 
+== 复标量高斯信道与加性白高斯噪声容量
+
+#definition[复标量高斯测度][
+将 $bb(C)$ 视为实平面。给定 $m in bb(C)$ 与 $v >= 0$，以 $mu_(m,v)$ 表示以 $m$ 为均值、以 $v$ 为复方差参数的复标量高斯测度：实、虚坐标的协方差矩阵为 $(v \/ 2) I_2$。其 Bochner 均值为 $m$，且
+$ integral_bb(C) abs(z - m)^2 dif mu_(m,v)(z) = v. $
+当 $v = 0$ 时，$mu_(m,v)$ 退化为点质量 $delta_m$。该测度在复伸缩下满足 $a Z tilde.eq mu_(a m, v abs(a)^2)$；在实平面坐标中，它是旋转不变的。
+]
+
+#definition[复加性白高斯噪声信道][
+设信道增益 $g in bb(C)$、噪声方差 $sigma^2 > 0$。对输入符号 $x in bb(C)$，转移测度为
+$ K_(g,sigma^2)(x, dot.o) = mu_(g x, sigma^2), $
+即输出可写为 $Y = g X + Z$，其中噪声 $Z tilde.eq mu_(0,sigma^2)$ 与输入独立；在实平面坐标下，输出分布是输入经 $g$ 伸缩后的分布与中心噪声测度的加性卷积。对输入概率测度 $mu$，记其输出律为 $K_(g,sigma^2) mu$，相应的互信息为 $I(mu; K_(g,sigma^2))$。给定输入功率预算 $P >= 0$，记
+$ C(g,P,sigma^2) = log(1 + frac(P abs(g)^2, sigma^2)), $
+单位为每信道使用的奈特。
+]
+
+#lemma[高斯相对熵][
+对 $v_1, v_2 > 0$，两个非退化复标量高斯测度之间的相对熵有限，且
+$ D(mu_(m_1,v_1), mu_(m_2,v_2)) = log frac(v_2, v_1) + frac(v_1, v_2) + frac(abs(m_1 - m_2)^2, v_2) - 1. $
+此外，若 $X tilde.eq mu_(m,P)$，则经过信道后的输出满足
+$ K_(g,sigma^2) mu_(m,P) = mu_(g m, P abs(g)^2 + sigma^2). $
+]
+
+#theorem[复标量加性白高斯噪声信道容量][
+设 $g in bb(C)$、$P >= 0$、$sigma^2 > 0$。对任意具有有限二阶矩且满足
+$ integral_bb(C) abs(x)^2 dif mu(x) <= P $
+的输入概率测度 $mu$，有逆定理
+$ I(mu; K_(g,sigma^2)) <= log(1 + frac(P abs(g)^2, sigma^2)) = C(g,P,sigma^2). $
+该上界可由中心高斯输入 $mu_(0,P)$ 达到，即
+$ I(mu_(0,P); K_(g,sigma^2)) = C(g,P,sigma^2). $
+若以比特计，则上式两端同除以 $log 2$；因此达到容量的输入仍是 $mu_(0,P)$。
+]
+
+#proof[
+将互信息写成输入—输出联合测度相对于其乘积测度的相对熵，并以上述高斯相对熵公式估计。Kemperman 功率松弛恒等式把输入二阶矩不足 $P$ 所产生的项与一个非负相对熵分离，从而得到 $mu$ 的互信息不超过 $C(g,P,sigma^2)$。当输入为 $mu_(0,P)$ 时，输出为 $mu_(0,P abs(g)^2 + sigma^2)$；此时相对熵公式中的各项恰好相消，故所有不等式取等。
+]
+
+#corollary[单位信噪比][
+取 $g = 1$、$P = 1$、$sigma^2 = 1$，则
+$ C(1,1,1) = log 2, $
+即每个信道使用的容量为 $1$ 比特。对任意满足平均功率不超过 $1$ 的输入测度 $mu$，互信息至多为 $log 2$ 奈特；中心高斯输入 $mu_(0,1)$ 恰达到该上界，因而此上界既非空泛又精确。
+]
+
 == 假设检验权衡函数与高斯、局部差分隐私
 
 设 $P, Q$ 是同一可测空间上的测度。对随机化检验 $phi$，记 $beta_phi(P)$ 与 $beta_phi(Q)$ 分别为它在 $P$ 与 $Q$ 下的功效。检验 $P$ 对 $Q$ 的权衡函数定义为
@@ -2102,4 +2546,168 @@ $ "Var"(hat(t)_b) = frac(n p (1 - p), (q - p)^2) + frac(t_b (1 - p - q), q - p) 
 ]
 
 取 $q = e^epsilon / (1 + e^epsilon)$、$p = 1 / (1 + e^epsilon)$ 得对称二元随机化响应，其方差为 $n e^epsilon / (e^epsilon - 1)^2$；$d$ 元直接编码的方差为 $frac(n (e^epsilon + d - 2), (e^epsilon - 1)^2) + frac(t_v (d - 2), e^epsilon - 1)$；一元编码取 $q = e^(epsilon / 2) / (1 + e^(epsilon / 2))$、$p = 1 / (1 + e^(epsilon / 2))$，方差为 $n e^(epsilon / 2) / (e^(epsilon / 2) - 1)^2$；优化一元编码取 $q = 1 / 2$、$p = 1 / (1 + e^epsilon)$，方差为 $frac(4 n e^epsilon, (e^epsilon - 1)^2) + t_v$。多特征乘积协议的各边缘估计量无偏且相互独立，隐私预算按特征相加。
+
+== 编码缓存与有限维量子信息
+
+设用户集与文件集有限，文件字母表为 $cal(W)$，每用户归一化缓存容量为 $M$。对需求 $d$，记消息字母表为 $cal(M)_d$，定义归一化投递率与峰值率
+$ R(d) = frac(log abs(cal(M)_d), log abs(cal(W))), quad R_("max") = sup_(d in cal(D)) R(d). $
+对需求分布 $p$ 取平均率 $sum_d p(d) R(d)$；均匀平均率则取需求集乘积上的均匀平均，均匀独立文件库为各文件上的独立均匀分布。
+
+#theorem[熵割集界][
+设用户子集 $U$、允许需求 $d_1,...,d_q$ 及文件子集 $V$ 满足覆盖条件。在均匀独立文件库下，
+$ abs(V) <= abs(U) M + sum_(j=1)^q R(d_j). $
+于是 $abs(V) <= abs(U) M + q R_("max")$。当用户数为 $K$、文件数为 $N$ 且允许全部需求时，对 $1 <= s <= op("min") (K,N)$ 有
+$ s - frac(s M, floor(N/s)) <= R_("max"). $
+允许每用户失效概率至多 $epsilon$ 时，以 Fano 修正因子乘 $abs(V)$ 即得相应的 $epsilon$-误差界。
+]
+#proof[
+对每个需求使用 Fano 不等式，再对共享缓存与消息变量用熵的次模性合并 $q$ 个需求；覆盖条件给出文件熵下界，消去对数即得。
+]
+
+Maddah-Ali–Niesen 方案以 $t$-子集索引子文件：每个用户缓存所有含其指标的子文件，并对每个 $(t+1)$-子集广播异或包。对每个被需求文件选一名领袖，只广播与领袖集相交的包，其余包由冗余需求消去关系恢复，从而实现零误差解码。
+
+#theorem[Maddah–Ali–Niesen 率][
+设用户数为 $K$，不同需求文件数为 $m$，文件数为 $N$，子集大小为 $t$。该方案的精确投递率为
+$ R_t(d) = frac(binom(K, t+1) - binom(K-m, t+1), binom(K, t)). $
+峰值率在 $m = op("min") (K,N)$ 处取得；当 $K <= N$ 时为 $(K-t)/(t+1)$。连续插值在整数点与上式一致，关于 $m$ 单调不减，在整数参数下关于 $t$ 单调不增，并满足双曲下界 $(K-t)/(t+1) <= R_t(K,K,t)$（$0 <= t <= K$）。
+]
+#proof[
+异或广播使每个非领袖用户从其缓存与一个含它的包恢复所缺子文件；冗余需求消去把交于同一文件的用户替换为对应领袖，从而消去重复广播。逐个 $(t+1)$-子集计数即得组合式。
+]
+
+转向有限维量子信息。密度矩阵为正半定且迹一的复矩阵，冯·诺依曼熵为 $S(rho) = -op("Tr") rho log rho$。等谱 Hermite 系综与谱主序受控系综的凸几何给出 Gross–Oliveira–Kohn 变分原理及熵的 Schur 凹性。
+
+正算子值测度是满足 $M_v >= 0$、$sum_v M_v = 1$ 的有限算子族，测得 $v$ 的概率为 $op("Tr") (M_v rho)$，沿函数粗化把结果分布推前。若各 $M_v$ 幂等则为锐测度，此时不同算子正交且对易；一族测度兼容当且仅当其所有算子两两对易，此时乘积联合测量的边缘恢复各分量分布。
+
+#theorem[泡利串对易][
+相位无关 Pauli 串由 $I,X,Z,Y$ 组成，并与二元支撑向量 $(x(P),z(P))$ 双射。其辛内积为
+$ omega_("sp") (P,Q) = x(P) dot z(Q) + z(P) dot x(Q) in bb(F)_2. $
+在量子比特寄存器上，两串对易当且仅当该辛内积为零，否则反对易。
+]
+
+#theorem[两比特纯态并发度][
+对两比特纯态 $psi$，Wootters 并发度为
+$ C(psi) = 2 abs(psi_(0 1) psi_(1 0) - psi_(0 0) psi_(1 1)). $
+若 $rho_A$ 为单比特约化密度矩阵，则 $C(psi)^2 = 4 op("Re") op("det") rho_A$；当 $norm(psi)=1$ 时，它等于约化态线性熵的两倍。并发度为零当且仅当 $psi$ 为乘积态，等于一当且仅当约化态为最大混合态；局部酉变换不改变 $C$。
+]
+
+正且单位的复线性映射满足 Russo–Dye 收缩 $norm(Phi Y) <= norm(Y)$；Hilbert–Schmidt 伴随保持正性，并把保迹对偶为单位性。正定矩阵的复幂由酉谱分解定义，满足指数加法并具有相应的范数带估计。
+
+#theorem[相对熵不等式][
+记 $D(rho,sigma) = op("Re") op("Tr") (rho(log rho - log sigma))$。对二分密度矩阵 $rho_(A B)$ 有 Araki–Lieb 不等式
+$ abs(S(rho_A)-S(rho_B)) <= S(rho_(A B)). $
+在支撑条件下，量子 Bhattacharyya 界与 Pinsker 不等式为
+$ -2 log op("Re") op("Tr") (sqrt(rho) sqrt(sigma)) <= D(rho,sigma), quad frac(1,2) norm(rho-sigma)_1^2 <= D(rho,sigma). $
+对正且保迹的线性映射 $Phi$，相对熵与 $p>1$ 的夹逼 Rényi 熵均不增；$-S$ 关于 Schatten-1 范数一强凸。若 $Phi$ 单位，则熵不减；若保持某一 Gibbs 态，则相应自由能不增。
+]
+#proof[
+Araki–Lieb 界由纯化与 Schmidt 对偶得到；Bhattacharyya 与 Pinsker 界分别来自正定性判别和相对熵的严格凸性。数据加工由 Hadamard 三线定理先证正定情形，再以谱逼近延拓到半正定情形；单位或保 Gibbs 态时结合熵与相对熵恒等式得到末两结论。
+]
+
+最后进入 qudit 误差群。设 $F$ 为有限域，$p$ 为素数，$J$ 为 qudit 指标集；误差群由相位无关 Pauli 算子与 $p$ 次单位根标量生成。每个元素唯一写成 $c op("Pauli") (a,b)$，投影 $g arrow.r (a,b)$ 是到 $(J -> F) times (J -> F)$ 的满同态，群阶为 $p abs(F)^(2 abs(J))$。迹辛形式
+$ omega((a,b),(a',b')) = chevron.l b, a' chevron.r - chevron.l b', a chevron.r $
+非退化且交替，故群对易等价于坐标辛正交，中心化子对应辛对偶，并且 $abs(C) abs(C^(perp)) = abs(F)^(2 abs(J))$、双对偶为 $C$。算子支撑为两分量支撑之并；对偏序取支撑下闭包的大小得到辛偏序权重，并由此定义平移不变的最小距离。对二次扩张 $E/F$，取 $gamma in E without F$，则 $(a,b)$ 送为 $a+b gamma$ 把辛坐标等距识别为 $J -> E$，并把 $omega$ 对应到迹交替形式；$E$-线性码的 Hermitian 对偶即迹交替对偶。
+
+#theorem[稳定子码与错误检测][
+设 $S$ 为 qudit 误差群的子群，稳定子码 $Q(S)$ 为 $S$ 的公共 $+1$ 特征空间。若 $Q(S)$ 非零，则 $S$ 交换、与群中心交平凡、在辛坐标投影下同构于自正交码，且
+$ op("dim")_(bb(C)) Q(S) dot abs(S) = abs(F)^(abs(J)). $
+误差 $g$ 被 $Q(S)$ 检测，当且仅当 $g$ 属于中心与 $S$ 生成的子群，或存在 $h in S$ 与 $g$ 反对易；未被检测则当且仅当 $g$ 中心化 $S$ 但不属于该生成子群。若辛对偶码中不属于原码的非零向量权至少为 $d$，则所有权严格小于 $d$ 的误差均可被检测。
+]
+#proof[
+辛投影把算子对易关系化为坐标正交关系；稳定子条件迫使 $S$ 的坐标像自正交，维数公式来自正交补的基数恒等式。Knill–Laflamme 条件再把检测性化为在 $S$ 上恒等或全部反对易的二分判别。
+]
+
+== 量子熵、量子通道与可分性
+
+设 $cal(H)$ 为维数 $d$ 的有限维复量子系统。半正定自伴矩阵全体构成自对偶闭锥，其内对偶为满足 $0 <= E <= I$ 的自伴矩阵。以半正定锥为态锥、以内对偶为效应锥，得到量子态—效应空间；其归一化态正是密度矩阵 $rho$（$rho >= 0$，$op("Tr")(rho)=1$），效应则是上述区间内的测量算子。计算基投影 $P_i$ 满足 $sum_i P_i = I$，且每个 $P_i$ 与其补 $I-P_i$ 都是效应。
+
+#theorem[量子维数][
+在 $d$ 维量子系统中，操作维数与信息维数都等于 $d$。
+]
+#proof[
+若同一效应 $E$ 以概率 $1$ 接受 $rho_1$、以概率 $0$ 接受 $rho_2$，则 $op("Tr")(E rho_1)=1$ 与 $op("Tr")(E rho_2)=0$ 迫使二者的支撑正交，即 $rho_1 rho_2=0$。因此两两乘积为零的密度矩阵族至多有 $d$ 个，给出信息维数的上界；计算基投影给出 $d$ 个可完全区分的正交态，给出下界。两维数因而同时等于 $d$。
+]
+
+对半正定矩阵 $rho$，以 $rho^0$ 表示到其支撑的投影。对 $alpha != 1$，定义量子 Rényi 熵与 Petz 相对熵
+$ S_alpha(rho) = frac(1, 1-alpha) op("log") op("Tr")(rho^alpha), quad D_alpha(rho, sigma) = frac(1, alpha-1) op("log") op("Tr")(rho^alpha sigma^(1-alpha)). $
+夹心相对熵、最小相对熵与根保真度分别为
+$ tilde(D)_alpha(rho,sigma) = frac(1, alpha-1) op("log") op("Tr")((sigma^frac(1-alpha, 2alpha) rho sigma^frac(1-alpha, 2alpha))^alpha), $
+$ D_("min")(rho,sigma) = -op("log") op("Tr")(rho^0 sigma), quad F(rho,sigma) = op("Tr")((rho^(1/2) sigma rho^(1/2))^(1/2)). $
+当 $op("ker") sigma subset.eq op("ker") rho$ 失败时，带扩展实值的相对熵取 $+infinity$。由谱函数演算，$alpha -> 1$ 时 $S_alpha(rho)$ 趋于 von Neumann 熵 $S(rho)=-op("Tr")(rho op("log") rho)$，$alpha -> 0^+$ 时 $D_alpha$ 趋于 $D_("min")$；当 $rho$ 与 $sigma$ 对易时，夹心散度与 Petz 散度一致，保真度化为 $op("Tr")(rho^(1/2) sigma^(1/2))$。保真度恒非负且酉共轭不变。此外，对保迹正线性映射，夹心 Rényi 散度在 $alpha>1$ 时满足数据加工不等式。
+
+记 Umegaki 相对熵为 $D(rho,sigma)=op("Tr")(rho(op("log") rho-op("log") sigma))$。
+
+#theorem[相对熵的单调性与强次可加性][
+设 $rho,sigma$ 为密度矩阵且 $D(rho,sigma)<infinity$。在左右偏迹以及任意正交投影夹逼 $rho mapsto P rho P+(1-P)rho(1-P)$ 下，相对熵均不增。对三体密度矩阵 $rho_("ABC")$，有 Lieb–Ruskai 强次可加性
+$ S(rho_("ABC"))+S(rho_B) <= S(rho_("AB"))+S(rho_("BC")), $
+并由此得到弱单调性 $S(rho_A)+S(rho_C) <= S(rho_("AB"))+S(rho_("BC"))$。纯二分态的互补边际熵相等，且任意半正定矩阵都可由纯态取偏迹得到。
+]
+#proof[
+数据加工不等式由相对熵的联合凸性配合偏迹或投影夹逼得到；强次可加性是把相对熵在偏迹下的收缩应用于适当纯化后的边际。弱单调性由强次可加性消去纯化系统的熵而来。纯态的 Schmidt 分解直接给出互补边际的非零谱相同，因而熵相等。
+]
+
+#theorem[量子 Pinsker 不等式][
+设 $rho,sigma$ 为密度矩阵且 $D(rho,sigma)<infinity$，令 $T(rho,sigma)=1/2 norm(rho-sigma)_1$。则
+$ 2 T(rho,sigma)^2 <= D(rho,sigma), quad norm(rho-sigma)_1 <= sqrt(2 D(rho,sigma)). $
+若进一步 $D(rho,sigma) <= delta$，则 $1-sqrt(delta/2) <= F(rho,sigma)$。
+]
+#proof[
+把系统按两结果正交投影夹逼到经典二元分布，再与经典二元相对熵比较，得到 $2T^2 <= D$。最后的不等式由相对熵与根保真度之间的二次比较推出。
+]
+
+半正定且满足 $0 <= E <= I$ 的自伴矩阵称为 POVM 效应，满足 $sum_x E_x=I$ 的有限族称为 POVM。对半正定 $rho,sigma$ 与 $gamma in bb(R)$，曲棍球杆散度定义为 $E_gamma(rho,sigma)=op("Tr")((rho-gamma sigma)_+)$，其中 $(upright(dot))_+$ 表示谱正部。完全正且保迹的线性映射称为量子通道；若一族完全正映射之和为量子通道，则称为量子仪器，它与 POVM $\{A_x\}$ 相容是指 $op("Tr")(Phi_x(rho))=op("Tr")(rho A_x)$。
+
+#theorem[通道收缩与仪器扩张][
+任意量子通道 $Phi$ 对所有 $gamma in bb(R)$ 满足
+$ E_gamma(Phi rho, Phi sigma) <= E_gamma(rho,sigma), quad E_gamma(rho,sigma) = op("max")_(0 <= P <= I) op("Tr")(P(rho-gamma sigma)), $
+其中最大值取遍 POVM 效应。另一方面，与 POVM $A$ 相容的任意量子仪器，都可由辅助态 $sigma_a$、联合酉算子 $U$ 与辅助 POVM $A'$ 构成的测量模型实现；其第 $x$ 个分支的迹为 $op("Tr")(U(rho times.o sigma_a)U^dagger(I times.o A'_x))$。
+]
+#proof[
+变分式由谱分解得到：取正特征空间上的投影达到上界，反向估计来自 $0<=P<=I$。通道收缩由通道的 Kraus 表示与变分式得到。仪器扩张则把各分支的 Kraus 算子组装成等距嵌入，再补齐辅助空间成为酉算子，辅以对应的辅助 POVM。
+]
+
+多体纯态若所有大小不超过一半的子系统的约化都是最大混合态，则称为绝对最大纠缠态。对子集 $S$，Rains 阴影
+$ W_S(rho) = sum_(T subset.eq S) (-1)^(|S|-|T|)(product_(j in T) d_j) op("Tr")(rho_T^2) >= 0 $
+恒非负，其中 $rho_T$ 是到 $T$ 的约化。
+
+#theorem[Scott 界与二分可分维数][
+设纯绝对最大纠缠态分布在 $n$ 个局部维数均为 $d >= 2$ 的子系统上，若 $n$ 为偶数，则
+$ n <= 2(d^2-1). $
+二分的可分算子构成由乘积半正定算子张成的闭凸锥，其对偶是由与所有乘积态配对非负的块正算子构成的最大张量锥，两锥均在局部酉共轭下不变。局部维数为 $m,n$ 时，可分态—效应空间的操作维数为 $m n$。若该空间中的效应以概率 $1$ 接受纯积态 $psi_1 psi_1^dagger times.o phi_1 phi_1^dagger$、以概率 $0$ 接受 $psi_2 psi_2^dagger times.o phi_2 phi_2^dagger$，则
+$ abs(chevron.l psi_1 comma psi_2 chevron.r)^2 + abs(chevron.l phi_1 comma phi_2 chevron.r)^2 <= 1. $
+]
+
+#theorem[Schatten–Hölder 与 Peierls–Bogoliubov 不等式][
+对共轭指数 $p,q$，矩阵的 Schatten–Hölder 不等式为
+$ abs(op("Tr")(A B)) <= norm(A)_p norm(B)_q, quad 1/p+1/q=1. $
+对密度矩阵 $rho$ 与自伴矩阵 $X$，Peierls–Bogoliubov 不等式断言
+$ op("exp")(op("Re") op("Tr")(rho X)) <= op("Re") op("Tr")(rho op("exp") X), $
+等号成立当且仅当 $rho X = c rho$，其中 $c=op("Re") op("Tr")(rho X)$。
+]
+#proof[
+Schatten–Hölder 不等式由矩阵奇异值分解与经典 Hölder 不等式得到。Peierls–Bogoliubov 不等式由指数函数的凸性及 Klein 迹不等式推出；等号条件迫使指数型协方差为零，从而 $rho$ 的支撑落在 $X$ 的特征空间内。
+]
+
+== 双边边信息下的率失真与信源信道分离
+
+设源字母表、边信息字母表、信道输入输出字母表及重构字母表均为有限集，分别记为 $cal(U),cal(S),cal(X),cal(Y),cal(V)$。信源对 $(U,S)$ 各时刻独立同分布，服从 $p_(U,S)$；信道为离散无记忆信道 $W$，容量记为 $C$。边信息序列 $S^K$ 同时提供给编码器与解码器，不作为待传消息。
+
+#definition[双边边信息联合信源信道码][一个 $(K,N)$ 双边边信息联合信源信道码由编码映射
+$f: cal(U)^K times cal(S)^K -> cal(X)^N$
+和解码映射
+$g: cal(Y)^N times cal(S)^K -> cal(V)^K$
+组成。由独立同分布信源对、边信息及无记忆信道作用所诱导的联合分布记为 $P_(U^K S^K X^N Y^N V^K)$，相应的归一化期望块失真为
+$ Delta(f,g) = bb(E) lr[ 1/K sum_(i=1)^K d(U_i,V_i) ]. $]
+
+#definition[率失真函数与可实现比率][对 $D in bb(R)$，称条件转移概率 $P_(V|U,S)$ 可行，若 $bb(E)[d(U,V)] <= D$。率失真函数 $R(D)$ 定义为所有可行条件转移概率下条件互信息 $I(U;V|S)$ 的下确界。又若 $rho >= 0$，称 $rho$ 在失真水平 $D$ 下可实现，若对每个 $epsilon>0$，存在 $(K,N)$ 码使得 $abs(K/N-rho)<=epsilon$ 且 $Delta(f,g)<=D+epsilon$。]
+
+#theorem[双边边信息率失真覆盖定理][若可行条件转移概率非空且 $delta>0$，则存在 $K,M>=1$ 以及块编码 $alpha: cal(U)^K times cal(S)^K -> cal(M)$ 与解码 $beta: cal(M) times cal(S)^K -> cal(V)^K$，使 $abs(cal(M))=M$、归一化期望失真不超过 $D+delta$，并且码率满足 $frac(log M, K) <= R(D)+delta$。]
+#proof[按接近最优的条件分布随机生成码字，并用联合典型性控制覆盖失败概率及失真；取码率略高于 $R(D)$ 即得所述估计。]
+
+#theorem[双边边信息联合信源信道逆定理][设 $K>=1$，若一个 $(K,N)$ 码的归一化期望块失真不超过 $D$，则
+$ K R(D) <= N C. $]
+#proof[因为 $V^K$ 是 $Y^N,S^K$ 的函数，解码数据处理不等式给出 $I(U^K;V^K|S^K) <= I(U^K;Y^N|S^K)$；信道无记忆性使右端不超过 $N C$。另一方面，率失真逆定理给出 $K R(D) <= I(U^K;V^K|S^K)$。合并两式即得。]
+
+#theorem[双边边信息联合信源信道分离定理][设可行条件转移概率非空。对 $rho>=0$，若 $rho R(D)<C$，或 $R(D)=0$ 且 $C>=0$，则 $rho$ 在失真水平 $D$ 下可实现；反之，若 $rho$ 可实现，则必有 $rho R(D)<=C$。因而在 $rho R(D)!=C$ 时，$rho$ 可实现当且仅当 $rho R(D)<C$。]
+#proof[将覆盖定理所得的信源块码与码率略低于 $C$ 的信道块码串联，调节两个块长使 $K/N$ 逼近 $rho$，并令各项误差同时趋小，即得充分性；零率失真情形可直接取零码率信源码。必要性由任意可实现码列代入上述非渐近逆不等式，再令 $epsilon -> 0$ 得到。]
 #context metadata(counter(page).get().first()) <pages>
